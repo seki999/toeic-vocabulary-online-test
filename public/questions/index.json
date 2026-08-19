@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "sets": [
     {
+      "id": "set002",
+      "name": "TOEIC Vocabulary Set 002",
+      "description": "52 source entries covering business, technology, markets, manufacturing, and health contexts.",
+      "wordCount": 52,
+      "vocabulary": "set002/vocabulary.md",
+      "listening": "set002/listening.md",
+      "reading": "set002/reading.md"
+    },
+    {
       "id": "set001",
       "name": "TOEIC Vocabulary Set 001",
       "description": "49 source entries with repeated words tested through distinct meanings, usages, and business contexts.",
