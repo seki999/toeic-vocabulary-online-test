@@ -1,0 +1,679 @@
+# TOEIC Vocabulary Online Test
+
+A static, browser-only TOEIC vocabulary testing system. It measures whether a learner can understand a word’s collocations and usage, recognize it in spoken workplace English, and interpret it in a short business passage—not merely match it to a translation.
+
+The application reads every question from Markdown. Adding a question set requires no Vue or TypeScript changes.
+
+## What is included
+
+- Vocabulary, Listening, Reading, and Mixed tests
+- Practice mode with immediate feedback and Test mode with end-of-test review
+- Sequential or random questions; original or random option order
+- Browser speech synthesis with English voice, speed, volume, pause, resume, stop, and replay controls
+- Hidden listening transcripts and hideable reading passages
+- Score, skill breakdown, word-level mastery, wrong-answer review, retry, weak-word practice, and history
+- Versioned LocalStorage persistence
+- Strict Markdown validation with source file and question ID in error messages
+- Keyboard answers using `1`–`4` or `A`–`D`, plus `Enter` to continue
+- Responsive, desktop-first interface
+- Vitest coverage for parsing, shuffling, answer mapping, statistics, storage, and speech cleanup
+- GitHub Pages deployment workflow
+
+## Architecture
+
+```text
+public/questions/index.json
+          │
+          ▼
+ questionLoader ──► markdownParser ──► typed Question[]
+                                          │
+                                          ▼
+                    Test setup ──► Pinia test engine ──► Test UI
+                                          │
+                                          ▼
+                                  versioned LocalStorage
+                                          │
+                         ┌────────────────┼────────────────┐
+                         ▼                ▼                ▼
+                       Result        Wrong Answers      Weak Words
+```
+
+The service boundary is deliberate: Vue components do not fetch or parse Markdown, do not directly implement speech synthesis, and do not own persistence rules. Correct answers point to stable option IDs, so option shuffling cannot invalidate answer mapping.
+
+## Requirements and startup
+
+- Node.js 20 or newer
+- npm 10 or newer
+- A modern browser. Chrome or Edge generally provides the widest selection of speech voices.
+
+```bash
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite. Other commands:
+
+```bash
+npm run test       # run unit and question-bank validation once
+npm run test:watch # watch mode
+npm run build      # strict TypeScript check and production build
+npm run preview    # preview dist locally
+```
+
+## Question-bank directory
+
+```text
+public/
+└── questions/
+    ├── index.json
+    ├── demo/
+    │   ├── vocabulary.md
+    │   ├── listening.md
+    │   └── reading.md
+    └── set002/
+        ├── vocabulary.md
+        ├── listening.md
+        └── reading.md
+```
+
+`index.json` is the only registry:
+
+```json
+{
+  "schemaVersion": 1,
+  "sets": [
+    {
+      "id": "set002",
+      "name": "TOEIC Vocabulary Set 002",
+      "description": "Travel and customer service vocabulary",
+      "wordCount": 30,
+      "vocabulary": "set002/vocabulary.md",
+      "listening": "set002/listening.md",
+      "reading": "set002/reading.md"
+    }
+  ]
+}
+```
+
+IDs must be unique. Paths are relative to `public/questions/` and are case-sensitive after deployment.
+
+## Markdown Schema
+
+Each file may have a human-readable H1 title. Every question starts with an exact `## QUESTION <unique-id>` heading, followed immediately by a fenced YAML metadata block. Content uses named H3 sections.
+
+Vocabulary:
+
+````markdown
+## QUESTION V001
+```yaml
+type: vocabulary
+target: waive
+category: collocation
+```
+### Question
+The bank agreed to _____ the annual account fee.
+### Options
+A. waive
+B. retain
+C. postpone
+D. invoice
+### Answer
+A
+### Explanation
+“Waive a fee” means to decide that payment is not required.
+### Chinese
+waive a fee = 免除费用
+---
+````
+
+Listening adds `format` and `Audio`:
+
+````markdown
+## QUESTION L001
+```yaml
+type: listening
+target: waive
+format: dialogue
+```
+### Audio
+Speaker 1: Do we still have to pay the cancellation fee?
+Speaker 2: No. The manager agreed to waive it.
+### Question
+What did the manager agree to do?
+### Options
+A. Add another charge
+B. Remove the fee
+C. Change the reservation
+D. Delay the meeting
+### Answer
+B
+### Explanation
+The manager removed the requirement to pay the fee.
+---
+````
+
+Reading adds `category` and `Passage`:
+
+````markdown
+## QUESTION R001
+```yaml
+type: reading
+target: postpone
+category: notice
+```
+### Passage
+NOTICE
+
+Due to severe weather, tomorrow’s employee training session has been postponed until Friday. Employees who cannot attend should contact Human Resources.
+### Question
+What happened to the training session?
+### Options
+A. It was canceled.
+B. It was delayed.
+C. It was shortened.
+D. It was moved online.
+### Answer
+B
+### Explanation
+The notice says the session was postponed, meaning moved to a later time.
+---
+````
+
+Schema rules:
+
+1. Question IDs must be unique within a file. Prefixes such as `V`, `L`, and `R` keep them easy to inspect.
+2. `type` must be `vocabulary`, `listening`, or `reading` and must match the file.
+3. `target` is required and contains one target word or expression.
+4. Vocabulary and Reading may use `category`. Listening may use `format: sentence` or `format: dialogue`.
+5. `Question`, `Options`, `Answer`, and `Explanation` are required.
+6. Listening requires `Audio`; Reading requires `Passage`.
+7. Options must be exactly `A.` through `D.`, once each. There must be one defensible answer.
+8. `Answer` must be one letter that identifies the stable option ID. Never renumber an answer after visual shuffling.
+9. `Chinese` is optional. It is displayed only with practice feedback.
+10. A line containing `---` separates questions.
+
+Invalid content produces messages such as:
+
+```text
+questions/set003/listening.md
+Question L017
+Invalid answer: E
+Expected: A | B | C | D
+```
+
+## Add a new Question Set
+
+1. Prepare 30–50 target words.
+2. Copy the complete-set prompt below and append the words where indicated.
+3. Save the three returned Markdown documents as `public/questions/setXXX/vocabulary.md`, `listening.md`, and `reading.md`.
+4. Add one entry to `public/questions/index.json`; set `wordCount` to the number of distinct source words.
+5. Run `npm run test` and `npm run build`. Fix every parser error before publishing.
+6. Inspect at least several questions from each file for natural English, balanced distractors, and answer correctness. Structural validation cannot guarantee linguistic quality.
+7. Publish:
+
+```bash
+git add .
+git commit -m "Add TOEIC vocabulary set XXX"
+git push
+```
+
+## Listening and speech synthesis
+
+`speechService.ts` uses the browser’s Web Speech API. It obtains voices dynamically with `speechSynthesis.getVoices()`, filters English voices, prefers the saved voice, then an `en-US` voice, then the first available English voice. No voice name is hard-coded.
+
+Before playback, `sanitizeSpeechText()` removes Markdown decoration, links, `Speaker 1:`/`Speaker 2:` labels, and `[IPA: ...]` annotations from a temporary speech string. The original question content is not changed. The first release speaks a dialogue with one voice; the service boundary allows future per-speaker voices without changing the Markdown loader or test UI.
+
+Speech synthesis availability and pronunciation vary by browser and operating system. A browser may load voices asynchronously, and the user must initiate playback due to browser autoplay rules.
+
+## LocalStorage data
+
+All user data remains in the browser under one key:
+
+```text
+toeic-vocabulary-test:v1
+```
+
+Conceptual shape:
+
+```ts
+interface PersistedState {
+  version: 1
+  history: TestResult[]       // latest first, capped at 100 tests
+  speech: {
+    voiceURI?: string
+    rate: number
+    volume: number
+  }
+  lastConfig?: TestConfig
+}
+```
+
+Every saved response contains the question snapshot, selected stable option ID, correctness, `playedCount`, and `transcriptOpened`. Snapshots keep old history reviewable even if a Markdown file later changes. Changing the schema requires a new version or an explicit migration; do not silently reinterpret version 1 data.
+
+## GitHub Pages deployment
+
+`.github/workflows/deploy.yml` tests, builds, uploads `dist`, and deploys it with the official GitHub Pages Actions on pushes to `main`.
+
+In repository **Settings → Pages**, select **GitHub Actions** as the source. `vite.config.ts` reads `GITHUB_REPOSITORY` during Actions and automatically uses `/<repository-name>/` as the base path. Local development uses `/`; no repository name needs to be committed.
+
+Vue Router uses the HTML5 history API. Direct navigation to a nested route on a basic Pages host can return 404 because GitHub Pages has no rewrite server. Normal in-app navigation and reload at the root work. If direct deep links are required later, switch to hash history or add a deliberate Pages SPA fallback.
+
+## Development rules
+
+- Keep questions out of Vue and TypeScript; question content belongs under `public/questions/`.
+- Keep parsing, loading, persistence, statistics, and speech outside components.
+- Preserve stable option IDs and point `answer` to the ID, not the displayed position.
+- Use strict TypeScript; do not introduce `any` to bypass a schema decision.
+- Add a focused test for any parser, shuffling, scoring, persistence, or sanitizing bug.
+- Treat generated questions as editorial drafts: validate grammar, meaning, plausible distractors, and TOEIC relevance manually.
+- Avoid literary, academic, culturally obscure, or needlessly rare contexts.
+
+---
+
+## AI Prompt - Generate Vocabulary Questions
+
+Copy everything inside the following block and replace the final word list.
+
+````text
+You are a senior TOEIC vocabulary curriculum writer and meticulous Markdown data author.
+
+Create one complete file named vocabulary.md for the TOEIC Vocabulary Online Test project. Use every word in INPUT WORDS at least once as the target of a question. Produce one question per word unless a genuinely distinct high-frequency TOEIC meaning or part of speech justifies an additional question. Preserve the input word order. Output only the complete Markdown file—no commentary, no surrounding code fence, and no omitted sections.
+
+LEARNING PURPOSE
+Test whether a learner understands how the word is used in realistic TOEIC and workplace English. Do not create simple English-to-Chinese matching questions. Prioritize, in this order:
+1. fixed collocations;
+2. common idiomatic or conventional usage;
+3. TOEIC business context;
+4. a high-frequency alternate meaning;
+5. a distinct part of speech;
+6. meaning inferred from context.
+
+ALLOWED CONTEXTS
+Office work, meetings, HR, recruitment, business travel, hotels, airports, shipping, sales, banking, customer service, invoices, contracts, schedules, conferences, manufacturing, purchasing, and retail. Use natural contemporary business English. Do not use literary, academic, medical, legal-specialist, or culturally obscure knowledge unless the word itself requires it.
+
+QUESTION QUALITY
+- Exactly four options and exactly one defensible correct answer.
+- Make distractors plausible: use the same part of speech, nearby meanings, the same business domain, common miscollocations, or easily confused words.
+- Keep option lengths and grammatical shapes reasonably balanced. Do not make the correct answer conspicuously longer, more detailed, or more grammatical.
+- Do not reveal the answer through article choice, subject-verb agreement, singular/plural form, punctuation, capitalization, or a unique grammatical pattern.
+- Do not use absurd distractors from unrelated categories.
+- Do not restate the explanation in the stem.
+- Do not make all correct answers A. Distribute correct answers across A, B, C, and D without a predictable sequence.
+- Prefer 12–28 words for a sentence-completion stem. A usage/collocation question may use a short direct question plus four natural expressions.
+- A blank written as _____ is allowed only when sentence completion is the best test; also use contextual meaning and natural-expression formats to avoid repetitive questions.
+- Verify each correct answer by inserting it into the complete sentence and checking grammar, meaning, and naturalness.
+
+MARKDOWN SCHEMA — FOLLOW EXACTLY
+# TOEIC Vocabulary Test — [brief set title]
+
+## QUESTION V001
+```yaml
+type: vocabulary
+target: exact_input_word
+category: collocation
+```
+### Question
+[question text]
+### Options
+A. [option]
+B. [option]
+C. [option]
+D. [option]
+### Answer
+[A, B, C, or D]
+### Explanation
+[One or two concise English sentences explaining the answer and usage.]
+### Chinese
+[A concise Chinese meaning or useful collocation translation; no generic part-of-speech boilerplate.]
+---
+
+SCHEMA RULES
+- Continue IDs V002, V003, and so on with zero-padded numbers. IDs must be unique.
+- The YAML block must immediately follow the QUESTION heading.
+- type is always vocabulary.
+- target must exactly match the relevant input word, except normal capitalization.
+- category should be one concise value such as collocation, business usage, contextual meaning, fixed expression, phrasal verb, alternate meaning, or part of speech.
+- Use the section names and order exactly as shown.
+- Options must use exactly A., B., C., and D. once each.
+- Answer contains one uppercase letter only.
+- Do not use additional H2 or H3 headings inside a question.
+- End every question with ---.
+
+FINAL SELF-CHECK BEFORE OUTPUT
+Confirm silently that every input word appears as target at least once; all IDs are unique; all questions have four options; every Answer belongs to A–D and points to the intended option; distractors share plausible grammar and context; no correct answer is exposed by length or grammar; no question is merely a translation test; English is natural; and the output contains only valid Markdown.
+
+INPUT WORDS (30–50; one per line):
+[PASTE WORDS HERE]
+````
+
+## AI Prompt - Generate Listening Questions
+
+Copy everything inside the following block and replace the final word list.
+
+````text
+You are a senior TOEIC listening curriculum writer and meticulous Markdown data author.
+
+Create one complete file named listening.md for the TOEIC Vocabulary Online Test project. Use every word in INPUT WORDS at least once as the target of a listening question. Produce one question per word, preserve input order, and output only the complete Markdown file—no commentary, no surrounding code fence, and no omitted sections.
+
+LEARNING PURPOSE
+The learner hears Audio through browser speech synthesis while the transcript is hidden. Test whether the learner understands the target word, the speaker’s intent, what happened, why it happened, or what will happen next. Do not ask “What does X mean?” and do not make a spelling-recognition exercise.
+
+AUDIO AND CONTEXT RULES
+- Alternate naturally between format: sentence and format: dialogue; use dialogue where two speakers genuinely add context.
+- Audio must be 1–3 short sentences, normally 15–55 words total.
+- For dialogue, use exactly `Speaker 1:` and `Speaker 2:` labels. Each turn must sound like a natural exchange, not a vocabulary-definition quiz.
+- Place the target word naturally in Audio at least once. Do not place it in the Question unless unavoidable.
+- Use office, meeting, HR, travel, hotel, airport, shipping, sales, bank, customer service, invoice, contract, schedule, conference, manufacturing, purchasing, or retail situations.
+- Use speech-friendly text. Avoid URLs, tables, unexplained abbreviations, phonetic notation, dense numbers, and punctuation that a speech engine will read awkwardly.
+- Use natural contemporary English near TOEIC difficulty, not literary, academic, or unusually technical language.
+
+QUESTION QUALITY
+- Exactly four plausible options and exactly one defensible answer.
+- Ask about the event, intention, reason, required action, condition, or likely next step.
+- Distractors should be credible misunderstandings of the audio and should have parallel grammar and similar length.
+- Do not copy one full sentence from Audio as the correct option while all distractors use different wording. Paraphrase fairly.
+- Do not use absurd distractors, grammar clues, or a conspicuously long correct answer.
+- Distribute answers across A–D without a predictable sequence.
+- Explanation must state the evidence and clarify the target usage in one or two concise sentences.
+
+MARKDOWN SCHEMA — FOLLOW EXACTLY
+# TOEIC Listening Test — [brief set title]
+
+## QUESTION L001
+```yaml
+type: listening
+target: exact_input_word
+format: dialogue
+```
+### Audio
+Speaker 1: [natural question, statement, or request]
+Speaker 2: [natural response containing the target word]
+### Question
+[context-comprehension question]
+### Options
+A. [option]
+B. [option]
+C. [option]
+D. [option]
+### Answer
+[A, B, C, or D]
+### Explanation
+[Evidence-based English explanation.]
+---
+
+For a single sentence, use `format: sentence` and write one natural sentence under Audio without speaker labels.
+
+SCHEMA RULES
+- Continue IDs L002, L003, and so on with zero-padded unique numbers.
+- The YAML block must immediately follow the QUESTION heading.
+- type is always listening; format is only sentence or dialogue.
+- target must exactly match the relevant input word, except normal capitalization or an inflected form in Audio.
+- Use the section names and order exactly as shown.
+- Options must be exactly A.–D.; Answer contains one uppercase option letter only.
+- Do not add Transcript: the Audio section itself is the transcript stored by the application.
+- Do not use Markdown emphasis around the target word.
+- End every question with ---.
+
+FINAL SELF-CHECK BEFORE OUTPUT
+Confirm silently that every input word is targeted; all IDs are unique; every Audio contains the target naturally; dialogue turns are coherent; Audio is short and speech-friendly; each Question tests contextual listening without naming the target directly; every question has four balanced options; every Answer is valid and correct; answer positions vary; and output contains only valid Markdown.
+
+INPUT WORDS (30–50; one per line):
+[PASTE WORDS HERE]
+````
+
+## AI Prompt - Generate Reading Questions
+
+Copy everything inside the following block and replace the final word list.
+
+````text
+You are a senior TOEIC reading curriculum writer and meticulous Markdown data author.
+
+Create one complete file named reading.md for the TOEIC Vocabulary Online Test project. Use every word in INPUT WORDS at least once as the target of a short reading question. Produce one question per word, preserve input order, and output only the complete Markdown file—no commentary, no surrounding code fence, and no omitted sections.
+
+LEARNING PURPOSE
+Create Vocabulary Reading Comprehension, not a full TOEIC Part 7 simulation. Test the target word’s contextual meaning and the reader’s understanding of what happened, why it happened, what action is required, what happens next, or what a writer intends.
+
+PASSAGE RULES
+- Each passage must contain 20–70 English words, including a short document label or header where useful.
+- Rotate naturally among email, memo, notice, advertisement, message, announcement, schedule note, office communication, customer message, and short business passage.
+- Place the target word naturally in the Passage at least once, using an appropriate inflected form if needed.
+- Use realistic office, HR, travel, hotel, shipping, sales, banking, customer service, invoice, contract, conference, manufacturing, purchasing, or retail details.
+- Keep every passage self-contained. Do not require external knowledge.
+- Do not bold, underline, define, or otherwise visually reveal the target word.
+- Avoid long articles, literary settings, academic arguments, and obscure specialist knowledge.
+
+QUESTION QUALITY
+- Exactly four plausible options and one defensible correct answer.
+- Vary question purpose: contextual meaning, event, cause, required action, next step, purpose, or writer intent.
+- Do not ask only “What does X mean?” Prefer comprehension that requires understanding X in the passage.
+- Distractors should be credible misreadings of passage details and use parallel grammar with balanced length.
+- Do not make the correct answer a conspicuous verbatim copy when distractors are paraphrases.
+- Do not expose the answer through grammar, length, specificity, or obviously unrelated options.
+- Distribute correct answers across A–D without a predictable sequence.
+- Explanation should cite or paraphrase the decisive passage detail and clarify the target usage briefly.
+
+MARKDOWN SCHEMA — FOLLOW EXACTLY
+# TOEIC Short Reading Test — [brief set title]
+
+## QUESTION R001
+```yaml
+type: reading
+target: exact_input_word
+category: notice
+```
+### Passage
+[DOCUMENT LABEL OR HEADER, if natural]
+
+[20–70 word passage]
+### Question
+[context-comprehension question]
+### Options
+A. [option]
+B. [option]
+C. [option]
+D. [option]
+### Answer
+[A, B, C, or D]
+### Explanation
+[One or two concise evidence-based English sentences.]
+---
+
+SCHEMA RULES
+- Continue IDs R002, R003, and so on with zero-padded unique numbers.
+- The YAML block must immediately follow the QUESTION heading.
+- type is always reading.
+- category is a concise document type such as email, memo, notice, advertisement, message, announcement, schedule, office communication, customer message, or business passage.
+- target must exactly match the relevant input word, except normal capitalization or an inflected form in the Passage.
+- Use section names and order exactly as shown.
+- Options must be exactly A.–D.; Answer contains one uppercase option letter only.
+- Do not add nested H2 or H3 headings in Passage.
+- End every question with ---.
+
+FINAL SELF-CHECK BEFORE OUTPUT
+Confirm silently that every input word is targeted; IDs are unique; every passage is 20–70 words, natural, self-contained, and contains its target; document types vary; questions test real comprehension; all distractors are plausible and balanced; every answer letter is valid and maps to the intended option; answer positions vary; and output contains only valid Markdown.
+
+INPUT WORDS (30–50; one per line):
+[PASTE WORDS HERE]
+````
+
+## AI Prompt - Generate Complete Question Set
+
+This is the primary maintenance prompt. It generates all three files from one word list.
+
+````text
+You are a senior TOEIC curriculum designer, business-English editor, assessment quality reviewer, and meticulous Markdown data author.
+
+Create a complete question set for the TOEIC Vocabulary Online Test from INPUT WORDS. Generate exactly three complete files using the same words:
+1. vocabulary.md
+2. listening.md
+3. reading.md
+
+Every input word must be tested at least once in EACH file. Normally create one question per word in each file. Preserve the source word order within each file. The three questions for one word must test meaningfully different angles rather than repeat the same sentence or scenario with superficial wording changes.
+
+OUTPUT CONTRACT
+Output exactly three sections in this order:
+
+===== vocabulary.md =====
+[complete Markdown]
+
+===== listening.md =====
+[complete Markdown]
+
+===== reading.md =====
+[complete Markdown]
+
+Do not add commentary, summaries, ellipses, placeholder questions, or surrounding code fences. Generate every question in full.
+
+SHARED LEARNING PURPOSE
+Measure whether a learner truly understands each word in TOEIC contexts:
+- Vocabulary: collocation, conventional usage, alternate meaning, part of speech, or contextual choice.
+- Listening: recognition and comprehension when the word is spoken in a natural sentence or short exchange.
+- Reading: comprehension when the word appears in a 20–70 word business document.
+
+CROSS-FILE DIVERSITY
+For each target, plan three distinct angles before writing. Example for `waive`:
+- Vocabulary: choose the natural collocation `waive a fee`.
+- Listening: understand that a hotel manager removed a cancellation charge.
+- Reading: interpret an invoice notice where a shipping fee will not appear.
+Do not test the identical fact, collocation, setting, and inference in all three files. Reusing the target word is required; reusing an entire stem, passage, dialogue, answer set, or explanation is prohibited.
+
+GENERAL QUALITY RULES
+- Use natural contemporary English in office, meeting, HR, recruitment, travel, hotel, airport, shipping, sales, bank, customer service, invoice, contract, schedule, conference, manufacturing, purchasing, or retail settings.
+- Avoid literary, academic, medical, legal-specialist, culturally obscure, or implausible scenarios.
+- Each question has exactly four options and exactly one defensible correct answer.
+- Build distractors from nearby meanings, the same part of speech, the same scenario, common miscollocations, or credible misreadings.
+- Keep options parallel in grammar and reasonably balanced in length and specificity.
+- Never use absurd unrelated distractors such as fruit, hospitals, or aircraft simply to make a business-vocabulary answer obvious.
+- Never make the correct answer uniquely long, detailed, grammatical, capitalized, or specific.
+- Never reveal the answer through articles, agreement, singular/plural form, punctuation, or an explanation copied into the stem.
+- Distribute answer positions across A, B, C, and D without a predictable repeating sequence. Check the actual mapping after writing.
+- Explanations are one or two concise English sentences and must explain evidence or usage, not merely say “B is correct.”
+- Structural correctness is not enough: silently read every sentence for grammar, collocation, semantic fit, and realistic business intent.
+
+VOCABULARY FILE RULES
+- Begin with `# TOEIC Vocabulary Test — [brief set title]`.
+- Prefer fixed collocation, conventional usage, TOEIC business context, high-frequency alternate meaning, different part of speech, then contextual inference.
+- Do not create direct English-to-Chinese matching questions.
+- Use varied formats; a `_____` sentence blank is allowed but should not be the only format.
+- Include a concise `### Chinese` section with a useful meaning or collocation translation.
+- Use IDs V001, V002, ... in source word order.
+
+Vocabulary question schema:
+## QUESTION V001
+```yaml
+type: vocabulary
+target: exact_input_word
+category: collocation
+```
+### Question
+[question text]
+### Options
+A. [option]
+B. [option]
+C. [option]
+D. [option]
+### Answer
+[A, B, C, or D]
+### Explanation
+[concise English explanation]
+### Chinese
+[concise Chinese meaning or collocation]
+---
+
+LISTENING FILE RULES
+- Begin with `# TOEIC Listening Test — [brief set title]`.
+- Audio is 1–3 sentences and normally 15–55 words. Alternate naturally between sentence and dialogue.
+- A dialogue uses exact `Speaker 1:` and `Speaker 2:` labels and must sound like a real exchange, not a definition quiz.
+- Place the target naturally in Audio. Avoid placing it in Question.
+- Ask about event, intention, reason, action, condition, or next step; do not ask “What does X mean?”
+- Keep Audio speech-friendly: no URLs, Markdown emphasis, phonetic symbols, dense figures, or unexplained abbreviations.
+- Use IDs L001, L002, ... in source word order.
+
+Listening dialogue schema:
+## QUESTION L001
+```yaml
+type: listening
+target: exact_input_word
+format: dialogue
+```
+### Audio
+Speaker 1: [natural first turn]
+Speaker 2: [natural response containing the target]
+### Question
+[context-comprehension question]
+### Options
+A. [option]
+B. [option]
+C. [option]
+D. [option]
+### Answer
+[A, B, C, or D]
+### Explanation
+[concise evidence-based explanation]
+---
+
+For one sentence, set `format: sentence` and omit speaker labels.
+
+READING FILE RULES
+- Begin with `# TOEIC Short Reading Test — [brief set title]`.
+- Each Passage is 20–70 English words and contains its target naturally.
+- Rotate email, memo, notice, advertisement, message, announcement, schedule, office communication, customer message, and short business passage.
+- Test contextual meaning, event, cause, required action, next step, purpose, or writer intent.
+- Do not simulate a long Part 7 article. Keep the document self-contained and concise.
+- Use IDs R001, R002, ... in source word order.
+
+Reading question schema:
+## QUESTION R001
+```yaml
+type: reading
+target: exact_input_word
+category: notice
+```
+### Passage
+[optional short document label]
+
+[20–70 word passage]
+### Question
+[context-comprehension question]
+### Options
+A. [option]
+B. [option]
+C. [option]
+D. [option]
+### Answer
+[A, B, C, or D]
+### Explanation
+[concise evidence-based explanation]
+---
+
+STRICT SCHEMA RULES FOR ALL FILES
+- The fenced YAML block immediately follows each `## QUESTION` heading.
+- `target` matches its input word except ordinary capitalization; the Audio or Passage may use a correct inflected form.
+- Use the exact H3 section names and order shown.
+- Options are exactly `A.` through `D.` once each. Answer is one uppercase letter only.
+- IDs are unique within and across their type prefixes.
+- Do not add nested H2/H3 headings inside content.
+- End every question with a line containing `---`.
+
+MANDATORY SILENT FINAL AUDIT
+Before output, build a checklist with one row per input word and confirm three completed questions: V, L, and R. Then verify:
+1. no input word is missing from any file;
+2. the three angles for each word are genuinely different;
+3. every ID is unique and sequential;
+4. every required YAML field and Markdown section exists;
+5. every question has four options and one correct answer;
+6. each Answer letter maps to the intended stable option;
+7. answer positions are reasonably distributed;
+8. no answer is exposed by length, grammar, wording, or absurd distractors;
+9. every listening script is short, natural, and speech-friendly;
+10. every reading passage is 20–70 words;
+11. grammar, collocation, and business logic are natural;
+12. output contains all three full files and nothing else.
+
+INPUT WORDS (30–50; one per line):
+[PASTE WORDS HERE]
+````
+
+## Maintenance boundary
+
+The generator prompts enforce structure and request a silent quality audit, but AI output still requires human review. `npm run test` can detect structural failures; it cannot prove that a distractor is fair, a collocation is natural, or a question has only one semantically defensible answer.
