@@ -14,7 +14,7 @@ const error = ref('')
 const previous = storageService.load().lastConfig
 const requestedType = ['vocabulary', 'listening', 'reading', 'mixed'].includes(String(route.query.type)) ? route.query.type as TestType : undefined
 const form = reactive<TestConfig>({
-  setId: previous?.setId ?? 'demo',
+  setId: previous?.setId ?? 'set001',
   testType: requestedType ?? previous?.testType ?? 'vocabulary',
   questionCount: previous?.questionCount ?? 10,
   questionOrder: previous?.questionOrder ?? 'random',

@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "sets": [
     {
+      "id": "set001",
+      "name": "TOEIC Vocabulary Set 001",
+      "description": "49 source entries with repeated words tested through distinct meanings, usages, and business contexts.",
+      "wordCount": 49,
+      "vocabulary": "set001/vocabulary.md",
+      "listening": "set001/listening.md",
+      "reading": "set001/reading.md"
+    },
+    {
       "id": "demo",
       "name": "TOEIC Context Starter",
       "description": "Six business words across vocabulary, listening, and short reading.",
