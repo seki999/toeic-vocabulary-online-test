@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "sets": [
     {
+      "id": "set003",
+      "name": "TOEIC Vocabulary Set 003",
+      "description": "53 source entries covering workplace policy, transportation, vehicles, safety, and business operations.",
+      "wordCount": 53,
+      "vocabulary": "set003/vocabulary.md",
+      "listening": "set003/listening.md",
+      "reading": "set003/reading.md"
+    },
+    {
       "id": "set002",
       "name": "TOEIC Vocabulary Set 002",
       "description": "52 source entries covering business, technology, markets, manufacturing, and health contexts.",
