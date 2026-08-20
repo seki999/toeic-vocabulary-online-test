@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "sets": [
     {
+      "id": "set004",
+      "name": "TOEIC Vocabulary Set 004",
+      "description": "45 source entries covering transport, weather, emergencies, communication, hospitality, and workplace operations.",
+      "wordCount": 45,
+      "vocabulary": "set004/vocabulary.md",
+      "listening": "set004/listening.md",
+      "reading": "set004/reading.md"
+    },
+    {
       "id": "set003",
       "name": "TOEIC Vocabulary Set 003",
       "description": "53 source entries covering workplace policy, transportation, vehicles, safety, and business operations.",
