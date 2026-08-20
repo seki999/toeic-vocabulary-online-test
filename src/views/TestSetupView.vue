@@ -13,8 +13,9 @@ const index = ref<QuestionIndex>()
 const error = ref('')
 const previous = storageService.load().lastConfig
 const requestedType = ['vocabulary', 'listening', 'reading', 'mixed'].includes(String(route.query.type)) ? route.query.type as TestType : undefined
+const requestedSet = typeof route.query.set === 'string' ? route.query.set : ''
 const form = reactive<TestConfig>({
-  setId: previous?.setId ?? 'set001',
+  setId: requestedSet,
   testType: requestedType ?? previous?.testType ?? 'vocabulary',
   questionCount: previous?.questionCount ?? 10,
   questionOrder: previous?.questionOrder ?? 'random',
@@ -26,7 +27,7 @@ const selectedSet = computed(() => index.value?.sets.find((set) => set.id === fo
 onMounted(async () => {
   try {
     index.value = await loadQuestionIndex()
-    if (!selectedSet.value && index.value.sets[0]) form.setId = index.value.sets[0].id
+    if (!selectedSet.value) await router.replace({ path: '/', hash: '#question-sets' })
   } catch (reason) { error.value = reason instanceof Error ? reason.message : 'Unable to load setup.' }
 })
 
@@ -40,9 +41,12 @@ async function start(): Promise<void> {
 
 <template>
   <div class="page narrow-page">
-    <div class="page-title"><span class="kicker">Build your session</span><h1>Test setup</h1><p>Choose a set, skill, and pace. You can change these before every session.</p></div>
-    <form class="setup-card" @submit.prevent="start">
-      <label>Question set<select v-model="form.setId"><option v-for="set in index?.sets" :key="set.id" :value="set.id">{{ set.name }} · {{ set.wordCount }} words</option></select></label>
+    <div class="page-title"><span class="kicker">Step 2 · Choose a test type</span><h1>Test setup</h1><p>Select Vocabulary, Listening, Reading, or Mixed, then choose your pace.</p></div>
+    <form v-if="selectedSet" class="setup-card" @submit.prevent="start">
+      <div class="selected-set">
+        <div><span>Selected question set</span><strong>{{ selectedSet.name }}</strong><small>{{ selectedSet.wordCount }} words · {{ selectedSet.description }}</small></div>
+        <RouterLink :to="{ path: '/', hash: '#question-sets' }">Change set →</RouterLink>
+      </div>
       <fieldset><legend>Test type</legend><div class="segmented four"><label v-for="type in (['vocabulary', 'listening', 'reading', 'mixed'] as TestType[])" :key="type"><input v-model="form.testType" type="radio" name="type" :value="type"><span>{{ type }}</span></label></div></fieldset>
       <fieldset><legend>Question count</legend><div class="segmented"><label v-for="count in ([10, 20, 30, 'all'] as const)" :key="count"><input v-model="form.questionCount" type="radio" name="count" :value="count"><span>{{ count === 'all' ? 'All' : count }}</span></label></div><small>The available questions are used when a set contains fewer than your choice.</small></fieldset>
       <div class="form-grid">
@@ -53,5 +57,6 @@ async function start(): Promise<void> {
       <p v-if="error" class="notice error">{{ error }}</p>
       <button class="button primary large full" type="submit" :disabled="store.loading || !selectedSet">{{ store.loading ? 'Loading questions…' : 'Start test →' }}</button>
     </form>
+    <p v-else-if="error" class="notice error">{{ error }}</p>
   </div>
 </template>

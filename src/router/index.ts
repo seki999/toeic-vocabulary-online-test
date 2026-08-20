@@ -21,5 +21,5 @@ export default createRouter({
     { path: '/settings', component: SettingsView },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],
-  scrollBehavior: () => ({ top: 0 }),
+  scrollBehavior: (to) => to.hash ? ({ el: to.hash, top: 110 }) : ({ top: 0 }),
 })

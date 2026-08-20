@@ -36,7 +36,7 @@ onBeforeUnmount(() => { window.removeEventListener('keydown', handleKey); speech
 
 <template>
   <div v-if="store.currentQuestion && store.currentResponse && store.config" class="page test-page">
-    <div class="test-topbar"><button type="button" class="text-button" @click="router.push('/test/setup')">← Exit test</button><span class="test-mode">{{ store.config.mode }} mode</span><span>{{ store.responses.filter(r => r.selectedOptionId).length }} answered</span></div>
+    <div class="test-topbar"><button type="button" class="text-button" @click="router.push({ path: '/test/setup', query: { set: store.config.setId, type: store.config.testType } })">← Exit test</button><span class="test-mode">{{ store.config.mode }} mode</span><span>{{ store.responses.filter(r => r.selectedOptionId).length }} answered</span></div>
     <ProgressBar :current="store.currentIndex + 1" :total="store.questions.length" />
     <QuestionCard
       :question="store.currentQuestion"

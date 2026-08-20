@@ -36,15 +36,6 @@
       "vocabulary": "set001/vocabulary.md",
       "listening": "set001/listening.md",
       "reading": "set001/reading.md"
-    },
-    {
-      "id": "demo",
-      "name": "TOEIC Context Starter",
-      "description": "Six business words across vocabulary, listening, and short reading.",
-      "wordCount": 6,
-      "vocabulary": "demo/vocabulary.md",
-      "listening": "demo/listening.md",
-      "reading": "demo/reading.md"
     }
   ]
 }

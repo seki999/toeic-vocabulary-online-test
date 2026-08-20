@@ -17,6 +17,6 @@ function clear(): void {
     <div v-if="history.length" class="history-list">
       <article v-for="result in history" :key="result.id"><span class="type-badge">{{ result.testType }}</span><div><strong>{{ result.setId }}</strong><small>{{ new Date(result.completedAt).toLocaleString() }} · {{ result.mode }} mode</small></div><div class="history-score"><b>{{ scoreResult(result).accuracy }}%</b><span>{{ scoreResult(result).correct }} / {{ scoreResult(result).total }}</span></div></article>
     </div>
-    <div v-else class="empty-state surface"><h2>No test history</h2><p>Your completed sessions will appear here.</p><RouterLink class="button primary" to="/test/setup">Start your first test</RouterLink></div>
+    <div v-else class="empty-state surface"><h2>No test history</h2><p>Your completed sessions will appear here.</p><RouterLink class="button primary" :to="{ path: '/', hash: '#question-sets' }">Choose a question set</RouterLink></div>
   </div>
 </template>

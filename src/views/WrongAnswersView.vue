@@ -26,6 +26,6 @@ function retry(responses: QuestionResponse[]): void {
   <div class="page">
     <div class="page-title split"><div><span class="kicker">Turn misses into mastery</span><h1>Wrong answers</h1><p>The latest missed attempt for each question is shown.</p></div><button v-if="wrong.length" type="button" class="button primary" @click="retry(wrong)">Retry all wrong questions</button></div>
     <div v-if="wrong.length" class="wrong-grid"><article v-for="response in wrong" :key="response.question.id" class="surface wrong-card"><div><span class="type-badge">{{ response.question.type }}</span><strong>{{ response.question.target }}</strong></div><h2>{{ response.question.question }}</h2><dl><div><dt>Your answer</dt><dd class="bad-text">{{ answerText(response, response.selectedOptionId) }}</dd></div><div><dt>Correct answer</dt><dd class="good-text">{{ answerText(response, response.question.answer) }}</dd></div></dl><p>{{ response.question.explanation }}</p><button class="text-button" type="button" @click="retry([response])">Retry this question →</button></article></div>
-    <div v-else class="empty-state surface"><h2>No wrong answers</h2><p>Complete a test and missed questions will appear here.</p><RouterLink class="button primary" to="/test/setup">Start a test</RouterLink></div>
+    <div v-else class="empty-state surface"><h2>No wrong answers</h2><p>Complete a test and missed questions will appear here.</p><RouterLink class="button primary" :to="{ path: '/', hash: '#question-sets' }">Choose a question set</RouterLink></div>
   </div>
 </template>

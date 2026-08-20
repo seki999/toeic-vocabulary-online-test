@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue'
 import { RouterLink } from 'vue-router'
-import type { QuestionIndex, TestType } from '@/models'
+import type { QuestionIndex } from '@/models'
 import { loadQuestionIndex } from '@/services/questionLoader'
 import { storageService } from '@/services/storageService'
 import { calculateWordStatistics, scoreResult } from '@/services/statisticsService'
@@ -16,12 +16,7 @@ const average = computed(() => {
   const correct = state.history.reduce((sum, result) => sum + scoreResult(result).correct, 0)
   return totalAnswers ? Math.round(correct / totalAnswers * 100) : 0
 })
-const modules: Array<{ type: TestType; icon: string; title: string; description: string }> = [
-  { type: 'vocabulary', icon: 'Aa', title: 'Vocabulary Test', description: 'Collocations, usage, and meaning in context.' },
-  { type: 'listening', icon: '◖)', title: 'Listening Test', description: 'Hear real workplace English before seeing the transcript.' },
-  { type: 'reading', icon: '¶', title: 'Reading Test', description: 'Short TOEIC-style messages, notices, and emails.' },
-  { type: 'mixed', icon: '✦', title: 'Mixed Test', description: 'Build balanced mastery across all three skills.' },
-]
+const questionSets = computed(() => [...(index.value?.sets ?? [])].sort((a, b) => a.id.localeCompare(b.id)))
 onMounted(async () => {
   try { index.value = await loadQuestionIndex() }
   catch (reason) { error.value = reason instanceof Error ? reason.message : 'Unable to load question sets.' }
@@ -35,7 +30,7 @@ onMounted(async () => {
         <span class="kicker">TOEIC vocabulary, understood in context</span>
         <h1>Know the word.<br><em>Use the meaning.</em></h1>
         <p>Train the vocabulary decisions that matter in meetings, travel, contracts, customer service, and the TOEIC test.</p>
-        <RouterLink class="button primary large" to="/test/setup">Start a test <span>→</span></RouterLink>
+        <a class="button primary large" href="#question-sets">Choose a question set <span>↓</span></a>
       </div>
       <div class="mastery-visual" aria-label="Vocabulary mastery connects vocabulary, listening, and reading">
         <div class="mastery-center">WORD<br><strong>MASTERY</strong></div>
@@ -50,13 +45,15 @@ onMounted(async () => {
       <StatCard label="Weak words" :value="weak.length" note="Below 70% accuracy" />
     </section>
 
-    <section class="section-heading"><div><span class="kicker">Choose your focus</span><h2>Four ways to practice</h2></div><span v-if="index">{{ index.sets.length }} question set available</span></section>
+    <section id="question-sets" class="section-heading"><div><span class="kicker">Step 1 · Choose a question set</span><h2>Select Set 001–004</h2></div><span v-if="index">{{ index.sets.length }} question sets available</span></section>
     <p v-if="error" class="notice error">{{ error }}</p>
-    <div class="module-grid">
-      <RouterLink v-for="module in modules" :key="module.type" class="module-card" :to="{ path: '/test/setup', query: { type: module.type } }">
-        <span class="module-icon">{{ module.icon }}</span>
-        <span class="module-number">0{{ modules.indexOf(module) + 1 }}</span>
-        <h3>{{ module.title }}</h3><p>{{ module.description }}</p><strong>Configure test →</strong>
+    <div class="set-grid">
+      <RouterLink v-for="set in questionSets" :key="set.id" class="set-card" :to="{ path: '/test/setup', query: { set: set.id } }">
+        <span class="set-number">SET {{ set.id.slice(-3) }}</span>
+        <span class="set-count">{{ set.wordCount }}<small>words</small></span>
+        <h3>{{ set.name }}</h3>
+        <p>{{ set.description }}</p>
+        <strong>Choose this set <span>→</span></strong>
       </RouterLink>
     </div>
 
