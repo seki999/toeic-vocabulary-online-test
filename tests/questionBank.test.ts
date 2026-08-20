@@ -10,7 +10,7 @@ describe('every indexed question set', () => {
   const indexPath = resolve(process.cwd(), 'public/questions/index.json')
   const index = JSON.parse(readFileSync(indexPath, 'utf8')) as QuestionIndex
   it('contains only the four full question sets', () => {
-    expect(index.sets.map((set) => set.id)).toEqual(['set004', 'set003', 'set002', 'set001'])
+    expect(index.sets.map((set) => set.id)).toEqual(['set005','set004', 'set003', 'set002', 'set001'])
   })
   for (const set of index.sets) {
     for (const type of ['vocabulary', 'listening', 'reading'] as QuestionType[]) {
