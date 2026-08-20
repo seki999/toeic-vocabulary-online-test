@@ -135,9 +135,15 @@ fieldset > small { display: block; color: var(--muted); margin-top: 8px; }
 .test-page { width: min(900px, calc(100% - 40px)); padding-top: 30px; }
 .test-topbar { display: flex; align-items: center; justify-content: space-between; color: var(--muted); font-size: 12px; }
 .test-mode { padding: 6px 10px; background: #e8eff1; color: var(--navy); text-transform: uppercase; letter-spacing: .1em; font-weight: 800; }
-.progress-wrap { margin: 23px 0; }
-.progress-label { display: flex; justify-content: space-between; color: var(--muted); font-size: 12px; margin-bottom: 8px; }
+.progress-wrap { margin: 23px 0; padding: 18px 22px 0; background: #fff; border: 1px solid var(--line); box-shadow: 0 8px 24px rgba(23,50,77,.05); }
+.progress-label { min-height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 20px; color: var(--muted); }
+.progress-count { display: flex; align-items: baseline; gap: 9px; color: var(--ink); }
+.progress-count small { color: var(--muted); font-size: 11px; font-style: normal; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.progress-count strong { font: 800 31px 'Libre Franklin'; line-height: 1; }
+.progress-count i { color: var(--muted); font-size: 13px; font-style: normal; }
+.progress-percent { font-size: 12px; font-weight: 700; }
 .progress-track, .mini-track { height: 5px; background: #dce5e8; overflow: hidden; }
+.progress-wrap .progress-track { margin: 13px -22px 0; height: 7px; }
 .progress-track > span, .mini-track > span { height: 100%; display: block; background: var(--teal); transition: width .25s; }
 .question-card { padding: clamp(26px, 5vw, 52px); background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); }
 .question-meta { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .09em; }
@@ -234,10 +240,15 @@ fieldset > small { display: block; color: var(--muted); margin-top: 8px; }
   .button { min-height: 60px; padding-inline: 27px; font-size: 18px; }
   .button.large { min-height: 74px; padding-inline: 36px; font-size: 20px; }
 
-  .test-topbar, .progress-label { font-size: 17px; }
+  .test-topbar { font-size: 17px; }
   .test-mode { padding: 8px 13px; }
-  .progress-wrap { margin: 30px 0; }
-  .progress-track { height: 7px; }
+  .progress-wrap { margin: 30px 0; padding: 25px 32px 0; }
+  .progress-label { min-height: 72px; }
+  .progress-count { gap: 13px; }
+  .progress-count small { font-size: 16px; }
+  .progress-count strong { font-size: 46px; }
+  .progress-count i, .progress-percent { font-size: 18px; }
+  .progress-wrap .progress-track { height: 9px; margin: 18px -32px 0; }
   .question-card { padding: 62px; }
   .question-meta { gap: 13px; font-size: 14px; }
   .type-badge { padding: 8px 12px; font-size: 12px; }
@@ -264,6 +275,7 @@ fieldset > small { display: block; color: var(--muted); margin-top: 8px; }
   .page { width: min(100% - 28px, 1200px); padding-top: 35px; }.site-header { display: block; }.site-header nav { max-width: 100%; margin-top: 12px; }.site-header nav a { padding: 8px; font-size: 11px; }
   .hero { padding: 34px 25px; min-height: 420px; }.stats-grid { margin: 0 0 45px; }.module-grid, .set-grid, .stats-grid { grid-template-columns: 1fr; }.stat-card { border-right: 0; border-bottom: 1px solid var(--line); }
   .set-card { min-height: 230px; padding: 24px; }.selected-set { align-items: flex-start; flex-direction: column; }
+  .progress-wrap { padding: 15px 16px 0; }.progress-wrap .progress-track { margin: 11px -16px 0; }.progress-count { gap: 7px; }.progress-count strong { font-size: 27px; }.progress-percent { font-size: 11px; }
   .segmented.four { grid-template-columns: repeat(2, 1fr); }.segmented.four span { border-bottom: 1px solid #bdcbcf; }.form-grid, .mode-grid { grid-template-columns: 1fr; }.setup-card, .surface { padding: 22px; }
   .page-title.split, .section-heading { align-items: flex-start; flex-direction: column; }.test-actions { flex-wrap: wrap; }.keyboard-hint { width: 100%; order: 3; }.question-card { padding: 23px 18px; }
   .result-hero { padding: 30px 20px; flex-direction: column; text-align: center; }.result-counts { justify-content: center; }.score-ring { min-width: 150px; height: 150px; }.score-ring::before { width: 118px; height: 118px; }
