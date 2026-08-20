@@ -19,7 +19,10 @@ D. Product engineering
 ### Answer
 C
 ### Explanation
-The curriculum lists three management topics.
+该课程列出了三个管理主题。
+### Chinese
+听力原文翻译：说话人1：新的主管培训课程将涵盖哪些内容？
+说话人2：其课程包括辅导、预算和冲突解决。
 ---
 
 ## QUESTION L002
@@ -40,7 +43,9 @@ D. The airline lacked pilots
 ### Answer
 A
 ### Explanation
-A monopoly would leave one airline in control.
+垄断将使一家航空公司获得控制权。
+### Chinese
+听力原文翻译：监管机构阻止了此次收购，因为这可能会让一家航空公司垄断该岛航线。
 ---
 
 ## QUESTION L003
@@ -62,7 +67,10 @@ D. Record the factory’s history
 ### Answer
 D
 ### Explanation
-It will chronicle changes over time.
+它将记录随时间的变化。
+### Chinese
+听力原文翻译：说话人1：为什么要采访退休员工？
+说话人2：我正在写一份报告，记录工厂五十年来的变化。
 ---
 
 ## QUESTION L004
@@ -83,7 +91,9 @@ D. Employee applications
 ### Answer
 B
 ### Explanation
-A chronicle is an account of events over time.
+编年史是对一段时间内发生的事件的记录。
+### Chinese
+听力原文翻译：博物馆商店出售铁路公司一世纪的摄影编年史。
 ---
 
 ## QUESTION L005
@@ -105,7 +115,10 @@ D. Demand exceeded supply
 ### Answer
 B
 ### Explanation
-Fierce competition pressured the company.
+激烈的竞争给公司带来了压力。
+### Chinese
+听力原文翻译：说话人1：为什么我们要降低订阅价格？
+说话人2：竞争很激烈，两个竞争对手推出了更便宜的计划。
 ---
 
 ## QUESTION L006
@@ -126,7 +139,9 @@ D. Use up the filter reserve
 ### Answer
 D
 ### Explanation
-Deplete means use up the supply.
+耗尽意味着耗尽供应。
+### Chinese
+听力原文翻译：今天完成这个异常大的订单将耗尽我们所有的备用过滤器储备。
 ---
 
 ## QUESTION L007
@@ -148,7 +163,10 @@ D. Highly innovative
 ### Answer
 A
 ### Explanation
-The period involved disruption and rapid change.
+这一时期充满了混乱和快速变化。
+### Chinese
+听力原文翻译：说话人1：公司去年的情况恢复了吗？
+说话人2：是的。经过一段动荡的罢工和领导层变动之后，销售再次稳定下来。
 ---
 
 ## QUESTION L008
@@ -169,7 +187,9 @@ D. Lower equipment prices
 ### Answer
 C
 ### Explanation
-Hamper means obstruct an effort.
+Hamper的意思是阻碍努力。
+### Chinese
+听力原文翻译：海关延误可能会影响我们在周五之前交付展览设备的能力。
 ---
 
 ## QUESTION L009
@@ -191,7 +211,10 @@ D. A basket of food products
 ### Answer
 D
 ### Explanation
-The hamper is a gift basket.
+礼篮是一个礼品篮。
+### Chinese
+听力原文翻译：说话人1：抽奖奖品是什么？
+说话人2：节日礼篮，里面装满了咖啡、饼干和当地蜜饯。
 ---
 
 ## QUESTION L010
@@ -212,7 +235,9 @@ D. Customer locations
 ### Answer
 B
 ### Explanation
-A hierarchy shows ranked organizational levels.
+层次结构显示排列的组织级别。
+### Chinese
+听力原文翻译：组织结构图层次清晰，分公司经理向区域总监汇报。
 ---
 
 ## QUESTION L011
@@ -234,7 +259,10 @@ D. A government editor
 ### Answer
 C
 ### Explanation
-A tycoon is a wealthy, influential businessperson.
+大亨是富有、有影响力的商人。
+### Chinese
+听力原文翻译：说话人1：谁收购了陷入困境的报业集团？
+说话人2：一位科技大亨，已经拥有多家媒体公司。
 ---
 
 ## QUESTION L012
@@ -255,7 +283,9 @@ D. Its service fee
 ### Answer
 A
 ### Explanation
-A stake is an ownership interest.
+股权是所有者权益。
+### Chinese
+听力原文翻译：该养老基金出售了其在该电信公司的一半股份。
 ---
 
 ## QUESTION L013
@@ -277,7 +307,10 @@ D. Today’s weather
 ### Answer
 A
 ### Explanation
-At stake means at risk.
+处于危险之中意味着处于危险之中。
+### Chinese
+听力原文翻译：说话人1：为什么大家都担心投票？
+说话人2：整个项目的未来岌岌可危。
 ---
 
 ## QUESTION L014
@@ -298,7 +331,9 @@ D. Withdraw from energy
 ### Answer
 C
 ### Explanation
-Stake a claim means assert a position or right.
+提出主张意味着主张立场或权利。
+### Chinese
+听力原文翻译：通过尽早提交申请，该公司希望在新兴的氢市场占据一席之地。
 ---
 
 ## QUESTION L015
@@ -320,7 +355,10 @@ D. Late customer payments
 ### Answer
 B
 ### Explanation
-The orders may have dishonestly influenced prices.
+这些订单可能不诚实地影响了价格。
+### Chinese
+听力原文翻译：说话人1：为什么暂停交易？
+说话人2：监管部门在多起协调订单中发现价格操纵迹象。
 ---
 
 ## QUESTION L016
@@ -341,7 +379,9 @@ D. They rise and fall
 ### Answer
 D
 ### Explanation
-Fluctuate means vary upward and downward.
+波动是指向上和向下变化。
+### Chinese
+听力原文翻译：随着燃料价格和需求的变化，电力成本每月都会波动。
 ---
 
 ## QUESTION L017
@@ -363,7 +403,10 @@ D. Prices are always high
 ### Answer
 C
 ### Explanation
-Erratic timing is inconsistent.
+不稳定的时间不一致。
+### Chinese
+听力原文翻译：说话人1：我们可以信赖这个供应商吗？
+说话人2：它的交货时间表不稳定——订单一周早到，下一周晚到。
 ---
 
 ## QUESTION L018
@@ -384,7 +427,9 @@ D. Wages were reduced
 ### Answer
 A
 ### Explanation
-A stalemate is a deadlock.
+僵局就是僵局。
+### Chinese
+听力原文翻译：由于双方均不接受拟议的妥协方案，工资谈判陷入僵局。
 ---
 
 ## QUESTION L019
@@ -406,7 +451,10 @@ D. Important developments soon
 ### Answer
 D
 ### Explanation
-On the horizon means expected soon.
+On the Horizo​​n 意味着即将到来。
+### Chinese
+听力原文翻译：说话人1：为什么我们要增加研究预算？
+说话人2：电池技术的重大变革即将到来。
 ---
 
 ## QUESTION L020
@@ -427,7 +475,9 @@ D. It reduced her duties
 ### Answer
 B
 ### Explanation
-Her horizons—knowledge and outlook—expanded.
+她的视野——知识和视野—​​—扩大了。
+### Chinese
+听力原文翻译：出国工作拓宽了米娜的视野，让她接触到了陌生的商业实践。
 ---
 
 ## QUESTION L021
@@ -449,7 +499,10 @@ D. Customers requested refunds
 ### Answer
 B
 ### Explanation
-Recede means diminish gradually.
+后退的意思是逐渐减少。
+### Chinese
+听力原文翻译：说话人1：客户还反映登录失败吗？
+说话人2：昨天的更新后，投诉开始减少。
 ---
 
 ## QUESTION L022
@@ -470,7 +523,9 @@ D. Send the item sooner
 ### Answer
 D
 ### Explanation
-Expedite means speed up.
+Expedite就是加速的意思。
+### Chinese
+听力原文翻译：请将换货标记为紧急，以便仓库加快发货。
 ---
 
 ## QUESTION L023
@@ -492,7 +547,10 @@ D. A new receipt format
 ### Answer
 A
 ### Explanation
-The evidence may warrant, or justify, an audit.
+这些证据可能保证或证明审计的合理性。
+### Chinese
+听力原文翻译：说话人1：缺少一张收据重要吗？
+说话人2：结合重复付款，可能需要进行全面审计。
 ---
 
 ## QUESTION L024
@@ -513,7 +571,9 @@ D. A patent application
 ### Answer
 C
 ### Explanation
-A warrant officially authorizes a search.
+搜查令正式授权搜查。
+### Chinese
+听力原文翻译：警方在进入公司档案室之前出示了搜查令。
 ---
 
 ## QUESTION L025
@@ -535,7 +595,10 @@ D. Extremely well
 ### Answer
 D
 ### Explanation
-Sizzling informally means exciting and successful.
+Sizzling 非正式地意味着令人兴奋和成功。
+### Chinese
+听力原文翻译：说话人1：新餐厅开业一周怎么样？
+说话人2： 热腾腾——每张桌子都订满了，评论也很好。
 ---
 
 ## QUESTION L026
@@ -556,7 +619,9 @@ D. A shipping fee
 ### Answer
 B
 ### Explanation
-The benchmark is the comparison standard.
+基准是比较的标准。
+### Chinese
+听力原文翻译：24 小时响应时间是我们处理标准支持请求的基准。
 ---
 
 ## QUESTION L027
@@ -578,7 +643,10 @@ D. Stop measuring energy
 ### Answer
 C
 ### Explanation
-Benchmarking compares performance with a standard.
+基准测试将性能与标准进行比较。
+### Chinese
+听力原文翻译：说话人1：我们将如何评估我们的能源使用情况？
+说话人2：我们会将其与类似的办公楼进行对标。
 ---
 
 ## QUESTION L028
@@ -599,7 +667,9 @@ D. A search order
 ### Answer
 A
 ### Explanation
-A patent protects an invention.
+专利保护发明。
+### Chinese
+听力原文翻译：该专利可防止竞争对手未经许可制造发明人的阀门。
 ---
 
 ## QUESTION L029
@@ -621,7 +691,10 @@ D. The markets will close
 ### Answer
 A
 ### Explanation
-The team will apply to patent the process.
+该团队将为该工艺申请专利。
+### Chinese
+听力原文翻译：说话人1：我们现在可以许可该流程吗？
+说话人2：首先，法律团队希望在我们的主要市场申请专利。
 ---
 
 ## QUESTION L030
@@ -642,7 +715,9 @@ D. The figures were patented
 ### Answer
 C
 ### Explanation
-Patent here means obvious.
+专利在这里的意思是显而易见的。
+### Chinese
+听力原文翻译：该报告显示了对基本会计控制的明显忽视。
 ---
 
 ## QUESTION L031
@@ -664,7 +739,10 @@ D. A competitor’s machine
 ### Answer
 B
 ### Explanation
-A prototype is an early model.
+原型是早期的模型。
+### Chinese
+听力原文翻译：说话人1：这是最后一款咖啡机吗？
+说话人2：不，它是用于测试控制器和水箱的原型。
 ---
 
 ## QUESTION L032
@@ -685,7 +763,9 @@ D. Violating legal rights
 ### Answer
 D
 ### Explanation
-Infringe means violate a right.
+侵犯是指侵犯权利。
+### Chinese
+听力原文翻译：复制包装设计可能会侵犯竞争对手的商标。
 ---
 
 ## QUESTION L033
@@ -707,7 +787,10 @@ D. Replace the teams
 ### Answer
 C
 ### Explanation
-Facilitate means make easier.
+便利意味着让事情变得更容易。
+### Chinese
+听力原文翻译：说话人1：为什么要添加实时翻译？
+说话人2：这将促进四个国家团队之间的讨论。
 ---
 
 ## QUESTION L034
@@ -728,7 +811,9 @@ D. Inventory increased
 ### Answer
 A
 ### Explanation
-A burst is sudden intense activity.
+突发是突然的剧烈活动。
+### Chinese
+听力原文翻译：名人的产品评论后，网上订单激增。
 ---
 
 ## QUESTION L035
@@ -750,7 +835,10 @@ D. A pipe broke open
 ### Answer
 D
 ### Explanation
-The pipe burst under pressure.
+管道在压力下爆裂。
+### Chinese
+听力原文翻译：说话人1：地下室为何关闭？
+说话人2：暖气管爆裂，水损坏了储藏室。
 ---
 
 ## QUESTION L036
@@ -771,7 +859,9 @@ D. Colors will be changed
 ### Answer
 B
 ### Explanation
-Engraving cuts text into a hard surface.
+雕刻将文本切割到坚硬的表面上。
+### Chinese
+听力原文翻译：供应商将在每个奖项上刻上获奖者的名字。
 ---
 
 ## QUESTION L037
@@ -793,7 +883,10 @@ D. Petroleum fuel
 ### Answer
 B
 ### Explanation
-Semiconductor chips are required components.
+半导体芯片是必需的组件。
+### Chinese
+听力原文翻译：说话人1：家电生产为何延迟？
+说话人2：工厂无法获得足够的半导体芯片。
 ---
 
 ## QUESTION L038
@@ -814,7 +907,9 @@ D. Crude oil
 ### Answer
 D
 ### Explanation
-Petroleum is naturally occurring oil.
+石油是天然存在的油。
+### Chinese
+听力原文翻译：炼油厂将石油转化为汽油、柴油和化学成分。
 ---
 
 ## QUESTION L039
@@ -836,7 +931,10 @@ D. A shipping agency
 ### Answer
 A
 ### Explanation
-A pharmaceutical company develops medicines.
+一家制药公司开发药品。
+### Chinese
+听力原文翻译：说话人1：新实验室是谁租用的？
+说话人2：一家开发过敏治疗药物的制药公司。
 ---
 
 ## QUESTION L040
@@ -857,7 +955,9 @@ D. Computer chips
 ### Answer
 C
 ### Explanation
-Pharmaceuticals are medicines.
+药品就是药品。
+### Chinese
+听力原文翻译：这些药品在运输过程中必须保持冷藏状态。
 ---
 
 ## QUESTION L041
@@ -879,7 +979,10 @@ D. Vaccination
 ### Answer
 D
 ### Explanation
-Inoculate means vaccinate.
+接种是指接种疫苗。
+### Chinese
+听力原文翻译：说话人1：在执行任务之前我需要接种疫苗吗？
+说话人2：诊所建议您接种黄热病疫苗。
 ---
 
 ## QUESTION L042
@@ -900,7 +1003,9 @@ D. Price changes
 ### Answer
 B
 ### Explanation
-Terminology is specialized vocabulary.
+术语是专业词汇。
+### Chinese
+听力原文翻译：该术语表解释了新合同员工可能不认识的法律术语。
 ---
 
 ## QUESTION L043
@@ -922,7 +1027,10 @@ D. She owns the software
 ### Answer
 C
 ### Explanation
-Wizard informally means expert.
+向导非正式地意思是专家。
+### Chinese
+听力原文翻译：说话人1：谁可以修复这个复杂的电子表格？
+说话人2：问问 Priya——她是一位 Excel 奇才。
 ---
 
 ## QUESTION L044
@@ -943,7 +1051,9 @@ D. A training manager
 ### Answer
 A
 ### Explanation
-A wizard guides users step by step.
+向导将逐步指导用户。
+### Chinese
+听力原文翻译：设置向导会询问五个问题，然后自动配置打印机。
 ---
 
 ## QUESTION L045
@@ -965,7 +1075,10 @@ D. It fluctuated slightly
 ### Answer
 A
 ### Explanation
-Nosedived means fell rapidly.
+暴跌意味着迅速下跌。
+### Chinese
+听力原文翻译：说话人1：安全召回后发生了什么？
+说话人2：一小时内该厂商股价暴跌。
 ---
 
 ## QUESTION L046
@@ -986,7 +1099,9 @@ D. Renovations finished early
 ### Answer
 C
 ### Explanation
-A nosedive is a steep decline.
+急剧下降是指急剧下降。
+### Chinese
+听力原文翻译：预订量的突然锐减导致度假村关闭了一栋建筑过冬。
 ---
 
 ## QUESTION L047
@@ -1008,7 +1123,10 @@ D. Packaging damage
 ### Answer
 B
 ### Explanation
-Some bacteria cause illness.
+有些细菌会导致疾病。
+### Chinese
+听力原文翻译：说话人1：为什么生肉和蔬菜要分开存放？
+说话人2：防止有害细菌传播到即食食品中。
 ---
 
 ## QUESTION L048
@@ -1029,7 +1147,9 @@ D. The illness can pass to others
 ### Answer
 D
 ### Explanation
-Contagious diseases spread between people.
+传染病在人与人之间传播。
+### Chinese
+听力原文翻译：患有传染性感染的员工应避开办公室，直到不再传播病毒为止。
 ---
 
 ## QUESTION L049
@@ -1051,7 +1171,10 @@ D. A financial reward
 ### Answer
 C
 ### Explanation
-The enthusiasm spread from person to person.
+热情从一个人传到另一个人。
+### Chinese
+听力原文翻译：说话人1：为什么大家都对志愿者活动感到兴奋？
+说话人2：组织者的热情很有感染力。
 ---
 
 ## QUESTION L050
@@ -1072,7 +1195,9 @@ D. A broken bone
 ### Answer
 A
 ### Explanation
-A stroke is a medical emergency.
+中风是一种医疗紧急情况。
+### Chinese
+听力原文翻译：保险研讨会解释了如何识别中风的早期迹象并致电紧急服务。
 ---
 
 ## QUESTION L051
@@ -1094,7 +1219,10 @@ D. Each hand movement of the tool
 ### Answer
 D
 ### Explanation
-A stroke is one movement made by a tool.
+笔划是工具进行的一次运动。
+### Chinese
+听力原文翻译：说话人1：为什么每个刻的字母看起来都独一无二？
+说话人2：工匠亲手完成每一道工序。
 ---
 
 ## QUESTION L052
@@ -1115,5 +1243,7 @@ D. The store needed repairs
 ### Answer
 B
 ### Explanation
-A stroke of luck is an unexpected fortunate event.
+幸运是意外的幸运事件。
+### Chinese
+听力原文翻译：能保住这家空置的街角商店是一件幸运的事，因为另外两名租户也退出了。
 ---

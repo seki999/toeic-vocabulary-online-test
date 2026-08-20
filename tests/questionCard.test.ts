@@ -1,0 +1,31 @@
+import { shallowMount } from '@vue/test-utils'
+import { describe, expect, it } from 'vitest'
+import QuestionCard from '../src/components/QuestionCard.vue'
+import type { ListeningQuestion } from '../src/models'
+
+const question: ListeningQuestion = {
+  id: 'set001:listening:L001', sourceId: 'L001', setId: 'set001', type: 'listening', target: 'waive', format: 'dialogue',
+  audioText: 'Speaker 1: Is there a fee?\nSpeaker 2: No, the manager will waive it.',
+  question: 'What will the manager do?',
+  options: [{ id: 'A', text: 'Remove the fee' }, { id: 'B', text: 'Add a fee' }, { id: 'C', text: 'Delay payment' }, { id: 'D', text: 'Close the account' }],
+  answer: 'A', explanation: '经理取消了付款要求；waive 在这里表示“免除”。',
+  chinese: '听力原文翻译：说话人1：需要付费吗？\n说话人2：不需要，经理会免除这项费用。',
+}
+
+describe('QuestionCard Chinese learning content', () => {
+  it('shows the Chinese transcript when the listener reveals the source', async () => {
+    const wrapper = shallowMount(QuestionCard, { props: { question, reveal: false, locked: false } })
+    await wrapper.get('button.text-button').trigger('click')
+    expect(wrapper.text()).toContain('Speaker 1: Is there a fee?')
+    expect(wrapper.text()).toContain('中文翻译')
+    expect(wrapper.text()).toContain('说话人1：需要付费吗？')
+  })
+
+  it('labels the Chinese explanation and full translation after answering', () => {
+    const wrapper = shallowMount(QuestionCard, { props: { question, selected: 'A', reveal: true, locked: true } })
+    expect(wrapper.text()).toContain('中文讲解')
+    expect(wrapper.text()).toContain('经理取消了付款要求')
+    expect(wrapper.text()).toContain('听力原文翻译')
+    expect(wrapper.text()).toContain('说话人2：不需要')
+  })
+})

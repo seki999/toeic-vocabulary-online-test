@@ -21,6 +21,10 @@ describe('every indexed question set', () => {
         expect(questions).toHaveLength(set.wordCount)
         expect(questions.every((question) => question.type === type)).toBe(true)
         expect(new Set(questions.map((question) => question.id))).toHaveLength(set.wordCount)
+        expect(questions.every((question) => /[\u3400-\u9fff]/.test(question.explanation))).toBe(true)
+        expect(questions.every((question) => /[\u3400-\u9fff]/.test(question.chinese ?? ''))).toBe(true)
+        const prefix = type === 'vocabulary' ? '英语句子意思：' : type === 'listening' ? '听力原文翻译：' : '阅读短文翻译：'
+        expect(questions.every((question) => question.chinese?.startsWith(prefix))).toBe(true)
       })
     }
   }

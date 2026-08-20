@@ -20,7 +20,11 @@ D. Manage a finance department
 ### Answer
 C
 ### Explanation
-The curriculum must be completed first.
+必须先完成课程。
+### Chinese
+阅读短文翻译：领导力学院
+
+为期六周的课程将在线金融课程与现场辅导实践相结合。参与者必须在展示最终改进项目之前完成每个模块。
 ---
 
 ## QUESTION R002
@@ -43,7 +47,11 @@ D. The route needed more vessels
 ### Answer
 A
 ### Explanation
-The merger could create a monopoly.
+合并可能会形成垄断。
+### Chinese
+阅读短文翻译：监管报告
+
+该委员会拒绝了合并，认为合并后的公司将垄断渡轮服务，并且可以在没有有意义竞争的情况下提高票价。
 ---
 
 ## QUESTION R003
@@ -66,7 +74,11 @@ D. To record company history
 ### Answer
 D
 ### Explanation
-The material will chronicle growth over time.
+该材料将记录随着时间​​的推移的增长。
+### Chinese
+阅读短文翻译：周年纪念项目
+
+请提交记录我们自 1995 年以来成长的照片和故事。选定的材料将出现在员工和客户的在线时间表中。
 ---
 
 ## QUESTION R004
@@ -89,7 +101,11 @@ D. New navigation software
 ### Answer
 B
 ### Explanation
-It is a chronicle of the firm’s history.
+这是该公司历史的编年史。
+### Chinese
+阅读短文翻译：书评
+
+《跨越太平洋》是一部生动的编年史，讲述了一家航运公司在成立的第一个百年里经历了战争、经济衰退和快速技术变革而幸存下来的故事。
 ---
 
 ## QUESTION R005
@@ -112,7 +128,11 @@ D. Protected small operators
 ### Answer
 B
 ### Explanation
-Fierce rivalry produced lower fees and faster service.
+激烈的竞争带来了更低的费用和更快的服务。
+### Chinese
+阅读短文翻译：市场动态
+
+食品配送服务之间的激烈竞争降低了费用并缩短了配送时间。然而，规模较小的运营商正在努力为必要的技术提供资金。
 ---
 
 ## QUESTION R006
@@ -135,7 +155,11 @@ D. Stock will soon be exhausted
 ### Answer
 D
 ### Explanation
-Existing reservations will deplete inventory.
+现有的预订将耗尽库存。
+### Chinese
+阅读短文翻译：库存提醒
+
+请勿批准 K 型的额外批量订单。当前的预订将在周四之前耗尽我们的库存，下一批货将在周一到达。
 ---
 
 ## QUESTION R007
@@ -158,7 +182,11 @@ D. Strong legal protection
 ### Answer
 A
 ### Explanation
-Tumultuous describes the disruptive launch.
+混乱描述了颠覆性的发布。
+### Chinese
+阅读短文翻译：公司简介
+
+在经历了一场以诉讼和高管离职为标志的动荡的推出之后，NovaPay 任命了新的领导层，并实现了第一个盈利季度。
 ---
 
 ## QUESTION R008
@@ -181,7 +209,11 @@ D. A shortage of wall designs
 ### Answer
 C
 ### Explanation
-Restrictions hamper, or hinder, overnight work.
+限制阻碍或妨碍通宵工作。
+### Chinese
+阅读短文翻译：项目备忘录
+
+噪音限制将阻碍夜间施工。承包商建议在场外预制墙体部分，以便在允许的时间内快速进行安装。
 ---
 
 ## QUESTION R009
@@ -204,7 +236,11 @@ D. A basket of specialty foods
 ### Answer
 D
 ### Explanation
-The hamper contains assorted food gifts.
+礼篮包含各种食品礼物。
+### Chinese
+阅读短文翻译：假日抽奖
+
+一等奖是一个美食礼篮，里面有来自当地生产商的茶、巧克力、奶酪和蜜饯。周五中午报名截止。
 ---
 
 ## QUESTION R010
@@ -227,7 +263,11 @@ D. The customer
 ### Answer
 B
 ### Explanation
-The hierarchy specifies levels of authority.
+层次结构指定了权限级别。
+### Chinese
+阅读短文翻译：报告指南
+
+问题应按照支持层次结构进行：首先向团队领导提出，然后向部门经理提出，最后向服务总监提出。
 ---
 
 ## QUESTION R011
@@ -250,7 +290,11 @@ D. A travel agency
 ### Answer
 C
 ### Explanation
-The tycoon acquired hotel properties.
+这位大亨收购了酒店财产。
+### Chinese
+阅读短文翻译：商业新闻
+
+房地产大亨朱莉娜 (Lena Cho) 收购了市中心的三家酒店，并宣布计划将其改造成商务旅客的长期住宿。
 ---
 
 ## QUESTION R012
@@ -273,7 +317,11 @@ D. Its energy prices
 ### Answer
 A
 ### Explanation
-Stake means ownership interest.
+股权是指所有者权益。
+### Chinese
+阅读短文翻译：投资者须知
+
+Meridian Capital 将其在 SunGrid 的股份从 12% 增加到 18%，但表示不打算寻求董事会控制权。
 ---
 
 ## QUESTION R013
@@ -296,7 +344,11 @@ D. A training course
 ### Answer
 A
 ### Explanation
-The jobs are at risk.
+这些工作面临风险。
+### Chinese
+阅读短文翻译：工厂更新
+
+管理层正在谈判紧急融资，五百个工作岗位岌岌可危。预计贷款人将在周五之前做出决定。
 ---
 
 ## QUESTION R014
@@ -319,7 +371,11 @@ D. To close overseas centers
 ### Answer
 C
 ### Explanation
-Atlas wants to stake a claim in the market.
+阿特拉斯希望在市场上占据一席之地。
+### Chinese
+阅读短文翻译：扩展说明
+
+通过在港口附近开设第一家维修中心，阿特拉斯希望在目前仅由海外提供服务的市场上占据一席之地。
 ---
 
 ## QUESTION R015
@@ -342,7 +398,11 @@ D. Customer files were lost
 ### Answer
 B
 ### Explanation
-The orders may indicate manipulation.
+这些订单可能表明存在操纵行为。
+### Chinese
+阅读短文翻译：合规警报
+
+收盘前几秒下达的异常订单表明可能存在市场操纵行为。交易记录已为监管机构保存。
 ---
 
 ## QUESTION R016
@@ -365,7 +425,11 @@ D. On winter weekends
 ### Answer
 D
 ### Explanation
-Rates fluctuate and fall during winter weekends.
+冬季周末价格会波动并下降。
+### Chinese
+阅读短文翻译：定价指南
+
+房价随需求而波动。会议周的费用较高，而冬季周末的价格通常最低。建议提前预订。
 ---
 
 ## QUESTION R017
@@ -388,7 +452,11 @@ D. Output is always too high
 ### Answer
 C
 ### Explanation
-Erratic output varies unpredictably.
+不稳定的输出变化不可预测。
+### Chinese
+阅读短文翻译：性能说明
+
+3 号线的产量仍然不稳定，每天的产量在 400 到 900 辆之间。维修人员今晚将检查其传感器。
 ---
 
 ## QUESTION R018
@@ -411,7 +479,11 @@ D. Management offered four percent
 ### Answer
 A
 ### Explanation
-The incompatible positions created a stalemate.
+不相容的立场造成了僵局。
+### Chinese
+阅读短文翻译：联盟更新
+
+谈判仍陷入僵局：管理层提出加薪百分之二，而工会则不会接受低于百分之四的加薪。
 ---
 
 ## QUESTION R019
@@ -434,7 +506,11 @@ D. Expected packaging regulations
 ### Answer
 D
 ### Explanation
-The rules are expected in the future.
+预计这些规则将在未来出台。
+### Chinese
+阅读短文翻译：策略备忘录
+
+更严格的包装规则即将出台。产品团队应该立即测试可回收材料，而不是等待法规出台。
 ---
 
 ## QUESTION R020
@@ -457,7 +533,11 @@ D. A shorter workweek
 ### Answer
 B
 ### Explanation
-The assignments broaden horizons.
+任务开阔了视野。
+### Chinese
+阅读短文翻译：全球轮换
+
+该计划通过在不熟悉的市场进行任务来拓宽员工的视野。申请人需要两年的服务经验和语言能力。
 ---
 
 ## QUESTION R021
@@ -480,7 +560,11 @@ D. Sizes became unavailable
 ### Answer
 B
 ### Explanation
-Requests receded gradually.
+要求逐渐减少。
+### Chinese
+阅读短文翻译：服务报告
+
+添加更清晰的尺码表后，退款请求继续减少。目前回报率已接近今年的最低水平。
 ---
 
 ## QUESTION R022
@@ -503,7 +587,11 @@ D. Sending the invoice early
 ### Answer
 D
 ### Explanation
-Early documents expedite the process.
+早期文件加快了这一过程。
+### Chinese
+阅读短文翻译：海关要求
+
+为了加快清关速度，请在飞机降落前发送商业发票。缺少产品代码将导致额外审核。
 ---
 
 ## QUESTION R023
@@ -526,7 +614,11 @@ D. Closing the audit
 ### Answer
 A
 ### Explanation
-The pattern may warrant investigation.
+这种模式可能值得调查。
+### Chinese
+阅读短文翻译：审计记录
+
+三张相同的供应商发票可能需要进一步调查。首先确认它们不是合法的分期付款。审查从周一开始。
 ---
 
 ## QUESTION R024
@@ -549,7 +641,11 @@ D. A chemical patent
 ### Answer
 C
 ### Explanation
-The warrant provided legal authorization.
+搜查令提供了法律授权。
+### Chinese
+阅读短文翻译：法律声明
+
+检查人员根据法院签发的搜查令进入仓库，授权他们搜查未注册的化学品。工作人员观察了搜查过程。
 ---
 
 ## QUESTION R025
@@ -572,7 +668,11 @@ D. Website traffic
 ### Answer
 D
 ### Explanation
-The exciting campaign drove visits.
+激动人心的活动带动了游客参观。
+### Chinese
+阅读短文翻译：活动回顾
+
+我们火热的发布视频在四天内吸引了 200 万次观看。网站访问量增加了两倍，但购买量仅略有增加。
 ---
 
 ## QUESTION R026
@@ -595,7 +695,11 @@ D. A refund rate
 ### Answer
 B
 ### Explanation
-It becomes the benchmark.
+它成为基准。
+### Chinese
+阅读短文翻译：服务标准
+
+表现最好的分支机构在一天内解决了 90% 的请求。我们将使用该结果作为明年的基准。
 ---
 
 ## QUESTION R027
@@ -618,7 +722,11 @@ D. Five factories closed
 ### Answer
 C
 ### Explanation
-Benchmarking revealed higher consumption.
+基准测试显示消费更高。
+### Chinese
+阅读短文翻译：可持续发展报告
+
+我们以五家类似工厂为基准比较了用水量。本厂用水量比基准高出 14%，因此已经开始节水审查。
 ---
 
 ## QUESTION R028
@@ -641,7 +749,11 @@ D. The sales price
 ### Answer
 A
 ### Explanation
-The patent protects the mechanism.
+该专利保护该机制。
+### Chinese
+阅读短文翻译：许可通知
+
+我们的专利涵盖折叠机构，而不是椅子的面料。其他制造商需要获得许可才能复制该机制，直到 2038 年。
 ---
 
 ## QUESTION R029
@@ -664,7 +776,11 @@ D. The countries should merge
 ### Answer
 A
 ### Explanation
-Legal protection should be considered first.
+首先应考虑法律保护。
+### Chinese
+阅读短文翻译：研究备忘录
+
+在发布该公式之前，确定我们是否可以为其申请专利。公开披露可能会削弱我们在某些国家的应用。
 ---
 
 ## QUESTION R030
@@ -687,7 +803,11 @@ D. The exit was newly patented
 ### Answer
 C
 ### Explanation
-Patent means obvious here.
+专利在这里意味着显而易见。
+### Chinese
+阅读短文翻译：检查发现
+
+紧急出口被堵塞，这显然是对安全规则的无视。管理层下令立即采取纠正措施。员工再培训立即开始。
 ---
 
 ## QUESTION R031
@@ -710,7 +830,11 @@ D. A competitor’s patent
 ### Answer
 B
 ### Explanation
-The prototype is tested before final design.
+在最终设计之前对原型进行测试。
+### Chinese
+阅读短文翻译：产品测试
+
+员工可以在周二尝试自行车锁原型。关于重量和控制的反馈将指导最终设计。
 ---
 
 ## QUESTION R032
@@ -733,7 +857,11 @@ D. Violation of copyright
 ### Answer
 D
 ### Explanation
-It may infringe legal rights.
+可能会侵犯合法权益。
+### Chinese
+阅读短文翻译：品牌政策
+
+在未检查其许可证的情况下，请勿使用在线找到的图像。未经授权的复制可能会侵犯创作者的版权。可能会提出法律索赔。
 ---
 
 ## QUESTION R033
@@ -756,7 +884,11 @@ D. Choose a new director
 ### Answer
 C
 ### Explanation
-The moderator facilitates cooperation.
+主持人促进合作。
+### Chinese
+阅读短文翻译：会议更新
+
+中立的主持人将主持明天的研讨会，帮助两个部门确定共同的优先事项并就责任达成一致。需出席。
 ---
 
 ## QUESTION R034
@@ -779,7 +911,11 @@ D. Sales declined steadily
 ### Answer
 A
 ### Explanation
-A burst created sudden demand.
+爆发创造了突然的需求。
+### Chinese
+阅读短文翻译：销售提醒
+
+早间广播播出后，订单激增。在下午班中增加两名包装工，以防止运输积压。
 ---
 
 ## QUESTION R035
@@ -802,7 +938,11 @@ D. A broken pipe caused damage
 ### Answer
 D
 ### Explanation
-The pipe burst suddenly.
+水管突然爆裂。
+### Chinese
+阅读短文翻译：保养报告
+
+档案室 B 上方的管道爆裂。湿记录正在干燥，该室将保持关闭状态以供检查。
 ---
 
 ## QUESTION R036
@@ -825,7 +965,11 @@ D. Employee salaries
 ### Answer
 B
 ### Explanation
-Names and dates will be engraved.
+名字和日期将被刻上。
+### Chinese
+阅读短文翻译：奖励顺序
+
+在每个牌匾上刻上员工的全名和服务日期。在发送最终列表之前验证拼写。
 ---
 
 ## QUESTION R037
@@ -848,7 +992,11 @@ D. Canceled orders
 ### Answer
 B
 ### Explanation
-Limited semiconductor chips are reserved.
+保留有限的半导体芯片。
+### Chinese
+阅读短文翻译：供应更新
+
+半导体短缺导致智能恒温器的生产推迟。现有芯片将保留用于已确认的医院订单。
 ---
 
 ## QUESTION R038
@@ -871,7 +1019,11 @@ D. Oil prices increased
 ### Answer
 D
 ### Explanation
-Diesel derives from petroleum.
+柴油是从石油中提炼出来的。
+### Chinese
+阅读短文翻译：能源报告
+
+石油价格上涨增加了运输费用，因为我们大多数卡车使用柴油。电动汽车试验将于下季度扩大。
 ---
 
 ## QUESTION R039
@@ -894,7 +1046,11 @@ D. A food distributor
 ### Answer
 A
 ### Explanation
-The pharmaceutical firm studies medicines.
+制药公司研究药物。
+### Chinese
+阅读短文翻译：新租户
+
+一家医药研究公司租用了三楼。其实验室将研究呼吸系统疾病药物。翻修工程将于下周开始。
 ---
 
 ## QUESTION R040
@@ -917,7 +1073,11 @@ D. Computer components
 ### Answer
 C
 ### Explanation
-Pharmaceuticals are medicinal products.
+药品是医药产品。
+### Chinese
+阅读短文翻译：运输说明
+
+将所有药物保持在 2 到 8 摄氏度之间。交货前必须报告温度偏差。每小时记录温度。
 ---
 
 ## QUESTION R041
@@ -940,7 +1100,11 @@ D. A vaccination
 ### Answer
 D
 ### Explanation
-They must be inoculated for protection.
+他们必须接种疫苗才能获得保护。
+### Chinese
+阅读短文翻译：旅游诊所
+
+分配到现场项目的员工必须接种甲型肝炎疫苗。每周三均可预约。诊所在204室。
 ---
 
 ## QUESTION R042
@@ -963,7 +1127,11 @@ D. To calculate premiums
 ### Answer
 B
 ### Explanation
-It explains field-specific terminology.
+它解释了特定领域的术语。
+### Chinese
+阅读短文翻译：入职说明
+
+新的理赔代理人应在接听电话之前查看保险术语表。它解释了政策文件中使用的缩写。
 ---
 
 ## QUESTION R043
@@ -986,7 +1154,11 @@ D. He performs at company events
 ### Answer
 C
 ### Explanation
-Wizard informally means expert.
+向导非正式地意思是专家。
+### Chinese
+阅读短文翻译：员工简介
+
+同事们称奥马尔为数据奇才，因为他可以在几分钟内将复杂的销售文件转变为清晰的仪表板。他还培训分析师。
 ---
 
 ## QUESTION R044
@@ -1009,7 +1181,11 @@ D. A support invoice
 ### Answer
 A
 ### Explanation
-The wizard guides setup.
+向导将指导设置。
+### Chinese
+阅读短文翻译：安装指南
+
+打开网络向导并选择“新建连接”。该工具将在保存之前测试您的设置。保持窗户打开。
 ---
 
 ## QUESTION R045
@@ -1032,7 +1208,11 @@ D. A successful patent
 ### Answer
 A
 ### Explanation
-Shares nosedived after failure.
+失败后股价暴跌。
+### Chinese
+阅读短文翻译：市场报告
+
+审判失败后，股价暴跌 28%。在公司宣布追加资金后，交易才稳定下来。两位投资者提供了支持。
 ---
 
 ## QUESTION R046
@@ -1055,7 +1235,11 @@ D. Advertising succeeded
 ### Answer
 C
 ### Explanation
-The nosedive was a steep decline.
+暴跌是急剧下降。
+### Chinese
+阅读短文翻译：旅游动态
+
+冬季预订量锐减促使航空公司减少航班。旅游官员正在准备联合广告活动。
 ---
 
 ## QUESTION R047
@@ -1078,7 +1262,11 @@ D. To increase capacity
 ### Answer
 B
 ### Explanation
-Moisture encourages bacteria.
+水分会滋生细菌。
+### Chinese
+阅读短文翻译：厨房须知
+
+每天清洗可重复使用的瓶子，因为细菌会在潮湿的容器中繁殖。存放前让每个瓶子完全干燥。
 ---
 
 ## QUESTION R048
@@ -1101,7 +1289,11 @@ D. They may spread the illness
 ### Answer
 D
 ### Explanation
-Contagious means easily spread.
+传染性是指容易传播。
+### Chinese
+阅读短文翻译：健康须知
+
+麻疹具有高度传染性。接触过的员工应在进入办公室之前致电诊所并遵循其隔离建议。
 ---
 
 ## QUESTION R049
@@ -1124,7 +1316,11 @@ D. She canceled weekend work
 ### Answer
 C
 ### Explanation
-Her positive feeling was contagious.
+她的积极情绪具有感染力。
+### Chinese
+阅读短文翻译：团队讯息
+
+事实证明，诺拉的乐观情绪具有感染力：在她的演讲结束后，志愿者在一小时内就填补了周末剩余的轮班。仔细遵循建议。
 ---
 
 ## QUESTION R050
@@ -1147,7 +1343,11 @@ D. Contagious-disease testing
 ### Answer
 A
 ### Explanation
-The plan covers stroke rehabilitation.
+该计划涵盖中风康复。
+### Chinese
+阅读短文翻译：福利通知
+
+该健康计划涵盖中风后的言语和活动治疗。前十次会议后需要事先授权。
 ---
 
 ## QUESTION R051
@@ -1170,7 +1370,11 @@ D. Overlapping painted lines
 ### Answer
 D
 ### Explanation
-Each stroke should be continuous.
+每个笔画应该是连续的。
+### Chinese
+阅读短文翻译：设计说明
+
+对每条边框线使用一个连续的笔触。重叠的标记使打印的图案看起来不均匀。之后检查结果。
 ---
 
 ## QUESTION R052
@@ -1193,5 +1397,9 @@ D. The building closed
 ### Answer
 B
 ### Explanation
-A stroke of luck brought an unexpected opportunity.
+一次幸运的巧合带来了这个意想不到的机会。
+### Chinese
+阅读短文翻译：位置更新
+
+幸运的是，就在我们续租之前，同一栋大楼里出现了一间更大的办公室。
 ---

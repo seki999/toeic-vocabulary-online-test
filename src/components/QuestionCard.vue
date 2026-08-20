@@ -21,6 +21,12 @@ watch(() => props.question.id, () => {
 
 const selectedText = computed(() => props.question.options.find((option) => option.id === props.selected)?.text)
 const answerText = computed(() => props.question.options.find((option) => option.id === props.question.answer)?.text)
+const chineseText = computed(() => props.question.chinese?.replace(/^(英语句子意思|听力原文翻译|阅读短文翻译)：\s*/, '') ?? '')
+const translationLabel = computed(() => ({
+  vocabulary: '英语句子意思',
+  listening: '听力原文翻译',
+  reading: '阅读短文翻译',
+})[props.question.type])
 
 function showTranscript(): void {
   transcriptVisible.value = true
@@ -40,7 +46,10 @@ function showTranscript(): void {
         <p class="eyebrow">Listen to the English, then answer.</p>
         <AudioPlayer :text="question.audioText" @played="emit('played')" />
         <button v-if="!transcriptVisible" type="button" class="text-button" @click="showTranscript">Show Transcript</button>
-        <div v-else class="source-text"><span>Transcript</span><p>{{ question.audioText }}</p></div>
+        <div v-else class="source-text">
+          <span>Transcript</span><p>{{ question.audioText }}</p>
+          <div class="source-translation"><span>中文翻译</span><p>{{ chineseText }}</p></div>
+        </div>
       </div>
     </template>
 
@@ -61,8 +70,8 @@ function showTranscript(): void {
     <section v-if="reveal" class="feedback" :class="selected === question.answer ? 'success' : 'error'" aria-live="polite">
       <strong>{{ selected === question.answer ? 'Correct' : 'Not quite' }}</strong>
       <p v-if="selected !== question.answer">Your answer: {{ selectedText ?? 'Skipped' }}<br>Correct answer: {{ answerText }}</p>
-      <p>{{ question.explanation }}</p>
-      <p v-if="question.chinese" class="translation">{{ question.chinese }}</p>
+      <div class="feedback-detail"><span>中文讲解</span><p>{{ question.explanation }}</p></div>
+      <div v-if="question.chinese" class="feedback-detail translation"><span>{{ translationLabel }}</span><p>{{ chineseText }}</p></div>
     </section>
   </article>
 </template>

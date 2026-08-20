@@ -20,7 +20,11 @@ D. An incorrect parcel count
 ### Answer
 C
 ### Explanation
-Collide means strike each other while moving.
+碰撞是指在移动时互相撞击。
+### Chinese
+阅读短文翻译：安全审查
+
+由于堆放的箱子挡住了操作员的视线，两辆推车可能会在包装通道交汇处相撞。管理人员将降低箱子的堆放高度，并标出停车线。
 ---
 
 ## QUESTION R002
@@ -43,7 +47,11 @@ D. The venue lacks publicity
 ### Answer
 A
 ### Explanation
-Ideas, plans, or schedules collide when they conflict.
+当想法、计划或日程发生冲突时，它们就会发生冲突。
+### Chinese
+阅读短文翻译：附表备注
+
+拟议的培训课程将与月末会计相冲突，因为当时每个财务员工都忙着工作。人力资源部应选择六月初的日期。
 ---
 
 ## QUESTION R003
@@ -66,7 +74,11 @@ D. No one was available to sign
 ### Answer
 D
 ### Explanation
-A parcel is a package prepared for delivery.
+包裹是准备交付的包裹。
+### Chinese
+阅读短文翻译：交货通知
+
+您的包裹被保存在中央邮局，因为没有人可以签收。在周五之前携带身份证明来领取包裹。
 ---
 
 ## QUESTION R004
@@ -89,7 +101,11 @@ D. It will be restored as one factory
 ### Answer
 B
 ### Explanation
-As a verb, parcel can mean divide land or work into portions.
+作为动词，parcel 可以表示将土地或工作分成几部分。
+### Chinese
+阅读短文翻译：发展计划
+
+业主将把以前的工厂场地划分为独立的商业用地。小公司可以购买个别部分而不是整个财产。
 ---
 
 ## QUESTION R005
@@ -112,7 +128,11 @@ D. Only newly opened accounts
 ### Answer
 B
 ### Explanation
-Territory is a geographic area assigned to a person or organization.
+领土是分配给个人或组织的地理区域。
+### Chinese
+阅读短文翻译：销售任务
+
+马可的领土现在包括河以西的所有帐户。他必须在五月底之前将东部客户转移到Priya并介绍给她。
 ---
 
 ## QUESTION R006
@@ -135,7 +155,11 @@ D. The field is unfamiliar to them
 ### Answer
 D
 ### Explanation
-Territory can mean a field or subject that is new or familiar.
+领域可以指新的或熟悉的领域或主题。
+### Chinese
+阅读短文翻译：项目简介
+
+虚拟现实培训对于设计团队来说是一个新领域。在投入全部预算之前，团队将创建一个小型原型并采访十个用户。
 ---
 
 ## QUESTION R007
@@ -158,7 +182,11 @@ D. A rental bicycle
 ### Answer
 A
 ### Explanation
-A tram is a streetcar that carries passengers along rails.
+有轨电车是沿着轨道运送乘客的有轨电车。
+### Chinese
+阅读短文翻译：参观指南
+
+从中央车站乘坐 4 路电车，在 Harbour Hall 出口下。每八分钟一班，但大型行李箱应存放在后部。
 ---
 
 ## QUESTION R008
@@ -181,7 +209,11 @@ D. The photographs are overcast
 ### Answer
 C
 ### Explanation
-Vapid means dull and lacking energy or originality.
+Vapid 意味着沉闷、缺乏活力或原创性。
+### Chinese
+阅读短文翻译：活动回顾
+
+尽管照片拍摄得很漂亮，但广告感觉很乏味，因为它没有提及该产品的独特之处。作者必须用特定的客户利益取代通用对话。
 ---
 
 ## QUESTION R009
@@ -204,7 +236,11 @@ D. Malaria occurs there regularly
 ### Answer
 D
 ### Explanation
-A disease is endemic when it is regularly found in a place or population.
+当一种疾病在一个地方或人群中经常发现时，它就被称为地方病。
+### Chinese
+阅读短文翻译：旅行健康咨询
+
+在检查路线上的几个地区，疟疾仍然流行。员工必须咨询旅行诊所、携带经批准的药物并在日落后使用驱虫剂。
 ---
 
 ## QUESTION R010
@@ -227,7 +263,11 @@ D. Unclear weather reports
 ### Answer
 B
 ### Explanation
-Endemic can describe a problem that is widespread and firmly established in a group or system.
+地方病可以描述一个群体或系统中广泛存在且牢固确立的问题。
+### Chinese
+阅读短文翻译：合规报告
+
+旧的采购流程中存在偏袒行为，同一供应商不断收到合同。竞争性电子投标现在已经使每一个合格的报价都可见。
 ---
 
 ## QUESTION R011
@@ -250,7 +290,11 @@ D. To announce a deluxe service
 ### Answer
 C
 ### Explanation
-A calamity is an event causing great damage or distress.
+灾难是指造成巨大损害或痛苦的事件。
+### Chinese
+阅读短文翻译：应急计划
+
+大坝溃决将成为影响房屋、道路和发电站的地区性灾难。当局将于周六测试警报器和疏散路线。
 ---
 
 ## QUESTION R012
@@ -273,7 +317,11 @@ D. A small scheduling conflict
 ### Answer
 A
 ### Explanation
-A catastrophe is an extremely damaging event with disastrous consequences.
+灾难是一种极具破坏性的事件，会带来灾难性的后果。
+### Chinese
+阅读短文翻译：连续性备忘录
+
+管理层认为完全的网络故障是潜在的灾难，因为订单、仓库控制和付款都会停止。隔离的恢复系统将每季度进行一次测试。
 ---
 
 ## QUESTION R013
@@ -296,7 +344,11 @@ D. The market remained unchanged
 ### Answer
 A
 ### Explanation
-Causal describes a relationship in which one thing directly causes another.
+因果关系描述了一种关系，其中一件事直接导致另一件事。
+### Chinese
+阅读短文翻译：研究概要
+
+重新设计后销量有所上升，但分析师没有发现新包装带来销量增长的因果证据。竞争对手也退出了市场。
 ---
 
 ## QUESTION R014
@@ -319,7 +371,11 @@ D. The parking lot will be sold
 ### Answer
 C
 ### Explanation
-An assault is a violent physical attack or threat.
+攻击是暴力的身体攻击或威胁。
+### Chinese
+阅读短文翻译：安全公告
+
+晚班后，员工停车场附近发生了一起袭击事件。当警方审查摄像机镜头时，将提供额外的警卫和照明。
 ---
 
 ## QUESTION R015
@@ -342,7 +398,11 @@ D. The safety of a delivery route
 ### Answer
 B
 ### Explanation
-An assault can be a forceful verbal attack on an idea, claim, or reputation.
+攻击可以是对想法、主张或声誉的强有力的口头攻击。
+### Chinese
+阅读短文翻译：听证会报告
+
+反对派对这一预测的攻击主要集中在三个未经证实的假设上。财务总监用独立的市场数据和修改后的敏感度数据为该模型辩护。
 ---
 
 ## QUESTION R016
@@ -365,7 +425,11 @@ D. Demolish it completely
 ### Answer
 D
 ### Explanation
-To raze a structure is to destroy it completely to the ground.
+夷平建筑物就是将其彻底摧毁。
+### Chinese
+阅读短文翻译：重建通知
+
+危险物质被清除后，承包商将把废弃的电影院夷为平地。清理后的土地将成为经济适用房和小型社区诊所。
 ---
 
 ## QUESTION R017
@@ -388,7 +452,11 @@ D. A long period of sunshine
 ### Answer
 C
 ### Explanation
-Abrupt means sudden and unexpected.
+突然意味着突然和出乎意料。
+### Chinese
+阅读短文翻译：运营更新
+
+气温骤降，几条室外管道中的水在一夜之间结冰。在员工明天早上返回之前，设施团队正在检查每栋建筑。
 ---
 
 ## QUESTION R018
@@ -411,7 +479,11 @@ D. His technical answers are inaccurate
 ### Answer
 A
 ### Explanation
-Abrupt can describe speech or behavior that is brief and unfriendly.
+突然可以描述简短且不友好的言语或行为。
+### Chinese
+阅读短文翻译：服务指导说明
+
+一些来电者称奥马尔的态度很唐突，因为他在没有确认他们的问题得到解决的情况下就结束了谈话。他的主管将与他一起复习礼貌的结束语。
 ---
 
 ## QUESTION R019
@@ -434,7 +506,11 @@ D. Assistance carrying heavy bags
 ### Answer
 D
 ### Explanation
-A porter carries luggage or goods at a hotel, station, or similar place.
+搬运工在酒店、车站或类似场所搬运行李或货物。
+### Chinese
+阅读短文翻译：抵达信息
+
+2 号站台旁设有搬运工，为携带重行李的乘客提供帮助。该服务是免费的，但建议大型团体提前预订。
 ---
 
 ## QUESTION R020
@@ -457,7 +533,11 @@ D. Large pieces of luggage
 ### Answer
 B
 ### Explanation
-A newsstand is a kiosk or shop selling newspapers and magazines.
+报摊是出售报纸和杂志的售货亭或商店。
+### Chinese
+阅读短文翻译：车站目录
+
+东入口附近的报摊出售当地报纸、旅行指南和预付交通卡。晚上 9 点关门，比车站早一小时。
 ---
 
 ## QUESTION R021
@@ -480,7 +560,11 @@ D. To conserve parcel space
 ### Answer
 B
 ### Explanation
-Velocity is the speed of something moving in a particular direction.
+速度是物体沿特定方向移动的速度。
+### Chinese
+阅读短文翻译：测试报告
+
+当无人机接近建筑物时，它会自动降低速度。这使得导航系统有更多的时间来检测电缆、阳台和其他障碍物。
 ---
 
 ## QUESTION R022
@@ -503,7 +587,11 @@ D. Making an overly quick decision
 ### Answer
 D
 ### Explanation
-A snap judgment is made too quickly and without enough thought.
+仓促的判断过于仓促且没有经过足够的思考。
+### Chinese
+阅读短文翻译：采购须知
+
+不要仅根据最低价格做出仓促判断。在选择获胜供应商之前，请查看保修范围、交付能力和经过验证的参考资料。
 ---
 
 ## QUESTION R023
@@ -526,7 +614,11 @@ D. The room is too tranquil
 ### Answer
 A
 ### Explanation
-To snap is to break suddenly, often with a sharp sound.
+`snap` 作动词时可表示突然断裂，通常伴有清脆的响声。
+### Chinese
+阅读短文翻译：维护警报
+
+立即更换吊装带，因为受损纤维可能导致它毫无预警地断裂。在主管确认修复完成前，起重设备必须停止使用。
 ---
 
 ## QUESTION R024
@@ -549,7 +641,11 @@ D. A handwritten sales booklet
 ### Answer
 C
 ### Explanation
-To snap a picture means take a photograph quickly.
+拍照意味着快速拍照。
+### Chinese
+阅读短文翻译：索赔程序
+
+在进一步打开之前，先拍一张受损包裹的清晰照片。包括运输标签和撕裂旁边的尺子以显示其尺寸。
 ---
 
 ## QUESTION R025
@@ -572,7 +668,11 @@ D. Sudden loss of emotional control
 ### Answer
 D
 ### Explanation
-To snap can mean suddenly lose patience or emotional control.
+To snap 可能意味着突然失去耐心或情绪控制。
+### Chinese
+阅读短文翻译：工作场所事故
+
+在巨大的截止日期压力下，团队领导可能会发脾气并对同事说不公平的话。管理人员应重新分配工作量并鼓励尽早请求支持。
 ---
 
 ## QUESTION R026
@@ -595,7 +695,11 @@ D. It replaces personal identification
 ### Answer
 B
 ### Explanation
-A booklet is a small, usually paper-covered book with information on a topic.
+小册子是一本通常是纸质封面的小书，其中包含有关某个主题的信息。
+### Chinese
+阅读短文翻译：会议资料
+
+注册手册包含会议描述、演讲者简介和礼堂地图。请保持其可用，因为时间表更改将按页码公布。
 ---
 
 ## QUESTION R027
@@ -618,7 +722,11 @@ D. Wait inside for security
 ### Answer
 C
 ### Explanation
-To tarry is to delay or remain longer than expected.
+拖延是指推迟或停留比预期更长的时间。
+### Chinese
+阅读短文翻译：出发提醒
+
+闭馆通知后请勿在展馆内停留。安保人员必须立即清理大楼，最后一班班车于 8 点 15 分从东入口出发。
 ---
 
 ## QUESTION R028
@@ -641,7 +749,11 @@ D. Its pages should be sold separately
 ### Answer
 A
 ### Explanation
-Cohesive means forming a unified and logically connected whole.
+内聚意味着形成一个统一的、逻辑上相连的整体。
+### Chinese
+阅读短文翻译：编辑评论
+
+该报告有有用的研究，但尚不具有凝聚力。在各部分之间添加过渡，并将每个建议直接连接到之前提供的客户证据。
 ---
 
 ## QUESTION R029
@@ -664,7 +776,11 @@ D. To improve parcel delivery
 ### Answer
 A
 ### Explanation
-Tranquility is a state of peace, calm, and quiet.
+宁静是一种平和、平静、安静的状态。
+### Chinese
+阅读短文翻译：宾客信息
+
+为了保持花园的宁静，维护车辆只能在上午 8 点之前进入。任何时候都不允许播放音乐、放大的游览和商业摄影。
 ---
 
 ## QUESTION R030
@@ -687,7 +803,11 @@ D. They receive immediate approval
 ### Answer
 C
 ### Explanation
-Legible writing or print is clear enough to read.
+清晰的文字或印刷足以阅读。
+### Chinese
+阅读短文翻译：申请指导
+
+所有手写条目必须清晰易读并以深色墨水填写。帐号不可读的表格将被退回而不进行处理，这可能会延迟报销。
 ---
 
 ## QUESTION R031
@@ -710,7 +830,11 @@ D. Increase publicity for recordings
 ### Answer
 B
 ### Explanation
-To assuage a worry or fear is to make it less intense.
+减轻担忧或恐惧就是让它不那么强烈。
+### Chinese
+阅读短文翻译：客户留言
+
+为了缓解隐私问题，该银行解释说，录音会被加密，并在验证后删除。客户还可以选择亲自进行身份检查。
 ---
 
 ## QUESTION R032
@@ -733,7 +857,11 @@ D. Enhanced facilities and services
 ### Answer
 D
 ### Explanation
-Deluxe describes something luxurious or of a higher standard than usual.
+豪华描述的是豪华的或比平常更高的标准。
+### Chinese
+阅读短文翻译：封装比较
+
+豪华会议套餐包括最大的礼堂、专业录音室和私人接待区。标准选项仅提供会议空间和基本视听设备。
 ---
 
 ## QUESTION R033
@@ -756,7 +884,11 @@ D. Heavy precipitation has flooded the site
 ### Answer
 C
 ### Explanation
-Overcast weather has a sky completely covered by clouds.
+阴天是指天空完全被云层覆盖。
+### Chinese
+阅读短文翻译：拍摄更新
+
+直到中午，天气都将保持阴天，产生平缓的自然光。摄影组将先拍摄室内场景，稍后再返回室外场景。
 ---
 
 ## QUESTION R034
@@ -779,7 +911,11 @@ D. Unusually strong wind
 ### Answer
 A
 ### Explanation
-Muggy weather is unpleasantly warm and humid.
+闷热的天气温暖潮湿，令人不快。
+### Chinese
+阅读短文翻译：设施要求
+
+员工报告说，下午班时楼上会变得闷热。设施将测量湿度并检查通风系统是否循环足够的新鲜空气。
 ---
 
 ## QUESTION R035
@@ -802,7 +938,11 @@ D. When water is falling from the sky
 ### Answer
 D
 ### Explanation
-Precipitation is water that falls from clouds, including rain, snow, or hail.
+降水是从云中落下的水，包括雨、雪或冰雹。
+### Chinese
+阅读短文翻译：天气政策
+
+降水期间（包括雨、雪或冰雹）必须停止户外电力工作。只有在设备和行走表面完全干燥后，主管才能恢复操作。
 ---
 
 ## QUESTION R036
@@ -825,7 +965,11 @@ D. Room 12 was too deluxe
 ### Answer
 B
 ### Explanation
-An auditorium is a large room or building where audiences attend events.
+礼堂是观众参加活动的大房间或建筑物。
+### Chinese
+阅读短文翻译：场地变更
+
+由于报名人数超过四百人，今晚的讲座从12号房间移至主礼堂。 6:30 开门，座位不预留。
 ---
 
 ## QUESTION R037
@@ -848,7 +992,11 @@ D. A private meeting
 ### Answer
 B
 ### Explanation
-Publicity is public attention created by media coverage or promotion.
+宣传是通过媒体报道或促销引起的公众关注。
+### Chinese
+阅读短文翻译：活动报告
+
+在一名记者拍摄了志愿者从河里收集垃圾的视频后，这个回收项目意外地受到了关注。接下来的一周，来自其他社区的申请增加了两倍。
 ---
 
 ## QUESTION R038
@@ -871,7 +1019,11 @@ D. Current event details
 ### Answer
 D
 ### Explanation
-Publicity can mean materials or activity used to advertise an event or product.
+宣传可以指用于宣传活动或产品的材料或活动。
+### Chinese
+阅读短文翻译：品牌说明
+
+每份会议宣传都必须显示更新的地点和注册截止日期。立即销毁旧海报，以免与会者收到相互矛盾的信息。
 ---
 
 ## QUESTION R039
@@ -894,7 +1046,11 @@ D. Newsstand purchase receipts
 ### Answer
 A
 ### Explanation
-Correspondence means written communication exchanged between people or organizations.
+通信是指人或组织之间交换的书面通信。
+### Chinese
+阅读短文翻译：记录政策
+
+将合同信函保留七年，包括电子邮件、正式信件和批准的会议摘要。将每条记录与相关协议编号一起存储，以便于检索。
 ---
 
 ## QUESTION R040
@@ -917,7 +1073,11 @@ D. Fuel use was entirely unrecorded
 ### Answer
 C
 ### Explanation
-Correspondence can mean a close similarity or match between two things.
+对应可以意味着两件事之间非常相似或匹配。
+### Chinese
+阅读短文翻译：审计结果
+
+审计员发现报告的燃料购买量与车辆行驶里程之间存在很强的对应关系。只有两张收据缺少匹配的行程记录，需要进一步审核。
 ---
 
 ## QUESTION R041
@@ -940,7 +1100,11 @@ D. A person enters every code
 ### Answer
 D
 ### Explanation
-Conventional means traditional, usual, or based on accepted practice.
+传统意味着传统的、通常的或基于公认的实践。
+### Chinese
+阅读短文翻译：技术比较
+
+新的扫描仪可以在几秒钟内完成检查，而传统方法需要员工手动输入每个代码。三个月的试验将比较准确性。
 ---
 
 ## QUESTION R042
@@ -963,7 +1127,11 @@ D. Practicing before another presentation
 ### Answer
 B
 ### Explanation
-To wallow in an emotion is to indulge in it for too long.
+沉迷于某种情绪就是沉迷于它太久。
+### Chinese
+阅读短文翻译：团队讯息
+
+演讲失败后，不要陷入沮丧之中。记录客户的反对意见，确定两项改进，并在下次机会之前安排一次简短的练习。
 ---
 
 ## QUESTION R043
@@ -986,7 +1154,11 @@ D. Wade across a deep river
 ### Answer
 C
 ### Explanation
-Animals wallow when they lie or roll about in mud or shallow water.
+动物在泥浆或浅水中躺着或打滚时会打滚。
+### Chinese
+阅读短文翻译：野生动物注意事项
+
+炎热的午后，野猪会在浅水塘里打滚来降温。游客必须留在栅栏后面，避免打扰动物。
 ---
 
 ## QUESTION R044
@@ -1009,7 +1181,11 @@ D. Publicity must be approved
 ### Answer
 A
 ### Explanation
-To wade is to walk through water or another substance that impedes movement.
+涉水是指在水或其他阻碍运动的物质中行走。
+### Chinese
+阅读短文翻译：洪水应对
+
+在电工确认附近所有电路均已隔离之前，工作人员不得涉入积水。穿上防水靴并使用标记的通道。
 ---
 
 ## QUESTION R045
@@ -1032,5 +1208,9 @@ D. The records contain weather forecasts
 ### Answer
 A
 ### Explanation
-To wade through material is to deal laboriously with a large amount of it.
+`wade through` 在这里表示费力地审阅大量材料。
+### Chinese
+阅读短文翻译：尽职调查更新
+
+分析师在确认收购价格之前必须翻阅数千条交易记录。自动过滤器将删除重复项，但每笔异常付款仍需要人工审核。
 ---

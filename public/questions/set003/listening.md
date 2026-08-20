@@ -19,7 +19,10 @@ D. High employee turnover
 ### Answer
 C
 ### Explanation
-Unreliable access puts the shops at a disadvantage.
+不可靠的访问使商店处于不利地位。
+### Chinese
+听力原文翻译：说话人1：为什么农村商店采用网上订购的速度较慢？
+说话人2：不可靠的互联网接入是他们的主要障碍。
 ---
 
 ## QUESTION L002
@@ -40,7 +43,9 @@ D. Their equipment receipt
 ### Answer
 A
 ### Explanation
-The handicap allows golfers of different abilities to compete fairly.
+让分让不同能力的高尔夫球手能够公平竞争。
+### Chinese
+听力原文翻译：球员在参加公司高尔夫锦标赛之前必须提交官方让分。
 ---
 
 ## QUESTION L003
@@ -62,7 +67,10 @@ D. Those after the first shipment
 ### Answer
 D
 ### Explanation
-Subsequent deliveries came later in sequence.
+随后的交付按顺序进行。
+### Chinese
+听力原文翻译：说话人1：每批货物都准时到达吗？
+说话人2：第一个做到了，但随后的交付因暴风雨而延迟。
 ---
 
 ## QUESTION L004
@@ -83,7 +91,9 @@ D. Travel reimbursement
 ### Answer
 B
 ### Explanation
-The recordings were offered as comfort for the disappointment.
+这些录音是为了安慰失望的人。
+### Chinese
+听力原文翻译：作为错过研讨会门票的安慰，申请者可以免费观看其录制的会议。
 ---
 
 ## QUESTION L005
@@ -105,7 +115,10 @@ D. Changed the schedule
 ### Answer
 B
 ### Explanation
-Vicious describes deliberately cruel behavior.
+恶毒描述的是故意残忍的行为。
+### Chinese
+听力原文翻译：说话人1：主管为何被解职？
+说话人2：几名目击者证实了他对初级员工的恶毒侮辱。
 ---
 
 ## QUESTION L006
@@ -126,7 +139,9 @@ D. A repeating pattern that worsens itself
 ### Answer
 D
 ### Explanation
-Each negative effect intensified the next.
+每一个负面影响都会加剧下一个。
+### Chinese
+听力原文翻译：质量下降导致退款，退款又减少了改进资金，形成恶性循环。
 ---
 
 ## QUESTION L007
@@ -148,7 +163,10 @@ D. Freezing temperatures
 ### Answer
 A
 ### Explanation
-Ultraviolet light is used for disinfection.
+紫外线用于消毒。
+### Chinese
+听力原文翻译：说话人1：柜子如何对设备进行消毒？
+说话人2：将每件物品暴露在紫外线下五分钟。
 ---
 
 ## QUESTION L008
@@ -169,7 +187,9 @@ D. To reduce electricity use
 ### Answer
 C
 ### Explanation
-Germs can spread through touched surfaces.
+细菌可以通过接触的表面传播。
+### Chinese
+听力原文翻译：安装了免接触门，以减少医疗办公室内细菌的传播。
 ---
 
 ## QUESTION L009
@@ -191,7 +211,10 @@ D. A customer request
 ### Answer
 D
 ### Explanation
-The germ of an idea is its earliest origin.
+一个想法的萌芽是它最早的起源。
+### Chinese
+听力原文翻译：说话人1： 交付订阅概念是从哪里开始的？
+说话人2：这个想法的萌芽是客户对包月套餐的要求。
 ---
 
 ## QUESTION L010
@@ -212,7 +235,9 @@ D. It improved customer service
 ### Answer
 B
 ### Explanation
-The argument became a conspicuous public scene.
+这场争论成为了公众瞩目的焦点。
+### Chinese
+听力原文翻译：当购物者驻足观看并记录下来时，这场激烈的争执成为了公共景观。
 ---
 
 ## QUESTION L011
@@ -234,7 +259,10 @@ D. A financial presentation
 ### Answer
 C
 ### Explanation
-The spectacle was a striking show.
+这是一场引人注目的表演。
+### Chinese
+听力原文翻译：说话人1：周年纪念活动印象深刻吗？
+说话人2：是的，港口上空的灯光秀非常壮观。
 ---
 
 ## QUESTION L012
@@ -255,7 +283,9 @@ D. A performance bonus
 ### Answer
 A
 ### Explanation
-A kickback is an illicit payment for favorable treatment.
+回扣是为获得优惠待遇而非法支付的款项。
+### Chinese
+听力原文翻译：承包商向该官员提供回扣，以获取有关竞标的机密信息。
 ---
 
 ## QUESTION L013
@@ -277,7 +307,10 @@ D. Travel is prohibited
 ### Answer
 A
 ### Explanation
-Tentative arrangements may still change.
+暂定安排仍可能发生变化。
+### Chinese
+听力原文翻译：说话人1：我应该预订五月十号的航班吗？
+说话人2：还没有——会议日期还是暂定的。
 ---
 
 ## QUESTION L014
@@ -298,7 +331,9 @@ D. Request a higher fee
 ### Answer
 C
 ### Explanation
-Balk means hesitate or refuse.
+Balk的意思是犹豫或拒绝。
+### Chinese
+听力原文翻译：除非明确解释附加好处，否则一些客户可能会对年费犹豫不决。
 ---
 
 ## QUESTION L015
@@ -320,7 +355,10 @@ D. Customer approval
 ### Answer
 B
 ### Explanation
-The requirement is direct and unambiguous.
+这个要求是直接的、明确的。
+### Chinese
+听力原文翻译：说话人1：任何人都可以操作这台机器吗？
+说话人2：不可以。手册明确规定只有经过培训的人员才能使用。
 ---
 
 ## QUESTION L016
@@ -341,7 +379,9 @@ D. Permission to share responses
 ### Answer
 D
 ### Explanation
-Explicit consent must be clearly expressed.
+明确同意必须明确表达。
+### Chinese
+听力原文翻译：在与研究合作伙伴分享回复之前，调查表需要明确同意。
 ---
 
 ## QUESTION L017
@@ -363,7 +403,10 @@ D. The repair is already complete
 ### Answer
 C
 ### Explanation
-Remiss means neglectful of a duty.
+疏忽意味着疏忽职责。
+### Chinese
+听力原文翻译：说话人1：我们应该提一下扶手松动吗？
+说话人2：如此明显的安全风险，我们不报告就是失职。
 ---
 
 ## QUESTION L018
@@ -384,7 +427,9 @@ D. A warehouse supply
 ### Answer
 A
 ### Explanation
-Trust has value without physical substance.
+信任在没有物质的情况下也有价值。
+### Chinese
+听力原文翻译：客户信任是一种无形资产，无法存放在仓库中，但却会严重影响销售。
 ---
 
 ## QUESTION L019
@@ -406,7 +451,10 @@ D. A hard-to-define personal quality
 ### Answer
 D
 ### Explanation
-The quality was real but difficult to measure.
+质量是真实的，但难以衡量。
+### Chinese
+听力原文翻译：说话人1：为什么专家组对马库斯有利？
+说话人2：除了他的经验之外，他还有一种无形的品质让客户感到舒服。
 ---
 
 ## QUESTION L020
@@ -427,7 +475,9 @@ D. The order was inexpensive
 ### Answer
 B
 ### Explanation
-Plausible means reasonable and credible.
+合理意味着合理、可信。
+### Chinese
+听力原文翻译：延迟的解释似乎是合理的，因为供应商提供了被洪水淹没的道路的照片。
 ---
 
 ## QUESTION L021
@@ -449,7 +499,10 @@ D. The accounts were lost
 ### Answer
 B
 ### Explanation
-Auspicious indicates a favorable beginning.
+吉祥，预示着良好的开端。
+### Chinese
+听力原文翻译：说话人1：新机构是如何开始的？
+说话人2：第一周就赢得了两个大客户，这是一个良好的开端。
 ---
 
 ## QUESTION L022
@@ -470,7 +523,9 @@ D. The renovation expense
 ### Answer
 D
 ### Explanation
-The costs did not persuade the retailer to abandon the lease.
+成本并没有说服零售商放弃租赁。
+### Chinese
+听力原文翻译：高昂的装修成本并没有阻止零售商租赁这座历史建筑。
 ---
 
 ## QUESTION L023
@@ -492,7 +547,10 @@ D. Shorter work shifts
 ### Answer
 A
 ### Explanation
-The petition is a formal signed request.
+请愿书是一份正式签署的请求。
+### Chinese
+听力原文翻译：说话人1：这些签名有什么用？
+说话人2：他们支持请求晚间巴士服务的请愿书。
 ---
 
 ## QUESTION L024
@@ -513,7 +571,9 @@ D. File a patent
 ### Answer
 C
 ### Explanation
-They will formally ask the city.
+他们将正式询问市政府。
+### Chinese
+听力原文翻译：商店老板将请愿市政府在市场街沿线增加装载区。
 ---
 
 ## QUESTION L025
@@ -535,7 +595,10 @@ D. A brand operating system
 ### Answer
 D
 ### Explanation
-The franchiser grants and supports the business format.
+特许人授予并支持该商业模式。
+### Chinese
+听力原文翻译：说话人1：谁提供菜单和操作程序？
+说话人2：特许经营商向每家独立经营的咖啡馆提供这两种产品。
 ---
 
 ## QUESTION L026
@@ -556,7 +619,9 @@ D. It will delay all planning
 ### Answer
 B
 ### Explanation
-Incorporate means include as part of the whole.
+`incorporate` 在这里表示把反馈纳入整体设计。
+### Chinese
+听力原文翻译：建筑师将把员工的反馈纳入修改后的平面图中。
 ---
 
 ## QUESTION L027
@@ -578,7 +643,10 @@ D. Cancel outside investment
 ### Answer
 C
 ### Explanation
-They want to establish the company legally as a corporation.
+他们希望在发行股票前依法注册成立公司。
+### Chinese
+听力原文翻译：说话人1：为什么创始人要会见律师？
+说话人2：他们想在向投资者发行股票之前先成立公司。
 ---
 
 ## QUESTION L028
@@ -599,7 +667,9 @@ D. Use a ferry
 ### Answer
 A
 ### Explanation
-Traverse means travel across.
+穿越的意思是穿越。
+### Chinese
+听力原文翻译：检查人员必须步行穿过吊桥，检查远端的电缆。
 ---
 
 ## QUESTION L029
@@ -621,7 +691,10 @@ D. Renaming the drive
 ### Answer
 A
 ### Explanation
-The program is traversing a directory structure.
+该程序正在遍历目录结构。
+### Chinese
+听力原文翻译：说话人1：为什么文件扫描时间这么长？
+说话人2：该软件必须遍历数千个嵌套文件夹。
 ---
 
 ## QUESTION L030
@@ -642,7 +715,9 @@ D. It improved employment
 ### Answer
 C
 ### Explanation
-A jolt is a sudden shock.
+颠簸是突然的震动。
+### Chinese
+听力原文翻译：工厂意外关闭的消息给当地经济带来了严重震动。
 ---
 
 ## QUESTION L031
@@ -664,7 +739,10 @@ D. High temperatures
 ### Answer
 B
 ### Explanation
-A jolt is an abrupt movement.
+颠簸是一种突然的运动。
+### Chinese
+听力原文翻译：说话人1：仪器在运输过程中是否有损坏？
+说话人2：不，带衬垫的箱子可以保护他们免受每次震动。
 ---
 
 ## QUESTION L032
@@ -685,7 +763,9 @@ D. Gasoline without added lead
 ### Answer
 D
 ### Explanation
-The agreement requires unleaded gasoline.
+该协议要求使用无铅汽油。
+### Chinese
+听力原文翻译：租赁协议指示司机使用常规无铅燃油并保留每张收据。
 ---
 
 ## QUESTION L033
@@ -707,7 +787,10 @@ D. The engine cover
 ### Answer
 C
 ### Explanation
-The bumper protects the vehicle’s front.
+保险杠保护车辆的前部。
+### Chinese
+听力原文翻译：说话人1：车辆行驶安全吗？
+说话人2：是的，但是损坏的前保险杠应该尽快更换。
 ---
 
 ## QUESTION L034
@@ -728,7 +811,9 @@ D. New import taxes
 ### Answer
 A
 ### Explanation
-Bumper means exceptionally large.
+保险杠意味着异常大。
+### Chinese
+听力原文翻译：丰收降低了番茄批发价格，并填满了所有冷藏设施。
 ---
 
 ## QUESTION L035
@@ -750,7 +835,10 @@ D. The engine cover
 ### Answer
 D
 ### Explanation
-The hood covers the engine compartment.
+引擎盖覆盖发动机舱。
+### Chinese
+听力原文翻译：说话人1：电池在哪里？
+说话人2：打开引擎盖；它就在发动机旁边。
 ---
 
 ## QUESTION L036
@@ -771,7 +859,9 @@ D. Office search rules
 ### Answer
 B
 ### Explanation
-Under the hood means within a system’s hidden mechanism.
+幕后指的是系统的隐藏机制。
+### Chinese
+听力原文翻译：技术会议解释了搜索引擎对结果进行排名时幕后发生的情况。
 ---
 
 ## QUESTION L037
@@ -793,7 +883,10 @@ D. On the roof
 ### Answer
 B
 ### Explanation
-The rear is the back part.
+后部是后部。
+### Chinese
+听力原文翻译：说话人1：展示盒应该放在哪里？
+说话人2：货车后部有空间。
 ---
 
 ## QUESTION L038
@@ -814,7 +907,9 @@ D. The door at the back
 ### Answer
 D
 ### Explanation
-Rear describes a location at the back.
+后部描述了后面的位置。
+### Chinese
+听力原文翻译：施工期间，所有访客必须从停车场旁的后门进入。
 ---
 
 ## QUESTION L039
@@ -836,7 +931,10 @@ D. Selling land
 ### Answer
 A
 ### Explanation
-Rear means raise and care for animals.
+后方意味着饲养和照顾动物。
+### Chinese
+听力原文翻译：说话人1：农业合作社教什么？
+说话人2：向农民展示如何用人性化的方法饲养山羊。
 ---
 
 ## QUESTION L040
@@ -857,7 +955,9 @@ D. The rear bumper
 ### Answer
 C
 ### Explanation
-The windshield is the front vehicle window.
+挡风玻璃是前车窗。
+### Chinese
+听力原文翻译：今天下午，移动维修服务将在停车场更换破裂的挡风玻璃。
 ---
 
 ## QUESTION L041
@@ -879,7 +979,10 @@ D. She has an intense fear of heights
 ### Answer
 D
 ### Explanation
-Acrophobia is fear of heights.
+恐高症是对高度的恐惧。
+### Chinese
+听力原文翻译：说话人1：惠子为什么拒绝屋顶检查？
+说话人2：她患有恐高症，无法在那么高的高度工作。
 ---
 
 ## QUESTION L042
@@ -900,7 +1003,9 @@ D. A commercial jetliner
 ### Answer
 B
 ### Explanation
-The ferry connects the mainland and island.
+渡轮连接大陆和岛屿。
+### Chinese
+听力原文翻译：前往该岛的最后一班渡轮于九点三十分从大陆码头出发。
 ---
 
 ## QUESTION L043
@@ -922,7 +1027,10 @@ D. By helicopter once a week
 ### Answer
 C
 ### Explanation
-The boat will transport, or ferry, them.
+船将运输或摆渡他们。
+### Chinese
+听力原文翻译：说话人1：工人如何到达海上平台？
+说话人2：每天早上都会有包船从港口接载他们。
 ---
 
 ## QUESTION L044
@@ -943,7 +1051,9 @@ D. Its location
 ### Answer
 A
 ### Explanation
-The license is in danger.
+许可证有危险。
+### Chinese
+听力原文翻译：第三次严重违反卫生规定后，该餐厅的营业执照面临危险。
 ---
 
 ## QUESTION L045
@@ -965,7 +1075,10 @@ D. A tour bus
 ### Answer
 A
 ### Explanation
-A jetliner is a large jet-powered passenger plane.
+喷气客机是一种大型喷气动力客机。
+### Chinese
+听力原文翻译：说话人1：为什么十二号门很拥挤？
+说话人2：一架大型客机抵达，载有三百多名乘客。
 ---
 
 ## QUESTION L046
@@ -986,7 +1099,9 @@ D. To reduce ticket prices
 ### Answer
 C
 ### Explanation
-The debris creates a derailment risk.
+碎片会造成脱轨风险。
+### Chinese
+听力原文翻译：轨道上的碎片可能会使火车脱轨，因此服务已暂停。
 ---
 
 ## QUESTION L047
@@ -1008,7 +1123,10 @@ D. The report will be ignored
 ### Answer
 B
 ### Explanation
-Derail figuratively means prevent a plan from succeeding.
+脱轨象征性地意味着阻止计划成功。
+### Chinese
+听力原文翻译：说话人1：迟到的报告会取消合并吗？
+说话人2：这不应该破坏协议，但投票可能会推迟。
 ---
 
 ## QUESTION L048
@@ -1029,7 +1147,9 @@ D. Entering neighboring property without permission
 ### Answer
 D
 ### Explanation
-Trespass means enter unauthorized property.
+侵入是指进入未经授权的财产。
+### Chinese
+听力原文翻译：侵入邻近农场的承包商可能会被从项目中剔除。
 ---
 
 ## QUESTION L049
@@ -1051,7 +1171,10 @@ D. A delivery arrival
 ### Answer
 C
 ### Explanation
-A trespass is unlawful entry.
+非法侵入是指非法进入。
+### Chinese
+听力原文翻译：说话人1：保安为什么要报警？
+说话人2：仓库关闭后，摄像机记录了一次非法侵入。
 ---
 
 ## QUESTION L050
@@ -1072,7 +1195,9 @@ D. A taxi transfer
 ### Answer
 A
 ### Explanation
-A trek is a demanding journey.
+徒步旅行是一次艰巨的旅程。
+### Chinese
+听力原文翻译：通道结束后，需要穿过森林三个小时才能到达调查地点。
 ---
 
 ## QUESTION L051
@@ -1094,7 +1219,10 @@ D. Travel a difficult route on foot
 ### Answer
 D
 ### Explanation
-They must trek across rough ground.
+他们必须跋涉穿过崎岖不平的地面。
+### Chinese
+听力原文翻译：说话人1：为什么技术人员都穿着登山鞋？
+说话人2：他们必须跋涉穿过泥泞的地面才能到达发射器。
 ---
 
 ## QUESTION L052
@@ -1115,7 +1243,9 @@ D. How to report a kickback
 ### Answer
 B
 ### Explanation
-A casualty is someone injured in an incident.
+这里的 `casualty` 指事故中的伤员。
+### Chinese
+听力原文翻译：急救演习教导工作人员在转移伤者之前对伤员进行评估。
 ---
 
 ## QUESTION L053
@@ -1137,5 +1267,8 @@ D. A new ferry route
 ### Answer
 B
 ### Explanation
-The shop was harmed by the decline.
+这家商店因业绩下滑而受到损害。
+### Chinese
+听力原文翻译：说话人1：家族经营的商店为什么关门了？
+说话人2：它成为市中心人流量急剧下降的受害者。
 ---

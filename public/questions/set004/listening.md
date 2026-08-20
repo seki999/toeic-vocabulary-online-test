@@ -19,7 +19,10 @@ D. Parcels being mislabeled
 ### Answer
 C
 ### Explanation
-Collide means strike each other while moving.
+碰撞是指在移动时互相撞击。
+### Chinese
+听力原文翻译：说话人1：为什么工作人员要在仓库角落安装一面镜子？
+说话人2：当两个司机同时转弯时，两台叉车差点相撞。
 ---
 
 ## QUESTION L002
@@ -41,7 +44,10 @@ D. The tram will stop running
 ### Answer
 A
 ### Explanation
-Ideas, plans, or schedules collide when they conflict.
+当想法、计划或日程发生冲突时，它们就会发生冲突。
+### Chinese
+听力原文翻译：说话人1：周五可以举办客户研讨会吗？
+说话人2：这会与年度系统关闭相冲突，所以周四比较安全。
 ---
 
 ## QUESTION L003
@@ -63,7 +69,10 @@ D. In a package at reception
 ### Answer
 D
 ### Explanation
-A parcel is a package prepared for delivery.
+包裹是准备交付的包裹。
+### Chinese
+听力原文翻译：说话人1：我的替换键盘到了吗？
+说话人2：是的，快递员把包裹留在了接待处并签字。
 ---
 
 ## QUESTION L004
@@ -85,7 +94,10 @@ D. It will be printed as one booklet
 ### Answer
 B
 ### Explanation
-As a verb, parcel can mean divide land or work into portions.
+作为动词，parcel 可以表示将土地或工作分成几部分。
+### Chinese
+听力原文翻译：说话人1：这么大的翻译项目，编辑将如何管理？
+说话人2：她将把章节分配给四位合格的译者。
 ---
 
 ## QUESTION L005
@@ -107,7 +119,10 @@ D. To collect a delayed parcel
 ### Answer
 B
 ### Explanation
-Territory is a geographic area assigned to a person or organization.
+领土是分配给个人或组织的地理区域。
+### Chinese
+听力原文翻译：说话人1：埃琳娜本周为什么要访问三个沿海城市？
+说话人2：他们是她新销售区域的一部分，她需要与经销商见面。
 ---
 
 ## QUESTION L006
@@ -129,7 +144,10 @@ D. Luis lacks experience in that subject
 ### Answer
 D
 ### Explanation
-Territory can mean a field or subject that is new or familiar.
+领域可以指新的或熟悉的领域或主题。
+### Chinese
+听力原文翻译：说话人1：路易斯可以单独主导海关谈判吗？
+说话人2：国际贸易法对他来说是新领域，所以律师应该加入。
 ---
 
 ## QUESTION L007
@@ -151,7 +169,10 @@ D. By delivery van
 ### Answer
 A
 ### Explanation
-A tram is a streetcar that carries passengers along rails.
+有轨电车是沿着轨道运送乘客的有轨电车。
+### Chinese
+听力原文翻译：说话人1：博物馆在步行范围内吗？
+说话人2：没有，但是六号电车每十分钟就在它前面停一站。
 ---
 
 ## QUESTION L008
@@ -173,7 +194,10 @@ D. It was too technical
 ### Answer
 C
 ### Explanation
-Vapid means dull and lacking energy or originality.
+Vapid 意味着沉闷、缺乏活力或原创性。
+### Chinese
+听力原文翻译：说话人1：焦点小组对视频有何看法？
+说话人2：他们称其为乏味；精美的图像没有明确的信息或个性。
 ---
 
 ## QUESTION L009
@@ -195,7 +219,10 @@ D. A disease is consistently present locally
 ### Answer
 D
 ### Explanation
-A disease is endemic when it is regularly found in a place or population.
+当一种疾病在一个地方或人群中经常发现时，它就被称为地方病。
+### Chinese
+听力原文翻译：说话人1：为什么公司在外地办事处提供蚊帐？
+说话人2：登革热在该沿海地区全年大部分时间都是流行病。
 ---
 
 ## QUESTION L010
@@ -217,7 +244,10 @@ D. A new sales territory
 ### Answer
 B
 ### Explanation
-Endemic can describe a problem that is widespread and firmly established in a group or system.
+地方病可以描述一个群体或系统中广泛存在且牢固确立的问题。
+### Chinese
+听力原文翻译：说话人1：为什么要引入匿名举报热线？
+说话人2：小额贿赂在许可办公室已成为普遍现象，员工担心遭到报复。
 ---
 
 ## QUESTION L011
@@ -239,7 +269,10 @@ D. To improve the museum’s publicity
 ### Answer
 C
 ### Explanation
-A calamity is an event causing great damage or distress.
+灾难是指造成巨大损害或痛苦的事件。
+### Chinese
+听力原文翻译：说话人1：为什么博物馆要把它的记录复制到另一个城市？
+说话人2：火灾或类似灾难不得毁坏藏品及其目录。
 ---
 
 ## QUESTION L012
@@ -261,7 +294,10 @@ D. A crowded auditorium
 ### Answer
 A
 ### Explanation
-A catastrophe is an extremely damaging event with disastrous consequences.
+灾难是一种极具破坏性的事件，会带来灾难性的后果。
+### Chinese
+听力原文翻译：说话人1：为什么银行要增加第二个数据中心？
+说话人2：丢失每一条客户记录将是一场灾难，因此系统不能共享一个位置。
 ---
 
 ## QUESTION L013
@@ -283,7 +319,10 @@ D. That remote work exists
 ### Answer
 A
 ### Explanation
-Causal describes a relationship in which one thing directly causes another.
+因果关系描述了一种关系，其中一件事直接导致另一件事。
+### Chinese
+听力原文翻译：说话人1：调查是否证明远程工作可以提高生产力？
+说话人2：不，它显示的是关联，但不是因果关系。
 ---
 
 ## QUESTION L014
@@ -305,7 +344,10 @@ D. A parcel was delivered
 ### Answer
 C
 ### Explanation
-An assault is a violent physical attack or threat.
+攻击是暴力的身体攻击或威胁。
+### Chinese
+听力原文翻译：说话人1：装载区为何关闭？
+说话人2：警方正在调查今天凌晨发生的袭击一名快递员的事件。
 ---
 
 ## QUESTION L015
@@ -327,7 +369,10 @@ D. A weather presentation
 ### Answer
 B
 ### Explanation
-An assault can be a forceful verbal attack on an idea, claim, or reputation.
+攻击可以是对想法、主张或声誉的强有力的口头攻击。
+### Chinese
+听力原文翻译：说话人1：委员会讨论平静吗？
+说话人2：不，一名成员对主席的诚信进行了持续的口头攻击。
 ---
 
 ## QUESTION L016
@@ -349,7 +394,10 @@ D. It must be completely demolished
 ### Answer
 D
 ### Explanation
-To raze a structure is to destroy it completely to the ground.
+夷平建筑物就是将其彻底摧毁。
+### Chinese
+听力原文翻译：说话人1：失火的酒店能修好吗？
+说话人2：工程师说不；业主必须在现场重建之前将其夷为平地。
 ---
 
 ## QUESTION L017
@@ -371,7 +419,10 @@ D. A high travel velocity
 ### Answer
 C
 ### Explanation
-Abrupt means sudden and unexpected.
+突然意味着突然和出乎意料。
+### Chinese
+听力原文翻译：说话人1：乘客为什么向前摔倒？
+说话人2：当一辆自行车进入轨道时，电车突然停下来。
 ---
 
 ## QUESTION L018
@@ -393,7 +444,10 @@ D. Through formal correspondence
 ### Answer
 A
 ### Explanation
-Abrupt can describe speech or behavior that is brief and unfriendly.
+突然可以描述简短且不友好的言语或行为。
+### Chinese
+听力原文翻译：说话人1： 接待员有没有对延误作出解释？
+说话人2： 几乎没有。她突然的回答只是“在外面等一下”，没有道歉。
 ---
 
 ## QUESTION L019
@@ -415,7 +469,10 @@ D. A hotel employee responsible for bags
 ### Answer
 D
 ### Explanation
-A porter carries luggage or goods at a hotel, station, or similar place.
+搬运工在酒店、车站或类似场所搬运行李或货物。
+### Chinese
+听力原文翻译：说话人1：办理入住前我应该把这些行李箱放在哪里？
+说话人2：搬运工会给它们贴上标签，并将它们存放在前台后面。
 ---
 
 ## QUESTION L020
@@ -437,7 +494,10 @@ D. To the parcel counter
 ### Answer
 B
 ### Explanation
-A newsstand is a kiosk or shop selling newspapers and magazines.
+报摊是出售报纸和杂志的售货亭或商店。
+### Chinese
+听力原文翻译：说话人1：哪里可以买到今天的财经报纸？
+说话人2：试试车站入口旁边的报刊亭；六点开门。
 ---
 
 ## QUESTION L021
@@ -459,7 +519,10 @@ D. The weather became muggy
 ### Answer
 B
 ### Explanation
-Velocity is the speed of something moving in a particular direction.
+速度是物体沿特定方向移动的速度。
+### Chinese
+听力原文翻译：说话人1：为什么测试列车速度减慢？
+说话人2：当车辆接近轨道弯曲部分时，传感器检测到速度过快。
 ---
 
 ## QUESTION L022
@@ -481,7 +544,10 @@ D. To avoid deciding too quickly
 ### Answer
 D
 ### Explanation
-A snap judgment is made too quickly and without enough thought.
+仓促的判断过于仓促且没有经过足够的思考。
+### Chinese
+听力原文翻译：说话人1：为什么合同决定被推迟了？
+说话人2：主席拒绝在未比较最终出价的情况下仓促做出决定。
 ---
 
 ## QUESTION L023
@@ -503,7 +569,10 @@ D. It could divide into parcels
 ### Answer
 A
 ### Explanation
-To snap is to break suddenly, often with a sharp sound.
+`snap` 作动词时可表示突然断裂，通常伴有清脆的响声。
+### Chinese
+听力原文翻译：说话人1：为什么我们今天要更换电缆？
+说话人2：有几根金属丝已经磨损，电缆在下一次承受重载时可能会断裂。
 ---
 
 ## QUESTION L024
@@ -525,7 +594,10 @@ D. Discard the equipment
 ### Answer
 C
 ### Explanation
-To snap a picture means take a photograph quickly.
+拍照意味着快速拍照。
+### Chinese
+听力原文翻译：说话人1：我应该如何记录破裂的外壳？
+说话人2：拍一张清晰可见资产编号的照片，然后将其附在维护单上。
 ---
 
 ## QUESTION L025
@@ -547,7 +619,10 @@ D. He suddenly lost his temper
 ### Answer
 D
 ### Explanation
-To snap can mean suddenly lose patience or emotional control.
+To snap 可能意味着突然失去耐心或情绪控制。
+### Chinese
+听力原文翻译：说话人1：主管为什么要向团队道歉？
+说话人2：他在上午的简报会上厉声说道，并在经历了一个不眠之夜后发表了严厉的言论。
 ---
 
 ## QUESTION L026
@@ -569,7 +644,10 @@ D. Inside a delivered parcel
 ### Answer
 B
 ### Explanation
-A booklet is a small, usually paper-covered book with information on a topic.
+小册子是一本通常是纸质封面的小书，其中包含有关某个主题的信息。
+### Chinese
+听力原文翻译：说话人1：哪里可以找到疏散地图？
+说话人2：它打印在欢迎文件夹中安全手册的最后一页上。
 ---
 
 ## QUESTION L027
@@ -591,7 +669,10 @@ D. The coffee shop is too muggy
 ### Answer
 C
 ### Explanation
-To tarry is to delay or remain longer than expected.
+拖延是指推迟或停留比预期更长的时间。
+### Chinese
+听力原文翻译：说话人1：会议结束后我们可以留下来再喝一杯咖啡吗？
+说话人2：我们不应该停留；最后一班电车将在十五分钟后出发。
 ---
 
 ## QUESTION L028
@@ -613,7 +694,10 @@ D. It contained a snap decision
 ### Answer
 A
 ### Explanation
-Cohesive means forming a unified and logically connected whole.
+内聚意味着形成一个统一的、逻辑上相连的整体。
+### Chinese
+听力原文翻译：说话人1：为什么该提案获得高分？
+说话人2：其预算、日程安排和人员配置计划形成了一项有凝聚力的战略。
 ---
 
 ## QUESTION L029
@@ -635,7 +719,10 @@ D. A conventional sales method
 ### Answer
 A
 ### Explanation
-Tranquility is a state of peace, calm, and quiet.
+宁静是一种平和、平静、安静的状态。
+### Chinese
+听力原文翻译：说话人1：为什么冥想室里禁止使用手机？
+说话人2：即使是安静的通知也会扰乱客人所期望的宁静。
 ---
 
 ## QUESTION L030
@@ -657,7 +744,10 @@ D. The claim lacks publicity
 ### Answer
 C
 ### Explanation
-Legible writing or print is clear enough to read.
+清晰的文字或印刷足以阅读。
+### Chinese
+听力原文翻译：说话人1：你能处理这份费用表吗？
+说话人2：还没有。收据号码不清晰，所以我需要一份更清晰的副本。
 ---
 
 ## QUESTION L031
@@ -679,7 +769,10 @@ D. To measure aircraft velocity
 ### Answer
 B
 ### Explanation
-To assuage a worry or fear is to make it less intense.
+减轻担忧或恐惧就是让它不那么强烈。
+### Chinese
+听力原文翻译：说话人1：为什么航空公司要提供每日施工更新？
+说话人2：希望缓解居民对新航站楼噪音的担忧。
 ---
 
 ## QUESTION L032
@@ -701,7 +794,10 @@ D. It includes premium services
 ### Answer
 D
 ### Explanation
-Deluxe describes something luxurious or of a higher standard than usual.
+豪华描述的是豪华的或比平常更高的标准。
+### Chinese
+听力原文翻译：说话人1：豪华房包含什么？
+说话人2：客人可以免费使用休息室、享用早餐和延迟退房。
 ---
 
 ## QUESTION L033
@@ -723,7 +819,10 @@ D. Humidity damaged the panels
 ### Answer
 C
 ### Explanation
-Overcast weather has a sky completely covered by clouds.
+阴天是指天空完全被云层覆盖。
+### Chinese
+听力原文翻译：说话人1：今天早上太阳能电池板测试会进行吗？
+说话人2：天空阴沉，所以我们将等待今天下午更强的阳光。
 ---
 
 ## QUESTION L034
@@ -745,7 +844,10 @@ D. The lunch ended abruptly
 ### Answer
 A
 ### Explanation
-Muggy weather is unpleasantly warm and humid.
+闷热的天气温暖潮湿，令人不快。
+### Chinese
+听力原文翻译：说话人1：主办方为什么要把午餐搬到室内？
+说话人2：今天庭院闷热，有空调的大厅会舒服一些。
 ---
 
 ## QUESTION L035
@@ -767,7 +869,10 @@ D. A large amount of rain or snow
 ### Answer
 D
 ### Explanation
-Precipitation is water that falls from clouds, including rain, snow, or hail.
+降水是从云中落下的水，包括雨、雪或冰雹。
+### Chinese
+听力原文翻译：说话人1：为什么测量人员要提前离开山？
+说话人2：预计有大雨，雨天通路容易被淹。
 ---
 
 ## QUESTION L036
@@ -789,7 +894,10 @@ D. To the tram platform
 ### Answer
 B
 ### Explanation
-An auditorium is a large room or building where audiences attend events.
+礼堂是观众参加活动的大房间或建筑物。
+### Chinese
+听力原文翻译：说话人1：主题演讲在哪里？
+说话人2：二楼报告厅；按照标志进行登记。
 ---
 
 ## QUESTION L037
@@ -811,7 +919,10 @@ D. A change in the weather
 ### Answer
 B
 ### Explanation
-Publicity is public attention created by media coverage or promotion.
+宣传是通过媒体报道或促销引起的公众关注。
+### Chinese
+听力原文翻译：说话人1：为什么网站捐款突然增加？
+说话人2：昨晚的电视采访对全国范围内的活动进行了宣传。
 ---
 
 ## QUESTION L038
@@ -833,7 +944,10 @@ D. The promotional material
 ### Answer
 D
 ### Explanation
-Publicity can mean materials or activity used to advertise an event or product.
+宣传可以指用于宣传活动或产品的材料或活动。
+### Chinese
+听力原文翻译：说话人1：现在可以打印节日海报吗？
+说话人2：等待通讯部批准宣传并确认赞助商标志。
 ---
 
 ## QUESTION L039
@@ -855,7 +969,10 @@ D. In the auditorium schedule
 ### Answer
 A
 ### Explanation
-Correspondence means written communication exchanged between people or organizations.
+通信是指人或组织之间交换的书面通信。
+### Chinese
+听力原文翻译：说话人1：供应商承诺更换设备的承诺在哪里？
+说话人2：这出现在我们 3 月份的信件中，所以我将转发该电子邮件。
 ---
 
 ## QUESTION L040
@@ -877,7 +994,10 @@ D. The labels were illegible
 ### Answer
 C
 ### Explanation
-Correspondence can mean a close similarity or match between two things.
+对应可以意味着两件事之间非常相似或匹配。
+### Chinese
+听力原文翻译：说话人1：库存盘点是否证实了数据库？
+说话人2：是的，所有200个盒子上的电子记录和标签都一一对应。
 ---
 
 ## QUESTION L041
@@ -899,7 +1019,10 @@ D. By traditional production methods
 ### Answer
 D
 ### Explanation
-Conventional means traditional, usual, or based on accepted practice.
+传统意味着传统的、通常的或基于公认的实践。
+### Chinese
+听力原文翻译：说话人1：这个工厂是全自动化的吗？
+说话人2：不是，定制产品还是依靠传统的组装方式。
 ---
 
 ## QUESTION L042
@@ -921,7 +1044,10 @@ D. Changing her sales territory
 ### Answer
 B
 ### Explanation
-To wallow in an emotion is to indulge in it for too long.
+沉迷于某种情绪就是沉迷于它太久。
+### Chinese
+听力原文翻译：说话人1：Priya 对被拒绝的提案有何反应？
+说话人2：她拒绝沉浸在遗憾中，并且已经在准备进行更强有力的修改。
 ---
 
 ## QUESTION L043
@@ -943,7 +1069,10 @@ D. A tram crosses the enclosure
 ### Answer
 C
 ### Explanation
-Animals wallow when they lie or roll about in mud or shallow water.
+动物在泥浆或浅水中躺着或打滚时会打滚。
+### Chinese
+听力原文翻译：说话人1：为什么封闭体附近的路径是封闭的？
+说话人2：雨后大象在那里打滚，地面又深又不稳定。
 ---
 
 ## QUESTION L044
@@ -965,7 +1094,10 @@ D. By waiting for precipitation
 ### Answer
 A
 ### Explanation
-To wade is to walk through water or another substance that impedes movement.
+涉水是指在水或其他阻碍运动的物质中行走。
+### Chinese
+听力原文翻译：说话人1：船员们是如何到达被水淹没的储藏室的？
+说话人2：停电后，他们必须涉过浅水。
 ---
 
 ## QUESTION L045
@@ -987,5 +1119,8 @@ D. The contract is only one page
 ### Answer
 A
 ### Explanation
-To wade through material is to deal laboriously with a large amount of it.
+`wade through` 在这里表示费力地审阅大量材料。
+### Chinese
+听力原文翻译：说话人1：为什么合同审查要花几天时间？
+说话人2：律师必须费力地翻阅十二年的通信来确定每一项修正案。
 ---

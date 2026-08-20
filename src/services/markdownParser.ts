@@ -113,7 +113,7 @@ export function parseQuestions(content: string, source: string, setId: string): 
       options,
       answer,
       explanation: plainText(requireSection(sections, 'explanation', source, sourceId)),
-      chinese: sections.has('chinese') ? plainText(sections.get('chinese')!) : undefined,
+      chinese: plainText(requireSection(sections, 'chinese', source, sourceId)),
     }
 
     if (type === 'listening') {

@@ -20,7 +20,11 @@ D. A shortage of retail workers
 ### Answer
 C
 ### Explanation
-Poor internet handicaps rural retailers.
+糟糕的互联网阻碍了农村零售商的发展。
+### Chinese
+阅读短文翻译：数字访问报告
+
+缓慢的互联网仍然是农村零售商的竞争障碍。新的拨款将帮助他们安装更快的连接和在线支付系统。
 ---
 
 ## QUESTION R002
@@ -43,7 +47,11 @@ D. To calculate entry fees
 ### Answer
 A
 ### Explanation
-A golf handicap supports fair competition.
+高尔夫差点支持公平竞争。
+### Chinese
+阅读短文翻译：慈善高尔夫日
+
+请在 8 月 4 日之前提交经过验证的差点，以便组织者可以创建平衡的小组。没有参赛资格的选手将参加公开组比赛。
 ---
 
 ## QUESTION R003
@@ -66,7 +74,11 @@ D. Batches produced after the first sample
 ### Answer
 D
 ### Explanation
-Subsequent refers to later batches.
+后续是指后面的批次。
+### Chinese
+阅读短文翻译：质量通知
+
+最初的样品符合所有标准。然而，后续批次的产品颜色不均匀，已被保留进行检查。
 ---
 
 ## QUESTION R004
@@ -89,7 +101,11 @@ D. A full travel refund
 ### Answer
 B
 ### Explanation
-The benefits compensate for missing the workshop.
+这些好处弥补了错过研讨会的损失。
+### Chinese
+阅读短文翻译：主题：研讨会注册
+
+我们无法在周五的研讨会上添加另一个座位。作为安慰，我们在 9 月份提供了免费录音和优先注册服务。
 ---
 
 ## QUESTION R005
@@ -112,7 +128,11 @@ D. For changing work schedules
 ### Answer
 B
 ### Explanation
-The remarks were vicious and harmful.
+这些言论恶毒且有害。
+### Chinese
+阅读短文翻译：进行调查
+
+调查证实，针对新员工的恶毒言论屡屡发生。经理已被解雇，可以提供保密咨询。
 ---
 
 ## QUESTION R006
@@ -135,7 +155,11 @@ D. Problems repeatedly worsening one another
 ### Answer
 D
 ### Explanation
-The vicious cycle reinforces decline.
+恶性循环加剧衰退。
+### Chinese
+阅读短文翻译：策略备忘录
+
+降价降低了服务质量，从而赶走了顾客并迫使进一步降价。管理层必须首先通过提高可靠性来打破这种恶性循环。
 ---
 
 ## QUESTION R007
@@ -158,7 +182,11 @@ D. To unlock the door sooner
 ### Answer
 A
 ### Explanation
-Ultraviolet exposure can cause harm.
+紫外线照射会造成伤害。
+### Chinese
+阅读短文翻译：消毒装置
+
+紫外线仅在门锁上时才会工作。切勿禁用传感器，因为直接暴露会损坏皮肤和眼睛。
 ---
 
 ## QUESTION R008
@@ -181,7 +209,11 @@ D. Closing all service counters
 ### Answer
 C
 ### Explanation
-Cleaning limits germ growth.
+清洁可限制细菌生长。
+### Chinese
+阅读短文翻译：卫生须知
+
+单个细菌可以在不干净的表面上快速繁殖。每两小时对共用柜台进行一次消毒，并每天更换擦拭布。
 ---
 
 ## QUESTION R009
@@ -204,7 +236,11 @@ D. The initial service idea
 ### Answer
 D
 ### Explanation
-The germ was the idea’s beginning.
+萌芽就是这个想法的开始。
+### Chinese
+阅读短文翻译：创新故事
+
+我们的可重复使用容器服务的萌芽出现在一次午餐会议上，当时三名员工抱怨一次性包装。一个月后开始试点。
 ---
 
 ## QUESTION R010
@@ -227,7 +263,11 @@ D. The store offered refunds
 ### Answer
 B
 ### Explanation
-The dispute became an embarrassing spectacle.
+这场争执变成了一场尴尬的场面。
+### Chinese
+阅读短文翻译：事故报告
+
+退货柜台上的争执成为公共场面，旁观者拍下了喊叫声。两名员工都将接受冲突管理培训。
 ---
 
 ## QUESTION R011
@@ -250,7 +290,11 @@ D. A river ferry
 ### Answer
 C
 ### Explanation
-The spectacle was an impressive show.
+这场表演令人印象深刻。
+### Chinese
+阅读短文翻译：活动回顾
+
+同步无人机表演是当晚的主要看点。它在河流上方形成了公司标志，吸引了数千名观众。
 ---
 
 ## QUESTION R012
@@ -273,7 +317,11 @@ D. A contract extension
 ### Answer
 A
 ### Explanation
-The payment demand was a kickback.
+付款要求是回扣。
+### Chinese
+阅读短文翻译：道德警报
+
+一名代理商要求支付合同价值百分之五的回扣。供应商通过保密热线报告了需求。
 ---
 
 ## QUESTION R013
@@ -296,7 +344,11 @@ D. Renovations are unnecessary
 ### Answer
 A
 ### Explanation
-Tentative means not final.
+暂定意味着不是最终的。
+### Chinese
+阅读短文翻译：会议动态
+
+10月18日为暂定开业日期。在会议中心确认装修完成之前，请勿购买不可退款的门票。
 ---
 
 ## QUESTION R014
@@ -319,7 +371,11 @@ D. Monthly payment options
 ### Answer
 C
 ### Explanation
-Customers may hesitate at the price.
+顾客可能会对价格犹豫不决。
+### Chinese
+阅读短文翻译：定价分析
+
+客户可能会对高昂的一次性安装费犹豫不决。提供十二个月的付款可以使该服务更容易采用。
 ---
 
 ## QUESTION R015
@@ -342,7 +398,11 @@ D. The procedure must be rewritten
 ### Answer
 B
 ### Explanation
-The explicit instruction leaves no ambiguity.
+明确的指示不会留下任何歧义。
+### Chinese
+阅读短文翻译：安全规则
+
+步骤很明确：在拆下盖子之前先断开电源。主管的口头许可并不能取代此步骤。
 ---
 
 ## QUESTION R016
@@ -365,7 +425,11 @@ D. Recording the participant
 ### Answer
 D
 ### Explanation
-Explicit recording consent is required.
+需要明确的录音同意。
+### Chinese
+阅读短文翻译：研究政策
+
+录音需要明确同意。同意采访的参与者并不自动同意录音或录像。
 ---
 
 ## QUESTION R017
@@ -388,7 +452,11 @@ D. Closing the building temporarily
 ### Answer
 C
 ### Explanation
-Ignoring the risk would be remiss.
+忽视风险就是失职。
+### Chinese
+阅读短文翻译：检验备忘录
+
+如果我们忽视损坏的应急灯，那就太失职了。设施必须在周一大楼重新开放之前进行修复。
 ---
 
 ## QUESTION R018
@@ -411,7 +479,11 @@ D. They consist only of cash
 ### Answer
 A
 ### Explanation
-Intangible assets lack physical substance.
+无形资产缺乏实物。
+### Chinese
+阅读短文翻译：年度报告
+
+我们的商标、软件权利和客户关系都是无形资产。尽管缺乏物理形态，它们仍然具有重要的价值。
 ---
 
 ## QUESTION R019
@@ -434,7 +506,11 @@ D. A difficult-to-measure personal quality
 ### Answer
 D
 ### Explanation
-Her calmness is an intangible quality.
+她的冷静是一种无形的品质。
+### Chinese
+阅读短文翻译：采访笔记
+
+利亚拥有所需的经验以及无形的冷静，可以安抚焦虑的客户。专家组建议进行第二次面试。
 ---
 
 ## QUESTION R020
@@ -457,7 +533,11 @@ D. The windshield was new
 ### Answer
 B
 ### Explanation
-The evidence makes the account plausible.
+证据使这个说法可信。
+### Chinese
+阅读短文翻译：索赔审查
+
+司机的解释是合理的：交通摄像头证实，就在他的挡风玻璃破裂之前，碎片从前面的卡车上掉了下来。
 ---
 
 ## QUESTION R021
@@ -480,7 +560,11 @@ D. Without any customers
 ### Answer
 B
 ### Explanation
-The contracts were an auspicious start.
+这些合同是一个吉祥的开始。
+### Chinese
+阅读短文翻译：第一个月的结果
+
+与四家全国零售商的签约为 BrightLeaf Foods 开启了一个良好的开端。目前正在扩大生产以满足最初的订单。
 ---
 
 ## QUESTION R022
@@ -503,7 +587,11 @@ D. The age of the building
 ### Answer
 D
 ### Explanation
-The memo says age should not discourage the purchase.
+备忘录称，年龄不应阻碍购买。
+### Chinese
+阅读短文翻译：购买备注
+
+这座建筑的年代不应该自动阻止我们。检查发现结构完好，但加热系统需要更换。
 ---
 
 ## QUESTION R023
@@ -526,7 +614,11 @@ D. A Tuesday holiday
 ### Answer
 A
 ### Explanation
-The petition requests a crossing.
+请愿书要求过境。
+### Chinese
+阅读短文翻译：社区公告
+
+一份要求人行横道的请愿书已收集了 800 个签名。组织者将于周二将其提交给交通委员会。
 ---
 
 ## QUESTION R024
@@ -549,7 +641,11 @@ D. Close the construction site
 ### Answer
 C
 ### Explanation
-It will petition the mayor.
+它将向市长请愿。
+### Chinese
+阅读短文翻译：商业协会更新
+
+议员们投票向市长请愿，要求在道路建设期间临时减税。正式信件将于明天送达。
 ---
 
 ## QUESTION R025
@@ -572,7 +668,11 @@ D. Approving store designs
 ### Answer
 D
 ### Explanation
-The franchiser controls brand standards.
+特许人控制品牌标准。
+### Chinese
+阅读短文翻译：特许经营指南
+
+特许经营商批准商店设计并提供核心菜单。当地业主仍然负责招聘、工资和日常监督。
 ---
 
 ## QUESTION R026
@@ -595,7 +695,11 @@ D. The display will be removed
 ### Answer
 B
 ### Explanation
-The design incorporates feedback.
+新版设计会纳入用户反馈提出的功能。
+### Chinese
+阅读短文翻译：设计更新
+
+根据老用户的反馈，下一个原型将包含更大的按钮和更亮的显示屏。测试于周五开始。
 ---
 
 ## QUESTION R027
@@ -618,7 +722,11 @@ D. The business will close
 ### Answer
 C
 ### Explanation
-The founders will incorporate first.
+创始人会先依法注册成立公司。
+### Chinese
+阅读短文翻译：创始人通告
+
+我们将在接受投资前依法注册成立公司。律师正在准备必要的公司章程和所有权文件。
 ---
 
 ## QUESTION R028
@@ -641,7 +749,11 @@ D. Replace every cable
 ### Answer
 A
 ### Explanation
-They traverse the bridge.
+他们穿过桥。
+### Chinese
+阅读短文翻译：桥梁检查
+
+团队将从两端穿过走道并在中心汇合。每个团队将拍摄其路线上的电缆连接情况。
 ---
 
 ## QUESTION R029
@@ -664,7 +776,11 @@ D. Users must sign each file
 ### Answer
 A
 ### Explanation
-The scanner traverses the directory.
+扫描器遍历目录。
+### Chinese
+阅读短文翻译：文件审核
+
+在报告重复合同之前，扫描程序必须遍历每个子文件夹。在共享驱动器上处理可能需要几个小时。
 ---
 
 ## QUESTION R030
@@ -687,7 +803,11 @@ D. The share-price recovery
 ### Answer
 C
 ### Explanation
-The resignation delivered a sudden jolt.
+辞职突然带来了震动。
+### Chinese
+阅读短文翻译：市场公报
+
+首席执行官的辞职让投资者感到震惊，但在董事会任命一位经验丰富的临时领导人后，股价有所回升。
 ---
 
 ## QUESTION R031
@@ -710,7 +830,11 @@ D. High humidity
 ### Answer
 B
 ### Explanation
-They cushion jolts.
+它们可以缓冲震动。
+### Chinese
+阅读短文翻译：运输指南
+
+泡沫衬垫可保护显微镜在公路运输过程中免受每次颠簸的影响。将箱子标记为易碎品并保持直立。
 ---
 
 ## QUESTION R032
@@ -733,7 +857,11 @@ D. Regular gasoline without lead
 ### Answer
 D
 ### Explanation
-The vehicle requires unleaded gasoline.
+该车辆需要无铅汽油。
+### Chinese
+阅读短文翻译：租金回报
+
+给车辆加注普通无铅汽油。租赁协议不涵盖因不正确加油而造成的柴油损坏。
 ---
 
 ## QUESTION R033
@@ -756,7 +884,11 @@ D. The entire bumper
 ### Answer
 C
 ### Explanation
-Only the brackets must be replaced.
+只需更换支架。
+### Chinese
+阅读短文翻译：维修预估
+
+后保险杠可以修复，但损坏的安装支架必须更换。这项工作需要两天时间。
 ---
 
 ## QUESTION R034
@@ -779,7 +911,11 @@ D. Exports were prohibited
 ### Answer
 A
 ### Explanation
-Bumper describes an exceptionally large crop.
+丰收描述了异常大的作物。
+### Chinese
+阅读短文翻译：收获报告
+
+橙子丰收，超出了存储容量 18%。种植者正在寻找更多的冷藏车和出口买家。
 ---
 
 ## QUESTION R035
@@ -802,7 +938,11 @@ D. The cover over the engine
 ### Answer
 D
 ### Explanation
-The hood covers the engine.
+引擎盖覆盖发动机。
+### Chinese
+阅读短文翻译：车辆检查
+
+提起引擎盖之前，请先松开驾驶室内的闩锁。仅在发动机冷却后检查机油。
 ---
 
 ## QUESTION R036
@@ -825,7 +965,11 @@ D. Only inventory is displayed
 ### Answer
 B
 ### Explanation
-Under the hood refers to internal operation.
+Under the hood 指的是内部操作。
+### Chinese
+阅读短文翻译：系统概览
+
+界面看起来很简单，但在幕后，平台会在确认订单之前检查库存、信用和交货能力。
 ---
 
 ## QUESTION R037
@@ -848,7 +992,11 @@ D. On top of shelving
 ### Answer
 B
 ### Explanation
-The rear is the back section.
+后部是后部。
+### Chinese
+阅读短文翻译：交货说明
+
+将易碎纸箱装入卡车后部，与金属架子分开。出发前确保安全。使用固定带。
 ---
 
 ## QUESTION R038
@@ -871,7 +1019,11 @@ D. Through the door at the back
 ### Answer
 D
 ### Explanation
-Rear entrance means the back entrance.
+后门是指后门。
+### Chinese
+阅读短文翻译：访问通知
+
+大堂施工期间后门将保持开放。遵循西停车场的标志并在里面出示身份证明。
 ---
 
 ## QUESTION R039
@@ -894,7 +1046,11 @@ D. How to package grain
 ### Answer
 A
 ### Explanation
-Rear means raise animals.
+后指饲养动物。
+### Chinese
+阅读短文翻译：农场计划
+
+该课程教授家庭如何安全养鸡，包括喂养、庇护、疫苗接种和鸡蛋处理。申请截止日期为 4 月 8 日。
 ---
 
 ## QUESTION R040
@@ -917,7 +1073,11 @@ D. The bumper is loose
 ### Answer
 C
 ### Explanation
-A windshield crack may spread.
+挡风玻璃裂纹可能会蔓延。
+### Chinese
+阅读短文翻译：车队通知
+
+14 号车辆的挡风玻璃有一个小碎片。周五修复它，以免振动导致裂缝蔓延到驾驶员的视野中。
 ---
 
 ## QUESTION R041
@@ -940,7 +1100,11 @@ D. Daniel has a severe fear of heights
 ### Answer
 D
 ### Explanation
-Acrophobia prevents Daniel from working high up.
+恐高症使丹尼尔无法在高处工作。
+### Chinese
+阅读短文翻译：作业注释
+
+由于丹尼尔有恐高症，梅将在塔台上进行观察。丹尼尔将分析地面的测量结果。
 ---
 
 ## QUESTION R042
@@ -963,7 +1127,11 @@ D. Only island residents
 ### Answer
 B
 ### Explanation
-The ferry carries people and vehicles.
+渡轮运载人和车辆。
+### Chinese
+阅读短文翻译：离岛服务
+
+客运渡轮每小时一班，直至晚上 8 点。车辆需要预订，但步行旅客可以在出发时购票。
 ---
 
 ## QUESTION R043
@@ -986,7 +1154,11 @@ D. They will use the closed bridge
 ### Answer
 C
 ### Explanation
-Boats will ferry the workers.
+船只将运送工人。
+### Chinese
+阅读短文翻译：桥梁合拢
+
+在桥梁修复期间，两艘船将运送工人过河。每班前三十分钟开始服务。
 ---
 
 ## QUESTION R044
@@ -1009,7 +1181,11 @@ D. Its ticket system
 ### Answer
 A
 ### Explanation
-The license is at risk.
+许可证存在风险。
+### Chinese
+阅读短文翻译：许可警告
+
+如果十天内未能修复消防通道，剧院的营业执照将面临危险。已安排重新检查。
 ---
 
 ## QUESTION R045
@@ -1032,7 +1208,11 @@ D. No jet engines
 ### Answer
 A
 ### Explanation
-The jetliner is more fuel-efficient.
+喷气式客机更省油。
+### Chinese
+阅读短文翻译：船队新闻
+
+该航空公司推出了一款能够搭载 340 名乘客的喷气式客机，同时比其取代的飞机节省了 15% 的燃油。
 ---
 
 ## QUESTION R046
@@ -1055,7 +1235,11 @@ D. To reduce passenger numbers
 ### Answer
 C
 ### Explanation
-The obstruction could derail trains.
+障碍物可能会使火车脱轨。
+### Chinese
+阅读短文翻译：服务提醒
+
+岩石滑坡可能会使进入北部山口的火车脱轨。所有服务均暂停，直至工作人员清理并检查轨道。
 ---
 
 ## QUESTION R047
@@ -1078,7 +1262,11 @@ D. The permit must be canceled
 ### Answer
 B
 ### Explanation
-Timely approval prevents the plan from being derailed.
+及时批准可以防止计划脱轨。
+### Chinese
+阅读短文翻译：项目更新
+
+如果六月份获得批准，那么许可证的延迟不会破坏扩建计划。设备订单可以同时进行。
 ---
 
 ## QUESTION R048
@@ -1101,7 +1289,11 @@ D. Entering adjacent property without permission
 ### Answer
 D
 ### Explanation
-Trespassing violates property boundaries.
+侵入侵犯了财产边界。
+### Chinese
+阅读短文翻译：网站规则
+
+工人必须留在标记的边界内。任何侵入邻近土地的人都将被驱逐出该地点。
 ---
 
 ## QUESTION R049
@@ -1124,7 +1316,11 @@ D. A scheduled delivery
 ### Answer
 C
 ### Explanation
-The report records a trespass.
+报告记录了一次非法侵入。
+### Chinese
+阅读短文翻译：安全报告
+
+运动传感器在凌晨 2 点 13 分检测到有人侵入。视频显示，一个人通过未上锁的装货门进入。
 ---
 
 ## QUESTION R050
@@ -1147,7 +1343,11 @@ D. A hotel meeting
 ### Answer
 A
 ### Explanation
-Participants must complete a trek.
+参与者必须完成一次徒步旅行。
+### Chinese
+阅读短文翻译：实地行程
+
+巴士到达松谷后，参与者将面临四公里的跋涉才能到达研究站。强烈推荐防水靴。
 ---
 
 ## QUESTION R051
@@ -1170,7 +1370,11 @@ D. The relay is inaccessible to vehicles
 ### Answer
 D
 ### Explanation
-They must trek through difficult terrain.
+他们必须跋涉穿过困难的地形。
+### Chinese
+阅读短文翻译：修复留言
+
+由于车辆无法到达受损的继电器，技术人员将在雪地里跋涉。他们只会携带必要的工具。
 ---
 
 ## QUESTION R052
@@ -1193,7 +1397,11 @@ D. Providing warmth
 ### Answer
 B
 ### Explanation
-A casualty is an injured person.
+伤员是指受伤的人。
+### Chinese
+阅读短文翻译：紧急程序
+
+除非仍然存在直接危险，否则不要移动伤员。呼叫医护人员并在等待期间为伤者保暖。
 ---
 
 ## QUESTION R053
@@ -1216,5 +1424,9 @@ D. It relocated downtown
 ### Answer
 B
 ### Explanation
-The store became a business casualty of the decline.
+这家商店成为生意衰落的牺牲品。
+### Chinese
+阅读短文翻译：零售报告
+
+这家百年百货商店成为市中心客流量下降的最新受害者。它将在最后一次清仓销售后关闭。
 ---

@@ -16,9 +16,9 @@ D. correspond
 ### Answer
 C
 ### Explanation
-Collide means strike each other while moving.
+碰撞是指在移动时互相撞击。
 ### Chinese
-collide with = 与……相撞
+英语句子意思：保险公司认为，如果不安装警示镜，两辆送货车可能会在视线受阻的路口相撞。
 ---
 
 ## QUESTION V002
@@ -37,9 +37,9 @@ D. wallow
 ### Answer
 A
 ### Explanation
-Ideas, plans, or schedules collide when they conflict.
+当想法、计划或日程发生冲突时，它们就会发生冲突。
 ### Chinese
-interests collide = 利益发生冲突
+英语句子意思：营销活动的推出可能会与法律团队审查广告中每项主张的最后期限相冲突。
 ---
 
 ## QUESTION V003
@@ -58,9 +58,9 @@ D. parcel
 ### Answer
 D
 ### Explanation
-A parcel is a package prepared for delivery.
+包裹是准备交付的包裹。
 ### Chinese
-deliver a parcel = 投递包裹
+英语句子意思：快递员扫描每个包裹，然后将其装载到夜间送货卡车上。
 ---
 
 ## QUESTION V004
@@ -79,9 +79,9 @@ D. assault
 ### Answer
 B
 ### Explanation
-As a verb, parcel can mean divide land or work into portions.
+作为动词，parcel 可以表示将土地或工作分成几部分。
 ### Chinese
-parcel out land = 分割土地
+英语句子意思：开发商计划将空置土地分成六个较小的地块，供当地零售商使用。
 ---
 
 ## QUESTION V005
@@ -100,9 +100,9 @@ D. velocity
 ### Answer
 B
 ### Explanation
-Territory is a geographic area assigned to a person or organization.
+领土是分配给个人或组织的地理区域。
 ### Chinese
-sales territory = 销售区域
+英语句子意思：经销商拥有在其北部地区销售设备的独家权利。
 ---
 
 ## QUESTION V006
@@ -121,9 +121,9 @@ D. territory
 ### Answer
 D
 ### Explanation
-Territory can mean a field or subject that is new or familiar.
+领域可以指新的或熟悉的领域或主题。
 ### Chinese
-unfamiliar territory = 陌生领域
+英语句子意思：对于新任董事会成员来说，网络安全是一个陌生的领域，因此首席技术官将首先向她介绍情况。
 ---
 
 ## QUESTION V007
@@ -142,9 +142,9 @@ D. newsstand
 ### Answer
 A
 ### Explanation
-A tram is a streetcar that carries passengers along rails.
+有轨电车是沿着轨道运送乘客的有轨电车。
 ### Chinese
-take a tram = 乘坐有轨电车
+英语句子意思：会议代表可乘坐机场电车直达展览中心。
 ---
 
 ## QUESTION V008
@@ -163,9 +163,9 @@ D. cohesive
 ### Answer
 C
 ### Explanation
-Vapid means dull and lacking energy or originality.
+Vapid 意味着沉闷、缺乏活力或原创性。
 ### Chinese
-vapid slogan = 乏味的口号
+英语句子意思：该机构拒绝了第一个广告，因为它乏味的口号让顾客没有理由记住这个品牌。
 ---
 
 ## QUESTION V009
@@ -184,9 +184,9 @@ D. endemic
 ### Answer
 D
 ### Explanation
-A disease is endemic when it is regularly found in a place or population.
+当一种疾病在一个地方或人群中经常发现时，它就被称为地方病。
 ### Chinese
-endemic disease = 地方性流行病
+英语句子意思：该诊所教导旅行者如何避免该地区流行的蚊媒疾病。
 ---
 
 ## QUESTION V010
@@ -205,9 +205,9 @@ D. legible
 ### Answer
 B
 ### Explanation
-Endemic can describe a problem that is widespread and firmly established in a group or system.
+地方病可以描述一个群体或系统中广泛存在且牢固确立的问题。
 ### Chinese
-endemic problem = 根深蒂固的问题
+英语句子意思：在新的电子发票规则缩短审批时间之前，延迟付款已成为该行业的普遍现象。
 ---
 
 ## QUESTION V011
@@ -226,9 +226,9 @@ D. booklet
 ### Answer
 C
 ### Explanation
-A calamity is an event causing great damage or distress.
+灾难是指造成巨大损害或痛苦的事件。
 ### Chinese
-a major calamity = 重大灾难
+英语句子意思：两台备用泵的故障对于河滨工厂来说将是一场严重的灾难。
 ---
 
 ## QUESTION V012
@@ -247,9 +247,9 @@ D. newsstand
 ### Answer
 A
 ### Explanation
-A catastrophe is an extremely damaging event with disastrous consequences.
+灾难是一种极具破坏性的事件，会带来灾难性的后果。
 ### Chinese
-financial catastrophe = 财务灾难
+英语句子意思：如果没有异地备份，勒索软件攻击可能会给医院带来一场财务灾难。
 ---
 
 ## QUESTION V013
@@ -268,9 +268,9 @@ D. conventional
 ### Answer
 A
 ### Explanation
-Causal describes a relationship in which one thing directly causes another.
+因果关系描述了一种关系，其中一件事直接导致另一件事。
 ### Chinese
-causal link = 因果关系
+英语句子意思：该报告发现加班和失误之间存在相关性，但没有证明因果关系。
 ---
 
 ## QUESTION V014
@@ -289,9 +289,9 @@ D. parcel
 ### Answer
 C
 ### Explanation
-An assault is a violent physical attack or threat.
+攻击是暴力的身体攻击或威胁。
 ### Chinese
-report an assault = 报告袭击事件
+英语句子意思：一名司机在车站外遭到袭击后，保安人员报了警。
 ---
 
 ## QUESTION V015
@@ -310,9 +310,9 @@ D. correspondence
 ### Answer
 B
 ### Explanation
-An assault can be a forceful verbal attack on an idea, claim, or reputation.
+攻击可以是对想法、主张或声誉的强有力的口头攻击。
 ### Chinese
-an assault on credibility = 对可信度的猛烈抨击
+英语句子意思：在听证会上，律师对顾问数据的可靠性发起了猛烈攻击。
 ---
 
 ## QUESTION V016
@@ -331,9 +331,9 @@ D. raze
 ### Answer
 D
 ### Explanation
-To raze a structure is to destroy it completely to the ground.
+夷平建筑物就是将其彻底摧毁。
 ### Chinese
-raze a building = 将建筑夷为平地
+英语句子意思：该市批准了一项计划，将不安全的仓库夷为平地，并以公园取代。
 ---
 
 ## QUESTION V017
@@ -352,9 +352,9 @@ D. cohesive
 ### Answer
 C
 ### Explanation
-Abrupt means sudden and unexpected.
+突然意味着突然和出乎意料。
 ### Chinese
-abrupt resignation = 突然辞职
+英语句子意思：董事的突然辞职使得董事会只有两天时间来任命临时领导人。
 ---
 
 ## QUESTION V018
@@ -373,9 +373,9 @@ D. overcast
 ### Answer
 A
 ### Explanation
-Abrupt can describe speech or behavior that is brief and unfriendly.
+突然可以描述简短且不友好的言语或行为。
 ### Chinese
-abrupt manner = 生硬的态度
+英语句子意思：顾客抱怨说，即使信息是正确的，代理商的突然回复听起来也很不耐烦。
 ---
 
 ## QUESTION V019
@@ -394,9 +394,9 @@ D. porter
 ### Answer
 D
 ### Explanation
-A porter carries luggage or goods at a hotel, station, or similar place.
+搬运工在酒店、车站或类似场所搬运行李或货物。
 ### Chinese
-hotel porter = 酒店行李员
+英语句子意思：酒店行李员将客人的行李从大堂搬运到房间。
 ---
 
 ## QUESTION V020
@@ -415,9 +415,9 @@ D. territory
 ### Answer
 B
 ### Explanation
-A newsstand is a kiosk or shop selling newspapers and magazines.
+报摊是出售报纸和杂志的售货亭或商店。
 ### Chinese
-at the newsstand = 在报刊亭
+英语句子意思：酒店大堂报摊出售报纸、杂志、交通卡和瓶装水。
 ---
 
 ## QUESTION V021
@@ -436,9 +436,9 @@ D. tranquility
 ### Answer
 B
 ### Explanation
-Velocity is the speed of something moving in a particular direction.
+速度是物体沿特定方向移动的速度。
 ### Chinese
-wind velocity = 风速
+英语句子意思：工程师在允许起重机吊起玻璃板之前测量了风速。
 ---
 
 ## QUESTION V022
@@ -457,9 +457,9 @@ D. snap
 ### Answer
 D
 ### Explanation
-A snap judgment is made too quickly and without enough thought.
+仓促的判断过于仓促且没有经过足够的思考。
 ### Chinese
-snap judgment = 草率判断
+英语句子意思：在审查供应商的完整安全记录之前，委员会避免做出仓促的判断。
 ---
 
 ## QUESTION V023
@@ -478,9 +478,9 @@ D. assuage
 ### Answer
 A
 ### Explanation
-To snap is to break suddenly, often with a sharp sound.
+`snap` 作动词时可表示突然断裂，通常伴有清脆的响声。
 ### Chinese
-snap under tension = 在拉力下突然断裂
+英语句子意思：磨损的皮带可能会在运行过程中断裂并导致整个包装线停止运行。
 ---
 
 ## QUESTION V024
@@ -499,9 +499,9 @@ D. raze
 ### Answer
 C
 ### Explanation
-To snap a picture means take a photograph quickly.
+拍照意味着快速拍照。
 ### Chinese
-snap a photo = 快速拍照
+英语句子意思：检查员使用平板电脑拍摄每个受损集装箱的照片。
 ---
 
 ## QUESTION V025
@@ -520,9 +520,9 @@ D. snapped
 ### Answer
 D
 ### Explanation
-To snap can mean suddenly lose patience or emotional control.
+To snap 可能意味着突然失去耐心或情绪控制。
 ### Chinese
-snap under pressure = 在压力下失控
+英语句子意思：经过数周的无理要求后，这位一向冷静的经理终于勃然大怒，对供应商大喊大叫。
 ---
 
 ## QUESTION V026
@@ -541,9 +541,9 @@ D. newsstand
 ### Answer
 B
 ### Explanation
-A booklet is a small, usually paper-covered book with information on a topic.
+小册子是一本通常是纸质封面的小书，其中包含有关某个主题的信息。
 ### Chinese
-information booklet = 信息手册
+英语句子意思：每位参与者都会收到一本小册子，其中包含研讨会日程、演讲者简介和场地地图。
 ---
 
 ## QUESTION V027
@@ -562,9 +562,9 @@ D. collide
 ### Answer
 C
 ### Explanation
-To tarry is to delay or remain longer than expected.
+拖延是指推迟或停留比预期更长的时间。
 ### Chinese
-do not tarry = 不要耽搁
+英语句子意思：最后一班工厂参观结束后，参观者不应停留，因为最后一班班车于下午 6 点出发。
 ---
 
 ## QUESTION V028
@@ -583,9 +583,9 @@ D. overcast
 ### Answer
 A
 ### Explanation
-Cohesive means forming a unified and logically connected whole.
+内聚意味着形成一个统一的、逻辑上相连的整体。
 ### Chinese
-cohesive team/plan = 有凝聚力的团队／连贯的计划
+英语句子意思：编辑将单独的案例研究重新组织成更具凝聚力的培训手册。
 ---
 
 ## QUESTION V029
@@ -604,9 +604,9 @@ D. calamity
 ### Answer
 A
 ### Explanation
-Tranquility is a state of peace, calm, and quiet.
+宁静是一种平和、平静、安静的状态。
 ### Chinese
-peace and tranquility = 宁静与安详
+英语句子意思：客人选择这家偏远的小屋是因为它的宁静，远离交通和拥挤的旅游区。
 ---
 
 ## QUESTION V030
@@ -625,9 +625,9 @@ D. vapid
 ### Answer
 C
 ### Explanation
-Legible writing or print is clear enough to read.
+清晰的文字或印刷足以阅读。
 ### Chinese
-legible handwriting = 清晰可辨的字迹
+英语句子意思：请用清晰的大写字母写下送货地址，以便快递员能够准确扫描。
 ---
 
 ## QUESTION V031
@@ -646,9 +646,9 @@ D. wallow
 ### Answer
 B
 ### Explanation
-To assuage a worry or fear is to make it less intense.
+减轻担忧或恐惧就是让它不那么强烈。
 ### Chinese
-assuage concerns = 缓解担忧
+英语句子意思：该董事公布审计结果是为了缓解投资者对公司现金储备的担忧。
 ---
 
 ## QUESTION V032
@@ -667,9 +667,9 @@ D. deluxe
 ### Answer
 D
 ### Explanation
-Deluxe describes something luxurious or of a higher standard than usual.
+豪华描述的是豪华的或比平常更高的标准。
 ### Chinese
-deluxe package = 豪华套餐
+英语句子意思：该旅行社的豪华套餐包括套房、私人机场接送服务和每日早餐。
 ---
 
 ## QUESTION V033
@@ -688,9 +688,9 @@ D. muggy
 ### Answer
 C
 ### Explanation
-Overcast weather has a sky completely covered by clouds.
+阴天是指天空完全被云层覆盖。
 ### Chinese
-overcast sky = 阴天
+英语句子意思：由于天空阴沉，摄影师推迟了屋顶产品的拍摄。
 ---
 
 ## QUESTION V034
@@ -709,9 +709,9 @@ D. legible
 ### Answer
 A
 ### Explanation
-Muggy weather is unpleasantly warm and humid.
+闷热的天气温暖潮湿，令人不快。
 ### Chinese
-hot and muggy = 闷热潮湿
+英语句子意思：夏天仓库会变得非常闷热，所以会安装新的换气扇。
 ---
 
 ## QUESTION V035
@@ -730,9 +730,9 @@ D. precipitation
 ### Answer
 D
 ### Explanation
-Precipitation is water that falls from clouds, including rain, snow, or hail.
+降水是从云中落下的水，包括雨、雪或冰雹。
 ### Chinese
-heavy precipitation = 强降水
+英语句子意思：如果天气预报显示有大雨，户外音乐会将移至其他地点。
 ---
 
 ## QUESTION V036
@@ -751,9 +751,9 @@ D. territory
 ### Answer
 B
 ### Explanation
-An auditorium is a large room or building where audiences attend events.
+礼堂是观众参加活动的大房间或建筑物。
 ### Chinese
-main auditorium = 主礼堂
+英语句子意思：颁奖典礼将在可容纳 800 名嘉宾的主礼堂举行。
 ---
 
 ## QUESTION V037
@@ -772,9 +772,9 @@ D. tranquility
 ### Answer
 B
 ### Explanation
-Publicity is public attention created by media coverage or promotion.
+宣传是通过媒体报道或促销引起的公众关注。
 ### Chinese
-gain publicity = 获得宣传曝光
+英语句子意思：当一家全国性报纸报道该慈善机构的扫盲计划时，该慈善机构获得了宝贵的宣传。
 ---
 
 ## QUESTION V038
@@ -793,9 +793,9 @@ D. publicity
 ### Answer
 D
 ### Explanation
-Publicity can mean materials or activity used to advertise an event or product.
+宣传可以指用于宣传活动或产品的材料或活动。
 ### Chinese
-publicity materials = 宣传材料
+英语句子意思：该活动的所有宣传都必须使用赞助商批准的徽标和官方调色板。
 ---
 
 ## QUESTION V039
@@ -814,9 +814,9 @@ D. precipitation
 ### Answer
 A
 ### Explanation
-Correspondence means written communication exchanged between people or organizations.
+通信是指人或组织之间交换的书面通信。
 ### Chinese
-business correspondence = 商务往来函件
+英语句子意思：请保留与供应商的所有通信，包括有关修改后的交货日期的电子邮件。
 ---
 
 ## QUESTION V040
@@ -835,9 +835,9 @@ D. publicity
 ### Answer
 C
 ### Explanation
-Correspondence can mean a close similarity or match between two things.
+对应可以意味着两件事之间非常相似或匹配。
 ### Chinese
-a close correspondence between = ……之间高度一致
+英语句子意思：数据库中的序列号与机器上刻的序列号之间存在密切的对应关系。
 ---
 
 ## QUESTION V041
@@ -856,9 +856,9 @@ D. conventional
 ### Answer
 D
 ### Explanation
-Conventional means traditional, usual, or based on accepted practice.
+传统意味着传统的、通常的或基于公认的实践。
 ### Chinese
-conventional method = 传统方法
+英语句子意思：该零售商使用社交媒体和传统报纸广告来吸引老年顾客。
 ---
 
 ## QUESTION V042
@@ -877,9 +877,9 @@ D. tarry
 ### Answer
 B
 ### Explanation
-To wallow in an emotion is to indulge in it for too long.
+沉迷于某种情绪就是沉迷于它太久。
 ### Chinese
-wallow in self-pity = 沉溺于自怜
+英语句子意思：教练告诉销售团队，在失去一个大客户后不要沉浸在失望之中。
 ---
 
 ## QUESTION V043
@@ -898,9 +898,9 @@ D. wade
 ### Answer
 C
 ### Explanation
-Animals wallow when they lie or roll about in mud or shallow water.
+动物在泥浆或浅水中躺着或打滚时会打滚。
 ### Chinese
-wallow in mud = 在泥里打滚
+英语句子意思：野生动物指南警告游客，水牛经常在步道旁边的泥潭里打滚。
 ---
 
 ## QUESTION V044
@@ -919,9 +919,9 @@ D. snap
 ### Answer
 A
 ### Explanation
-To wade is to walk through water or another substance that impedes movement.
+涉水是指在水或其他阻碍运动的物质中行走。
 ### Chinese
-wade through water = 涉水而过
+英语句子意思：地下室水管爆裂后，检查人员不得不涉过齐脚踝深的水中。
 ---
 
 ## QUESTION V045
@@ -940,7 +940,7 @@ D. raze
 ### Answer
 A
 ### Explanation
-To wade through material is to deal laboriously with a large amount of it.
+`wade through` 在这里表示费力地审阅大量材料。
 ### Chinese
-wade through documents = 费力审阅大量文件
+英语句子意思：审查小组在发布建议之前必须仔细阅读数百页的技术证据。
 ---

@@ -18,7 +18,9 @@ D. raise
 ### Answer
 A
 ### Explanation
-Waive a fee is the standard collocation.
+免除费用是标准搭配。
+### Chinese
+英语句子意思：银行将免除这笔费用。
 ---`
 
 describe('parseQuestions', () => {
@@ -43,5 +45,10 @@ describe('parseQuestions', () => {
   it('requires exactly four well-formed options', () => {
     const invalid = valid.replace('D. raise\n', '')
     expect(() => parseQuestions(invalid, 'options.md', 'demo')).toThrowError(/exactly four unique options/)
+  })
+
+  it('requires a Chinese translation', () => {
+    const invalid = valid.replace(/### Chinese[\s\S]*?(?=\n---)/, '')
+    expect(() => parseQuestions(invalid, 'missing-chinese.md', 'set001')).toThrowError(/Missing required section: ### Chinese/)
   })
 })

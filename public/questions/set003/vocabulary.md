@@ -16,9 +16,9 @@ D. consolation
 ### Answer
 C
 ### Explanation
-A handicap is a condition that makes success more difficult.
+障碍是一种使成功变得更加困难的状况。
 ### Chinese
-a serious handicap = 严重障碍
+英语句子意思：有限的宽带接入对于尝试在线销售的小公司来说是一个严重的障碍。
 ---
 
 ## QUESTION V002
@@ -37,9 +37,9 @@ D. casualty
 ### Answer
 A
 ### Explanation
-In golf, a handicap adjusts scores to reflect differences in ability.
+在高尔夫中，让分会调整分数以反映能力的差异。
 ### Chinese
-golf handicap = 高尔夫差点
+英语句子意思：慈善高尔夫赛事为每位球员分配了一个差点，以便初学者可以与经验丰富的高尔夫球手公平竞争。
 ---
 
 ## QUESTION V003
@@ -58,9 +58,9 @@ D. subsequent
 ### Answer
 D
 ### Explanation
-Subsequent means occurring after the event already mentioned.
+随后意味着在已经提到的事件之后发生。
 ### Chinese
-subsequent deliveries = 后续交货
+英语句子意思：第一批货物通过了检查，但随后交付的货物中有几件受损。
 ---
 
 ## QUESTION V004
@@ -79,9 +79,9 @@ D. petition
 ### Answer
 B
 ### Explanation
-A consolation is something that provides comfort after disappointment.
+安慰是在失望之后提供安慰的东西。
 ### Chinese
-as a consolation = 作为安慰
+英语句子意思：作为对延误的小小的安慰，酒店为客人提供免费早餐。
 ---
 
 ## QUESTION V005
@@ -100,9 +100,9 @@ D. plausible
 ### Answer
 B
 ### Explanation
-Vicious behavior is deliberately cruel or violent.
+恶意行为是故意残忍或暴力的。
 ### Chinese
-vicious attack = 恶毒攻击
+英语句子意思：该公司在证实该主管对初级员工进行恶毒言语攻击后将其解雇。
 ---
 
 ## QUESTION V006
@@ -121,9 +121,9 @@ D. vicious
 ### Answer
 D
 ### Explanation
-A vicious cycle is a sequence in which one problem makes another worse repeatedly.
+恶性循环是一个问题反复导致另一个问题变得更糟的序列。
 ### Chinese
-vicious cycle = 恶性循环
+英语句子意思：销量下降和广告减少形成了恶性循环，进一步削弱了需求。
 ---
 
 ## QUESTION V007
@@ -142,9 +142,9 @@ D. rear
 ### Answer
 A
 ### Explanation
-Ultraviolet light has wavelengths beyond visible violet and can be used for disinfection.
+紫外线的波长超出可见紫光，可用于消毒。
 ### Chinese
-ultraviolet light = 紫外线
+英语句子意思：该实验室使用紫外线对工具进行消毒，无需使用液体化学品。
 ---
 
 ## QUESTION V008
@@ -163,9 +163,9 @@ D. patents
 ### Answer
 C
 ### Explanation
-A germ is a microorganism capable of causing disease.
+细菌是能够引起疾病的微生物。
 ### Chinese
-spread germs = 传播病菌
+英语句子意思：安装洗手站是为了减少食品加工区域的细菌传播。
 ---
 
 ## QUESTION V009
@@ -184,9 +184,9 @@ D. germ
 ### Answer
 D
 ### Explanation
-The germ of an idea is its earliest beginning or origin.
+一个想法的萌芽是它最早的开始或起源。
 ### Chinese
-the germ of an idea = 想法的萌芽
+英语句子意思：订阅想法的萌芽源于客户反复要求每月送货。
 ---
 
 ## QUESTION V010
@@ -205,9 +205,9 @@ D. curriculum
 ### Answer
 B
 ### Explanation
-A spectacle is a striking public display, sometimes embarrassing.
+奇观是一种引人注目的公开展示，有时甚至令人尴尬。
 ### Chinese
-a public spectacle = 当众出丑的场面
+英语句子意思：当顾客开始录制这段争吵时，这场争吵成为了一场尴尬的公共场面。
 ---
 
 ## QUESTION V011
@@ -226,9 +226,9 @@ D. petition
 ### Answer
 C
 ### Explanation
-A spectacle can be an impressive or dramatic visual display.
+奇观可以是令人印象深刻或戏剧性的视觉展示。
 ### Chinese
-a dazzling spectacle = 壮观场面
+英语句子意思：产品发布会在灯光、音乐和大屏幕演示中呈现出一场令人眼花缭乱的奇观。
 ---
 
 ## QUESTION V012
@@ -247,9 +247,9 @@ D. handicap
 ### Answer
 A
 ### Explanation
-A kickback is a secret illegal payment made for favorable treatment.
+回扣是为获得优惠待遇而秘密非法支付的款项。
 ### Chinese
-accept a kickback = 收受回扣
+英语句子意思：采购经理接受了供应商的非法回扣，以换取批准虚报的发票。
 ---
 
 ## QUESTION V013
@@ -268,9 +268,9 @@ D. subsequent
 ### Answer
 A
 ### Explanation
-Tentative means provisional and not yet final.
+暂定的意思是暂时的，尚未最终。
 ### Chinese
-tentative schedule = 暂定日程
+英语句子意思：会议日期是暂定的，直到会场确认可用房间为止。
 ---
 
 ## QUESTION V014
@@ -289,9 +289,9 @@ D. traverse
 ### Answer
 C
 ### Explanation
-To balk at something is to hesitate or refuse because it seems difficult or unreasonable.
+阻碍某事是指因为某事看起来困难或不合理而犹豫或拒绝。
 ### Chinese
-balk at the price = 因价格却步
+英语句子意思：投资者可能不愿为一家收入下降的公司支付如此高的价格。
 ---
 
 ## QUESTION V015
@@ -310,9 +310,9 @@ D. intangible
 ### Answer
 B
 ### Explanation
-Explicit instructions are clear, detailed, and leave no doubt.
+明确的指示清晰、详细、不容置疑。
 ### Chinese
-explicit instructions = 明确指示
+英语句子意思：安全手册给出了在紧急情况下关闭机器的明确说明。
 ---
 
 ## QUESTION V016
@@ -331,9 +331,9 @@ D. explicit
 ### Answer
 D
 ### Explanation
-Explicit consent is directly and clearly expressed.
+明确同意是直接、明确地表达的。
 ### Chinese
-explicit consent = 明确同意
+英语句子意思：研究团队在录制采访之前必须获得每个参与者的明确同意。
 ---
 
 ## QUESTION V017
@@ -352,9 +352,9 @@ D. tentative
 ### Answer
 C
 ### Explanation
-Remiss means negligent in performing a duty.
+疏忽是指疏忽履行职责。
 ### Chinese
-be remiss in doing = 疏于履行
+英语句子意思：房东如果没有修复裸露的电线，那就是失职了。
 ---
 
 ## QUESTION V018
@@ -373,9 +373,9 @@ D. rear
 ### Answer
 A
 ### Explanation
-An intangible asset has value but no physical substance.
+无形资产具有价值，但没有实物。
 ### Chinese
-intangible asset = 无形资产
+英语句子意思：品牌声誉是一种无形资产，尽管没有实体形式，但也可能具有价值。
 ---
 
 ## QUESTION V019
@@ -394,9 +394,9 @@ D. intangible
 ### Answer
 D
 ### Explanation
-Intangible can describe a quality that is real but difficult to define or measure.
+无形可以描述真实但难以定义或衡量的质量。
 ### Chinese
-intangible quality = 难以量化的特质
+英语句子意思：这位候选人表现出一种无形的自信，给面试小组留下了深刻的印象。
 ---
 
 ## QUESTION V020
@@ -415,9 +415,9 @@ D. remiss
 ### Answer
 B
 ### Explanation
-Plausible means reasonable and likely to be true.
+合理意味着合理并且可能是真实的。
 ### Chinese
-plausible explanation = 合理可信的解释
+英语句子意思：供应商对延误给出了合理的解释，并有海关记录的支持。
 ---
 
 ## QUESTION V021
@@ -436,9 +436,9 @@ D. tentative
 ### Answer
 B
 ### Explanation
-Auspicious means favorable and suggesting future success.
+吉祥的意思是吉利，预示着未来的成功。
 ### Chinese
-an auspicious start = 吉利而有前景的开端
+英语句子意思：签署第一份重大合同对于新成立的机构来说是一个良好的开端。
 ---
 
 ## QUESTION V022
@@ -457,9 +457,9 @@ D. dissuade
 ### Answer
 D
 ### Explanation
-To dissuade someone is to persuade that person not to do something.
+劝阻某人就是说服那个人不要做某事。
 ### Chinese
-dissuade someone from doing = 劝阻某人
+英语句子意思：高昂的维护费用可能会阻止委员会购买旧建筑。
 ---
 
 ## QUESTION V023
@@ -478,9 +478,9 @@ D. handicap
 ### Answer
 A
 ### Explanation
-A petition is a formal written request signed by one or more people.
+请愿书是由一人或多人签署的正式书面请求。
 ### Chinese
-submit a petition = 提交请愿书
+英语句子意思：居民提交了一份请愿书，要求市政府在工业园区附近增设一个公交车站。
 ---
 
 ## QUESTION V024
@@ -499,9 +499,9 @@ D. balk
 ### Answer
 C
 ### Explanation
-To petition an authority is to make a formal request.
+向当局请愿是提出正式请求。
 ### Chinese
-petition the council = 向议会正式请求
+英语句子意思：当地企业计划向议会请愿延长周末停车时间。
 ---
 
 ## QUESTION V025
@@ -520,9 +520,9 @@ D. franchiser
 ### Answer
 D
 ### Explanation
-A franchiser grants others the right to operate under its brand and system.
+特许人授予他人在其品牌和系统下运营的权利。
 ### Chinese
-franchiser = 特许经营授权方
+英语句子意思：特许经营商向独立餐厅提供其品牌、操作系统和培训。
 ---
 
 ## QUESTION V026
@@ -541,9 +541,9 @@ D. traverse
 ### Answer
 B
 ### Explanation
-To incorporate something is to include it as part of a whole.
+`incorporate` 在这里表示把意见纳入一个完整方案中。
 ### Chinese
-incorporate feedback = 纳入反馈
+英语句子意思：请将法律团队的意见纳入修订后的服务协议中。
 ---
 
 ## QUESTION V027
@@ -562,9 +562,9 @@ D. petition
 ### Answer
 C
 ### Explanation
-To incorporate is to legally form a corporation.
+`incorporate` 在这里表示依法注册成立公司。
 ### Chinese
-incorporate a business = 注册成立公司
+英语句子意思：创始人决定在寻求外部投资之前在特拉华州注册成立。
 ---
 
 ## QUESTION V028
@@ -583,9 +583,9 @@ D. incorporate
 ### Answer
 A
 ### Explanation
-To traverse an area is to travel across or through it.
+穿越一个区域就是穿越或穿越该区域。
 ### Chinese
-traverse a tunnel = 穿越隧道
+英语句子意思：工程师必须穿越整个隧道来检查两端的通风设备。
 ---
 
 ## QUESTION V029
@@ -604,9 +604,9 @@ D. recede
 ### Answer
 A
 ### Explanation
-In computing, traverse means move systematically through a data structure.
+在计算中，遍历意味着在数据结构中系统地移动。
 ### Chinese
-traverse a directory = 遍历目录
+英语句子意思：该程序可以遍历大型目录树并自动识别重复文件。
 ---
 
 ## QUESTION V030
@@ -625,9 +625,9 @@ D. consolation
 ### Answer
 C
 ### Explanation
-A jolt is a sudden shock or surprise.
+颠簸是指突然的震动或惊讶。
 ### Chinese
-give someone a jolt = 使某人震惊
+英语句子意思：意外的辞职给投资者带来了震动，导致股价下跌。
 ---
 
 ## QUESTION V031
@@ -646,9 +646,9 @@ D. hood
 ### Answer
 B
 ### Explanation
-A jolt is a sudden rough movement.
+颠簸是一种突然的剧烈运动。
 ### Chinese
-a sudden jolt = 突然颠簸
+英语句子意思：固定设备箱，确保运输过程中的突然震动不会损坏仪器。
 ---
 
 ## QUESTION V032
@@ -667,9 +667,9 @@ D. unleaded
 ### Answer
 D
 ### Explanation
-Unleaded gasoline contains no added lead.
+无铅汽油不添加铅。
 ### Chinese
-unleaded gasoline = 无铅汽油
+英语句子意思：此类别的所有租赁汽车都应加注普通无铅汽油。
 ---
 
 ## QUESTION V033
@@ -688,9 +688,9 @@ D. hood
 ### Answer
 C
 ### Explanation
-A bumper is the protective bar or panel at the front or rear of a vehicle.
+保险杠是车辆前部或后部的保护杆或面板。
 ### Chinese
-rear bumper = 后保险杠
+英语句子意思：修复费用包括更换破裂的后保险杠并重新喷漆。
 ---
 
 ## QUESTION V034
@@ -709,9 +709,9 @@ D. subsequent
 ### Answer
 A
 ### Explanation
-Bumper can mean unusually large or successful.
+Bumper 可能意味着异常巨大或成功。
 ### Chinese
-a bumper crop = 大丰收
+英语句子意思：天气好，农作物丰收，迫使仓库增加临时仓储。
 ---
 
 ## QUESTION V035
@@ -730,9 +730,9 @@ D. hood
 ### Answer
 D
 ### Explanation
-In American English, the hood is the hinged cover over a vehicle’s engine.
+在美式英语中，引擎盖是车辆发动机上方的铰接盖。
 ### Chinese
-raise the hood = 打开发动机盖
+英语句子意思：机械师打开引擎盖检查发动机和电池。
 ---
 
 ## QUESTION V036
@@ -751,9 +751,9 @@ D. germ
 ### Answer
 B
 ### Explanation
-“Under the hood” means inside the hidden workings of a system.
+“幕后”是指系统隐藏的工作原理。
 ### Chinese
-under the hood = 在内部机制中
+英语句子意思：审计检查了定价算法背后发生的情况。
 ---
 
 ## QUESTION V037
@@ -772,9 +772,9 @@ D. bumper
 ### Answer
 B
 ### Explanation
-The rear is the back part of something.
+后部是某物的后部部分。
 ### Chinese
-in the rear = 在后部
+英语句子意思：应急物资存放在送货车的后部。
 ---
 
 ## QUESTION V038
@@ -793,9 +793,9 @@ D. rear
 ### Answer
 D
 ### Explanation
-Rear used as an adjective means located at the back.
+Rear用作形容词，意思是位于后面。
 ### Chinese
-rear entrance = 后门入口
+英语句子意思：主大堂正在装修期间，员工应使用后门。
 ---
 
 ## QUESTION V039
@@ -814,9 +814,9 @@ D. dissuade
 ### Answer
 A
 ### Explanation
-To rear animals is to raise and care for them until mature.
+饲养动物就是饲养和照顾它们直至成熟。
 ### Chinese
-rear livestock = 饲养牲畜
+英语句子意思：该合作社帮助小农户采用可持续方法饲养健康的牲畜。
 ---
 
 ## QUESTION V040
@@ -835,9 +835,9 @@ D. bumper
 ### Answer
 C
 ### Explanation
-A windshield is the front window that protects vehicle occupants from wind and debris.
+挡风玻璃是保护车辆乘员免受风和碎片侵害的前窗。
 ### Chinese
-cracked windshield = 挡风玻璃开裂
+英语句子意思：司机报告称，一块石头击中车辆后，挡风玻璃上出现了一条长长的裂缝。
 ---
 
 ## QUESTION V041
@@ -856,9 +856,9 @@ D. acrophobia
 ### Answer
 D
 ### Explanation
-Acrophobia is an intense fear of heights.
+恐高症是一种对高度的强烈恐惧。
 ### Chinese
-acrophobia = 恐高症
+英语句子意思：她患有严重的恐高症，无法参加高屋顶平台上的检查。
 ---
 
 ## QUESTION V042
@@ -877,9 +877,9 @@ D. prototype
 ### Answer
 B
 ### Explanation
-A ferry is a boat that carries people or vehicles across water.
+渡轮是载人或车辆穿越水面的船只。
 ### Chinese
-passenger ferry = 客运渡轮
+英语句子意思：岛上酒店每两小时运营一班来自大陆的客运渡轮。
 ---
 
 ## QUESTION V043
@@ -898,9 +898,9 @@ D. derail
 ### Answer
 C
 ### Explanation
-To ferry people is to transport them regularly over a short route.
+摆渡人就是在短途路线上定期运送他们。
 ### Chinese
-ferry passengers = 渡运乘客
+英语句子意思：当桥梁关闭时，小船载着员工穿过港口。
 ---
 
 ## QUESTION V044
@@ -919,9 +919,9 @@ D. hierarchy
 ### Answer
 A
 ### Explanation
-Something in jeopardy is in danger of being lost or harmed.
+处于危险中的东西有丢失或损坏的危险。
 ### Chinese
-be in jeopardy = 处于危险中
+英语句子意思：由于屡次未能达到安全标准，供应商的许可证面临危险。
 ---
 
 ## QUESTION V045
@@ -940,9 +940,9 @@ D. semiconductors
 ### Answer
 A
 ### Explanation
-A jetliner is a large passenger aircraft powered by jet engines.
+喷气式客机是一种由喷气发动机提供动力的大型客机。
 ### Chinese
-commercial jetliner = 喷气式客机
+英语句子意思：该航空公司为其长途航线订购了 12 架节能喷气式客机。
 ---
 
 ## QUESTION V046
@@ -961,9 +961,9 @@ D. traverse
 ### Answer
 C
 ### Explanation
-To derail a train is to cause it to leave its tracks.
+火车脱轨是指使其脱离轨道。
 ### Chinese
-derail a train = 使火车脱轨
+英语句子意思：如果不立即清理轨道，倒下的树可能会使火车脱轨。
 ---
 
 ## QUESTION V047
@@ -982,9 +982,9 @@ D. facilitate
 ### Answer
 B
 ### Explanation
-To derail a plan is to prevent it from continuing successfully.
+破坏一个计划就是阻止它成功地继续下去。
 ### Chinese
-derail a deal = 使交易受阻
+英语句子意思：迟来的监管反对可能会在股东投票之前破坏收购。
 ---
 
 ## QUESTION V048
@@ -1003,9 +1003,9 @@ D. trespass
 ### Answer
 D
 ### Explanation
-To trespass is to enter another person’s property without permission.
+非法侵入是指未经许可进入他人的财产。
 ### Chinese
-trespass on property = 擅闯地产
+英语句子意思：送货司机在进入装货区时不得侵入邻近财产。
 ---
 
 ## QUESTION V049
@@ -1024,9 +1024,9 @@ D. kickback
 ### Answer
 C
 ### Explanation
-Trespass is the act of entering property without authorization.
+侵入是未经授权进入财产的行为。
 ### Chinese
-report trespass = 举报擅闯行为
+英语句子意思：保安公司安装了标志，警告如有非法侵入，将报告警方。
 ---
 
 ## QUESTION V050
@@ -1045,9 +1045,9 @@ D. stake
 ### Answer
 A
 ### Explanation
-A trek is a long and difficult journey, often on foot.
+长途跋涉是一段漫长而艰难的旅程，通常需要步行。
 ### Chinese
-a two-hour trek = 两小时艰苦跋涉
+英语句子意思：偏远地点需要在道路结束后徒步两个小时穿越山区。
 ---
 
 ## QUESTION V051
@@ -1066,9 +1066,9 @@ D. trek
 ### Answer
 D
 ### Explanation
-To trek is to make a long or difficult journey.
+徒步旅行是指进行一段漫长或艰难的旅程。
 ### Chinese
-trek across = 艰难穿越
+英语句子意思：技术人员必须长途跋涉穿过施工现场才能到达临时控制室。
 ---
 
 ## QUESTION V052
@@ -1087,9 +1087,9 @@ D. petitioner
 ### Answer
 B
 ### Explanation
-A casualty is a person injured or killed in an accident or conflict.
+`casualty` 可指事故或冲突中的伤员或死者。
 ### Chinese
-treat a casualty = 救治伤员
+英语句子意思：应急演习教会主管人员如何在不加重伤员伤势的情况下转移伤员。
 ---
 
 ## QUESTION V053
@@ -1108,7 +1108,7 @@ D. prototype
 ### Answer
 B
 ### Explanation
-Figuratively, a casualty is something harmed or destroyed by an adverse event.
+`casualty` 用作比喻时，指因不利事件而受损或消失的事物。
 ### Chinese
-a casualty of recession = 经济衰退的受害者
+英语句子意思：附近的书店成为客流量长期下降的另一个受害者。
 ---

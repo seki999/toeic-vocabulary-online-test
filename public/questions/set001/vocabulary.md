@@ -16,9 +16,9 @@ D. housing
 ### Answer
 C
 ### Explanation
-Political asylum is protection granted by a country to someone fleeing persecution.
+政治庇护是一个国家向逃离迫害的人提供的保护。
 ### Chinese
-seek political asylum = 寻求政治庇护
+英语句子意思：离开记者被捕的国家后，该记者申请了政治庇护。
 ---
 
 ## QUESTION V002
@@ -37,9 +37,10 @@ D. The embassy recruited her asylum.
 ### Answer
 A
 ### Explanation
-“Grant someone asylum” is the standard expression for officially providing protection.
+“给予某人庇护”是正式提供保护的标准表达方式。
 ### Chinese
-grant asylum = 准予庇护
+英语句子意思：问题：哪个句子最自然地使用“庇护”？
+正确答案：大使馆批准了她的庇护。
 ---
 
 ## QUESTION V003
@@ -58,9 +59,10 @@ D. An orphanage
 ### Answer
 D
 ### Explanation
-An orphanage is an institution that houses and cares for children who have lost their parents.
+孤儿院是一个收容和照顾失去父母的儿童的机构。
 ### Chinese
-orphanage = 孤儿院
+英语句子意思：问：该慈善机构资助了一个住宿中心，为没有父母的儿童提供食物、学校教育和照顾。什么是中心？
+正确答案：孤儿院
 ---
 
 ## QUESTION V004
@@ -79,9 +81,10 @@ D. Badge
 ### Answer
 B
 ### Explanation
-A pennant is a long, narrow, often triangular flag used as a marker or emblem.
+三角旗是一种又长又窄的三角形旗帜，用作标记或标志。
 ### Chinese
-pennant = 三角旗；长旗
+英语句子意思：问题：旅行社用一面小三角旗标记每个导游的集合点。哪个词最适合命名该旗帜？
+正确答案：锦旗
 ---
 
 ## QUESTION V005
@@ -100,9 +103,9 @@ D. uniform
 ### Answer
 B
 ### Explanation
-In sports, a pennant can mean a championship awarded to the leading team in a league.
+在体育运动中，三角旗可能意味着授予联赛中领先球队的冠军。
 ### Chinese
-win the pennant = 赢得联赛冠军
+英语句子意思：在获得分区第一名后，棒球俱乐部庆祝赢得了联盟锦旗。
 ---
 
 ## QUESTION V006
@@ -121,9 +124,9 @@ D. stipulate
 ### Answer
 D
 ### Explanation
-To stipulate is to state a requirement or condition clearly in an agreement.
+规定是在协议中明确规定要求或条件。
 ### Chinese
-stipulate that = 明确规定
+英语句子意思：服务协议必须规定所有客户记录在传输过程中保持加密状态。
 ---
 
 ## QUESTION V007
@@ -142,9 +145,10 @@ D. Mentoring him
 ### Answer
 A
 ### Explanation
-To coddle someone is to treat that person too protectively or indulgently.
+溺爱某人就是对那个人过于保护或纵容。
 ### Chinese
-coddle employees = 过分娇惯员工
+英语句子意思：问：主管给一名学员过多的帮助，从不让他独立解决问题。她在做什么？
+正确答案：宠他
 ---
 
 ## QUESTION V008
@@ -163,9 +167,9 @@ D. seniority
 ### Answer
 C
 ### Explanation
-Charisma is a compelling personal quality that attracts and influences other people.
+魅力是一种引人注目的个人品质，能够吸引和影响他人。
 ### Chinese
-personal charisma = 个人魅力
+英语句子意思：主持人的专业知识很扎实，但她的热情和个人魅力真正赢得了投资者的青睐。
 ---
 
 ## QUESTION V009
@@ -184,9 +188,9 @@ D. avocation
 ### Answer
 D
 ### Explanation
-An avocation is an activity pursued for enjoyment outside one’s main occupation.
+副业是指在主要职业之外追求享受的活动。
 ### Chinese
-avocation = 业余爱好
+英语句子意思：李女士的职业是会计，业余爱好是修复古董钟表。
 ---
 
 ## QUESTION V010
@@ -205,9 +209,9 @@ D. outcome
 ### Answer
 B
 ### Explanation
-A premise is an assumption or proposition on which reasoning is based.
+前提是推理所依据的假设或命题。
 ### Chinese
-on the premise that = 以……为前提
+英语句子意思：该预测的前提是原材料价格在整个 12 月保持稳定。
 ---
 
 ## QUESTION V011
@@ -226,9 +230,9 @@ D. prospects
 ### Answer
 C
 ### Explanation
-“Premises” means the buildings and land occupied by a business.
+“场所”是指企业占用的建筑物和土地。
 ### Chinese
-on the premises = 在经营场所内
+英语句子意思：出于安全原因，访客在公司场所内必须有员工陪同。
 ---
 
 ## QUESTION V012
@@ -247,9 +251,9 @@ D. forecast
 ### Answer
 A
 ### Explanation
-To mitigate a risk is to reduce its likelihood or harmful effect.
+减轻风险就是减少其发生的可能性或有害影响。
 ### Chinese
-mitigate risk = 降低风险
+英语句子意思：安装备用电源将降低停电期间丢失生产数据的风险。
 ---
 
 ## QUESTION V013
@@ -268,9 +272,9 @@ D. lucrative
 ### Answer
 A
 ### Explanation
-Dismal results are extremely poor and disappointing.
+惨淡的结果是极其糟糕和令人失望的。
 ### Chinese
-dismal performance = 糟糕的业绩
+英语句子意思：季度销售惨淡，管理层下调了年度收入预测。
 ---
 
 ## QUESTION V014
@@ -289,9 +293,9 @@ D. prompt
 ### Answer
 C
 ### Explanation
-Dismal can describe conditions that are gloomy, bleak, or depressing.
+惨淡可以形容阴郁、凄凉或令人沮丧的情况。
 ### Chinese
-dismal weather = 阴沉糟糕的天气
+英语句子意思：由于天气寒冷、阴沉，户外产品发布会移至室内举行。
 ---
 
 ## QUESTION V015
@@ -310,9 +314,9 @@ D. allowance
 ### Answer
 B
 ### Explanation
-As a noun, countenance means a person’s face or facial expression.
+作为名词，面容是指一个人的脸或面部表情。
 ### Chinese
-a calm countenance = 平静的面容
+英语句子意思：尽管谈判气氛紧张，但调解员却保持着平静的表情。
 ---
 
 ## QUESTION V016
@@ -331,9 +335,9 @@ D. countenance
 ### Answer
 D
 ### Explanation
-As a verb, countenance means to tolerate, approve of, or permit something.
+作为动词，面容的意思是容忍、赞同或允许某事。
 ### Chinese
-not countenance misconduct = 不容忍不当行为
+英语句子意思：合规总监不会支持任何隐瞒安全违规行为的企图。
 ---
 
 ## QUESTION V017
@@ -352,9 +356,9 @@ D. prevail
 ### Answer
 C
 ### Explanation
-To cringe is to recoil with embarrassment, discomfort, or fear.
+畏缩是指因尴尬、不适或恐惧而退缩。
 ### Chinese
-cringe at a remark = 对某句话感到难堪
+英语句子意思：每当过时的培训视频使用攻击性笑话时，一些员工都会感到畏缩。
 ---
 
 ## QUESTION V018
@@ -373,9 +377,9 @@ D. mediator
 ### Answer
 A
 ### Explanation
-As a noun, the incumbent is the person currently holding an office or position.
+作为名词，现任者是指目前担任职务或职位的人。
 ### Chinese
-the incumbent = 现任者
+英语句子意思：现任工会主席已担任工会主席六年，正在寻求连任。
 ---
 
 ## QUESTION V019
@@ -394,9 +398,9 @@ D. incumbent on
 ### Answer
 D
 ### Explanation
-“It is incumbent on someone to do something” means that person has a duty to do it.
+“某人有义务做某事”意味着该人有义务去做这件事。
 ### Chinese
-be incumbent on someone = 某人有责任
+英语句子意思：由于您领导审计团队，因此您有责任披露任何利益冲突。
 ---
 
 ## QUESTION V020
@@ -415,9 +419,9 @@ D. temporary
 ### Answer
 B
 ### Explanation
-An incumbent provider is the established company currently occupying a market position.
+现任提供商是指目前占据市场地位的老牌公司。
 ### Chinese
-incumbent provider = 现有供应商；在位企业
+英语句子意思：这家初创公司提供较低的交易费用，以吸引现有支付提供商的客户。
 ---
 
 ## QUESTION V021
@@ -436,9 +440,9 @@ D. suspension
 ### Answer
 B
 ### Explanation
-Inception means the beginning or establishment of an organization, plan, or activity.
+起始是指组织、计划或活动的开始或建立。
 ### Chinese
-since its inception = 自成立以来
+英语句子意思：自 2018 年推出以来，该养老金计划已覆盖每位全职员工。
 ---
 
 ## QUESTION V022
@@ -457,9 +461,9 @@ D. curb
 ### Answer
 D
 ### Explanation
-To curb something is to control or limit an undesirable trend.
+遏制某事就是控制或限制不良趋势。
 ### Chinese
-curb costs = 控制成本
+英语句子意思：采购团队整合订单以抑制不必要的运输费用。
 ---
 
 ## QUESTION V023
@@ -478,9 +482,9 @@ D. platform
 ### Answer
 A
 ### Explanation
-A curb is the raised edge between a sidewalk and a road.
+路缘石是人行道和道路之间的凸起边缘。
 ### Chinese
-at the curb = 在路缘旁
+英语句子意思：送货司机将包裹留在办公室入口旁的路边。
 ---
 
 ## QUESTION V024
@@ -499,9 +503,9 @@ D. routine
 ### Answer
 C
 ### Explanation
-Illicit activity is illegal or forbidden by rules.
+非法活动是非法的或被规则禁止的。
 ### Chinese
-illicit transactions = 非法交易
+英语句子意思：该银行推出了新的监控软件来检测客户资金的非法转移。
 ---
 
 ## QUESTION V025
@@ -520,9 +524,9 @@ D. potent
 ### Answer
 D
 ### Explanation
-Potent means having great power, influence, or effect.
+`potent` 表示强有力、影响显著或效果强，因此可形容很有影响力的营销工具。
 ### Chinese
-a potent tool = 强有力的工具
+英语句子意思：受人尊敬的行业分析师的推荐可能是一种有效的营销工具。
 ---
 
 ## QUESTION V026
@@ -541,9 +545,9 @@ D. laminated
 ### Answer
 B
 ### Explanation
-To shred a document is to cut it into small pieces so its contents cannot be recovered easily.
+粉碎文档就是将其切成小块，这样其内容就无法轻易恢复。
 ### Chinese
-shred documents = 粉碎文件
+英语句子意思：机密草稿在放入回收箱之前必须先粉碎。
 ---
 
 ## QUESTION V027
@@ -562,9 +566,9 @@ D. batch
 ### Answer
 C
 ### Explanation
-“Not a shred of evidence” means no evidence whatsoever.
+“毫无证据”就是没有任何证据。
 ### Chinese
-not a shred of evidence = 毫无证据
+英语句子意思：调查人员没有发现任何证据表明该员工篡改了发票。
 ---
 
 ## QUESTION V028
@@ -583,9 +587,9 @@ D. postpone
 ### Answer
 A
 ### Explanation
-To ascertain something is to discover it with certainty through checking or investigation.
+确定某事是通过检查或调查确定地发现它。
 ### Chinese
-ascertain whether = 查明是否
+英语句子意思：在退款之前，代理商必须确定该产品是否是在 30 天内购买的。
 ---
 
 ## QUESTION V029
@@ -604,9 +608,9 @@ D. expedite
 ### Answer
 A
 ### Explanation
-To impede an activity is to hinder or slow its progress.
+阻碍一项活动就是阻碍或减慢其进展。
 ### Chinese
-impede progress = 阻碍进展
+英语句子意思：频繁的软件中断可能会妨碍支持团队及时响应客户的能力。
 ---
 
 ## QUESTION V030
@@ -625,9 +629,9 @@ D. retain
 ### Answer
 C
 ### Explanation
-“Waive a charge” means to decide that payment will not be required.
+“放弃收费”是指决定不需要付款。
 ### Chinese
-waive a charge = 免除费用
+英语句子意思：为了解决投诉，酒店同意免除延迟取消费用。
 ---
 
 ## QUESTION V031
@@ -646,9 +650,9 @@ D. cultivate
 ### Answer
 B
 ### Explanation
-To adjourn a meeting is to formally end or suspend it.
+休会是指正式结束或中止会议。
 ### Chinese
-adjourn a meeting = 休会；结束会议
+英语句子意思：当所有议程项目都得到解决后，主席宣布休会。
 ---
 
 ## QUESTION V032
@@ -667,9 +671,9 @@ D. cultivate
 ### Answer
 D
 ### Explanation
-To cultivate relationships is to develop them carefully over time.
+培养关系就是随着时间的推移仔细地发展它们。
 ### Chinese
-cultivate relationships = 培养关系
+英语句子意思：客户经理参加区域活动以培养与潜在经销商的关系。
 ---
 
 ## QUESTION V033
@@ -688,9 +692,9 @@ D. waive
 ### Answer
 C
 ### Explanation
-Cultivate can mean to develop a skill, quality, or ability through sustained effort.
+培养可以意味着通过持续的努力来发展技能、品质或能力。
 ### Chinese
-cultivate skills = 培养技能
+英语句子意思：轮换计划帮助初级员工培养跨多个部门的领导技能。
 ---
 
 ## QUESTION V034
@@ -709,9 +713,9 @@ D. inclusive of
 ### Answer
 A
 ### Explanation
-“Contingent on” means dependent on a stated condition.
+“视情况而定”是指取决于规定的条件。
 ### Chinese
-be contingent on = 取决于
+英语句子意思：贷款的最终批准取决于申请人提供收入证明。
 ---
 
 ## QUESTION V035
@@ -730,9 +734,9 @@ D. contingent
 ### Answer
 D
 ### Explanation
-As a noun, a contingent is a group representing a larger organization or country.
+作为名词，特遣队是代表较大组织或国家的团体。
 ### Chinese
-a contingent of delegates = 一批代表
+英语句子意思：新加坡办事处的 12 人团队将出席全球销售会议。
 ---
 
 ## QUESTION V036
@@ -751,9 +755,9 @@ D. preliminary
 ### Answer
 B
 ### Explanation
-Unprecedented means never known, done, or experienced before.
+史无前例意味着以前从未知道、做过或经历过。
 ### Chinese
-unprecedented growth = 前所未有的增长
+英语句子意思：对送货上门服务的需求以前所未有的速度增长，超过了之前的所有记录。
 ---
 
 ## QUESTION V037
@@ -772,9 +776,9 @@ D. potent
 ### Answer
 B
 ### Explanation
-A peripheral issue is secondary and not central to the main matter.
+次要问题是次要的，不是主要问题的核心。
 ### Chinese
-peripheral issue = 次要问题
+英语句子意思：请集中讨论预算问题，将次要问题留到后续会议。
 ---
 
 ## QUESTION V038
@@ -793,9 +797,9 @@ D. peripheral
 ### Answer
 D
 ### Explanation
-A peripheral is an external device connected to a computer, such as a keyboard or printer.
+外围设备是连接到计算机的外部设备，例如键盘或打印机。
 ### Chinese
-computer peripheral = 计算机外设
+英语句子意思：IT 部门更换了所有损坏的键盘和其他计算机外围设备。
 ---
 
 ## QUESTION V039
@@ -814,9 +818,9 @@ D. preliminary
 ### Answer
 A
 ### Explanation
-Penal means relating to legal punishment or penalties.
+刑罚是指与法律惩罚或惩罚有关的意思。
 ### Chinese
-penal consequences = 刑事处罚后果
+英语句子意思：承包商可能因故意伪造安全记录而面临刑事处罚。
 ---
 
 ## QUESTION V040
@@ -835,9 +839,9 @@ D. illicit
 ### Answer
 C
 ### Explanation
-Hilarious means extremely funny.
+搞笑的意思就是非常搞笑。
 ### Chinese
-hilarious = 非常滑稽的
+英语句子意思：广告团队拒绝了该视频：虽然它很搞笑，但其俏皮的语气与银行的正式形象不符。
 ---
 
 ## QUESTION V041
@@ -856,9 +860,9 @@ D. miscellaneous
 ### Answer
 D
 ### Explanation
-Miscellaneous describes varied items that do not belong to one specific category.
+杂项描述了不属于某一特定类别的各种项目。
 ### Chinese
-miscellaneous expenses = 杂项费用
+英语句子意思：打印机电缆、名牌和其他杂项用品应记入总办公室帐户。
 ---
 
 ## QUESTION V042
@@ -877,9 +881,9 @@ D. casually
 ### Answer
 B
 ### Explanation
-Adamantly means in a firm and unyielding manner.
+坚决的意思是坚定不移、不屈不挠。
 ### Chinese
-adamantly deny = 坚决否认
+英语句子意思：尽管有实验室报告，供应商坚决否认使用未经授权的材料。
 ---
 
 ## QUESTION V043
@@ -898,9 +902,9 @@ D. penal
 ### Answer
 C
 ### Explanation
-In informal use, fabulous means extremely good or impressive.
+在非正式用法中，fabulous 意味着非常好或令人印象深刻。
 ### Chinese
-look fabulous = 看起来棒极了
+英语句子意思：客户表示，翻新后的大堂看起来非常漂亮，并批准了设计，没有进行任何更改。
 ---
 
 ## QUESTION V044
@@ -919,9 +923,9 @@ D. mitigate
 ### Answer
 A
 ### Explanation
-To exaggerate is to represent something as greater or more important than it really is.
+夸大是指将某件事描述得比实际情况更重要或更重要。
 ### Chinese
-exaggerate the impact = 夸大影响
+英语句子意思：报告应提供经过验证的节约，并且不得夸大项目的财务影响。
 ---
 
 ## QUESTION V045
@@ -940,9 +944,9 @@ D. overdue
 ### Answer
 A
 ### Explanation
-Preliminary describes something prepared as an initial step before a final result.
+初步描述了在最终结果之前作为初始步骤准备的东西。
 ### Chinese
-preliminary estimate = 初步估算
+英语句子意思：该分析师分享了初步估计，该估计将在现场检查后进行修改。
 ---
 
 ## QUESTION V046
@@ -961,9 +965,9 @@ D. penal
 ### Answer
 C
 ### Explanation
-A preliminary round is an early stage used to select participants for a later final stage.
+预赛是一个早期阶段，用于为后来的决赛阶段选择参与者。
 ### Chinese
-preliminary round = 预赛；初选阶段
+英语句子意思：只有初赛中排名前四的提案才能进入决赛。
 ---
 
 ## QUESTION V047
@@ -982,9 +986,9 @@ D. countenances
 ### Answer
 B
 ### Explanation
-Tactics are specific actions used to achieve a broader goal or strategy.
+战术是用于实现更广泛目标或战略的具体行动。
 ### Chinese
-pricing tactics = 定价策略
+英语句子意思：在竞争对手开始提供免费送货服务后，该零售商改变了定价策略。
 ---
 
 ## QUESTION V048
@@ -1003,9 +1007,9 @@ D. spinoff
 ### Answer
 D
 ### Explanation
-A corporate spinoff is an independent company created from part of an existing business.
+公司分拆是指从现有业务的一部分创建的独立公司。
 ### Chinese
-corporate spinoff = 企业分拆
+英语句子意思：董事会创建了一个单独的电池技术分拆公司，以便新公司可以筹集自己的资金。
 ---
 
 ## QUESTION V049
@@ -1024,7 +1028,7 @@ D. curb
 ### Answer
 C
 ### Explanation
-A spinoff can be a new product or program derived from an existing successful one.
+衍生产品可以是从现有成功产品或项目衍生出来的新产品或项目。
 ### Chinese
-a podcast spinoff = 衍生播客节目
+英语句子意思：这份广受欢迎的培训通讯催生了一个针对新经理的播客衍生节目。
 ---

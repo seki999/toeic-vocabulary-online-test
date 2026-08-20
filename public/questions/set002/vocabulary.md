@@ -16,9 +16,9 @@ D. inventory
 ### Answer
 C
 ### Explanation
-A curriculum is the organized content of a course or training program.
+课程是课程或培训计划的有组织的内容。
 ### Chinese
-training curriculum = 培训课程体系
+英语句子意思：修订后的管理课程包括谈判、预算和工作场所道德。
 ---
 
 ## QUESTION V002
@@ -37,9 +37,9 @@ D. chronicle
 ### Answer
 A
 ### Explanation
-A monopoly exists when one supplier controls an entire market.
+当一个供应商控制整个市场时，就会出现垄断。
 ### Chinese
-hold a monopoly = 垄断市场
+英语句子意思：监管机构调查了此次合并是否会让一家公司垄断区域铁路服务。
 ---
 
 ## QUESTION V003
@@ -58,9 +58,9 @@ D. chronicle
 ### Answer
 D
 ### Explanation
-As a verb, chronicle means to record events in order.
+作为动词，chronicle 的意思是按顺序记录事件。
 ### Chinese
-chronicle growth = 记录发展历程
+英语句子意思：年度报告将记录该公司从一家商店扩展到四十家分店的情况。
 ---
 
 ## QUESTION V004
@@ -79,9 +79,9 @@ D. patent
 ### Answer
 B
 ### Explanation
-As a noun, a chronicle is a factual account of events over time.
+作为名词，编年史是对一段时间内发生的事件的事实记录。
 ### Chinese
-a chronicle of events = 事件编年记录
+英语句子意思：这位创始人的回忆录详细记录了该航空公司第一个动荡的十年。
 ---
 
 ## QUESTION V005
@@ -100,9 +100,9 @@ D. preliminary
 ### Answer
 B
 ### Explanation
-Fierce competition is intense and aggressive.
+激烈的竞争是激烈而激烈的。
 ### Chinese
-fierce competition = 激烈竞争
+英语句子意思：该零售商面临来自三个提供次日送达服务的在线商店的激烈竞争。
 ---
 
 ## QUESTION V006
@@ -121,9 +121,9 @@ D. deplete
 ### Answer
 D
 ### Explanation
-To deplete a supply is to use most or all of it.
+耗尽供应就是使用大部分或全部供应。
 ### Chinese
-deplete inventory = 耗尽库存
+英语句子意思：紧急订单可能会耗尽仓库剩余的替换零件供应。
 ---
 
 ## QUESTION V007
@@ -142,9 +142,9 @@ D. peripheral
 ### Answer
 A
 ### Explanation
-Tumultuous describes a disorderly period full of sudden changes.
+动荡时期描述了一个充满突然变化的无序时期。
 ### Chinese
-a tumultuous year = 动荡的一年
+英语句子意思：经过一年的领导层更迭和罢工的动荡之后，运营终于稳定下来。
 ---
 
 ## QUESTION V008
@@ -163,9 +163,9 @@ D. expedite
 ### Answer
 C
 ### Explanation
-To hamper an effort is to obstruct or make it more difficult.
+阻碍一项努力就是阻碍或使其变得更加困难。
 ### Chinese
-hamper progress = 阻碍进展
+英语句子意思：有限的装载空间可能会妨碍中午之前交付所有展品。
 ---
 
 ## QUESTION V009
@@ -184,9 +184,9 @@ D. hamper
 ### Answer
 D
 ### Explanation
-A hamper is a large basket or container, often filled as a gift.
+礼篮是一个大篮子或容器，通常作为礼物装满。
 ### Chinese
-gift hamper = 礼品篮
+英语句子意思：每位新父母都收到了一个包含婴儿衣服和个人护理产品的礼品篮。
 ---
 
 ## QUESTION V010
@@ -205,9 +205,9 @@ D. terminology
 ### Answer
 B
 ### Explanation
-A hierarchy ranks people or units at different levels of authority.
+等级制度将人员或单位划分为不同的权力级别。
 ### Chinese
-management hierarchy = 管理层级
+英语句子意思：该图表解释了从团队领导到区域总监的管理层次结构。
 ---
 
 ## QUESTION V011
@@ -226,9 +226,9 @@ D. wizard
 ### Answer
 C
 ### Explanation
-A tycoon is a wealthy and powerful businessperson.
+大亨是富有而有权势的商人。
 ### Chinese
-media tycoon = 媒体大亨
+英语句子意思：这位媒体大亨建立了一个由电视和流媒体公司组成的全球网络。
 ---
 
 ## QUESTION V012
@@ -247,9 +247,9 @@ D. burst
 ### Answer
 A
 ### Explanation
-A stake is a financial ownership interest in a business.
+股权是企业的财务所有权权益。
 ### Chinese
-acquire a stake = 收购股份
+英语句子意思：该投资基金收购了这家可再生能源公司 20% 的股份。
 ---
 
 ## QUESTION V013
@@ -268,9 +268,9 @@ D. patent
 ### Answer
 A
 ### Explanation
-“At stake” means at risk or likely to be lost.
+“处于危险之中”意味着有风险或可能会损失。
 ### Chinese
-be at stake = 岌岌可危
+英语句子意思：如果工厂无法获得新的融资，数千个工作岗位将受到威胁。
 ---
 
 ## QUESTION V014
@@ -289,9 +289,9 @@ D. hamper
 ### Answer
 C
 ### Explanation
-To stake a claim is to assert a right or position in an area.
+提出主张就是主张在某个地区的权利或地位。
 ### Chinese
-stake a claim = 宣示权利；抢占地位
+英语句子意思：这家初创公司迅速采取行动，在不断增长的无人机送货市场上占据一席之地。
 ---
 
 ## QUESTION V015
@@ -310,9 +310,9 @@ D. inception
 ### Answer
 B
 ### Explanation
-Manipulation is unfair or dishonest control intended to produce a result.
+操纵是旨在产生结果的不公平或不诚实的控制。
 ### Chinese
-market manipulation = 市场操纵
+英语句子意思：该交易员因故意操纵商品价格而被解雇。
 ---
 
 ## QUESTION V016
@@ -331,9 +331,9 @@ D. fluctuate
 ### Answer
 D
 ### Explanation
-To fluctuate is to rise and fall irregularly.
+波动就是不规则地上升和下降。
 ### Chinese
-prices fluctuate = 价格波动
+英语句子意思：酒店价格根据季节需求全年波动。
 ---
 
 ## QUESTION V017
@@ -352,9 +352,9 @@ D. potent
 ### Answer
 C
 ### Explanation
-Erratic means inconsistent and unpredictable.
+不稳定意味着不一致和不可预测。
 ### Chinese
-erratic performance = 不稳定的表现
+英语句子意思：快递员的到达时间不稳定，给生产安排带来了困难。
 ---
 
 ## QUESTION V018
@@ -373,9 +373,9 @@ D. hierarchy
 ### Answer
 A
 ### Explanation
-A stalemate is a deadlock in which neither side can progress.
+僵局是双方都无法取得进展的僵局。
 ### Chinese
-reach a stalemate = 陷入僵局
+英语句子意思：由于双方都没有改变加班费的立场，合同谈判陷入僵局。
 ---
 
 ## QUESTION V019
@@ -394,9 +394,9 @@ D. horizon
 ### Answer
 D
 ### Explanation
-Something on the horizon is expected in the near future.
+预计在不久的将来将会出现一些事情。
 ### Chinese
-on the horizon = 即将发生
+英语句子意思：几项重大税收变化即将到来，因此财务团队正在准备方案。
 ---
 
 ## QUESTION V020
@@ -415,9 +415,9 @@ D. patents
 ### Answer
 B
 ### Explanation
-To broaden one’s horizons is to expand knowledge and experience.
+开阔视野就是扩大知识和经验。
 ### Chinese
-broaden one’s horizons = 开阔视野
+英语句子意思：海外工作帮助分析师拓宽了她的专业视野。
 ---
 
 ## QUESTION V021
@@ -436,9 +436,9 @@ D. chronicle
 ### Answer
 B
 ### Explanation
-To recede is to diminish or move away gradually.
+后退是指逐渐减少或远离。
 ### Chinese
-complaints recede = 投诉逐渐减少
+英语句子意思：软件补丁发布后，客户投诉开始减少。
 ---
 
 ## QUESTION V022
@@ -457,9 +457,9 @@ D. expedite
 ### Answer
 D
 ### Explanation
-To expedite a process is to make it happen sooner.
+加快进程就是让它更快发生。
 ### Chinese
-expedite an application = 加快申请处理
+英语句子意思：指派了一个专门的审查小组来加快紧急签证申请。
 ---
 
 ## QUESTION V023
@@ -478,9 +478,9 @@ D. chronicle
 ### Answer
 A
 ### Explanation
-As a verb, warrant means justify or require a particular action.
+作为动词，保证意味着证明或要求采取特定行动。
 ### Chinese
-warrant an investigation = 有必要调查
+英语句子意思：这种不寻常的支出模式非常严重，需要进行正式审计。
 ---
 
 ## QUESTION V024
@@ -499,9 +499,9 @@ D. patent
 ### Answer
 C
 ### Explanation
-A warrant is official legal authorization for an action such as a search.
+搜查令是对搜查等行动的官方法律授权。
 ### Chinese
-search warrant = 搜查令
+英语句子意思：调查人员在检查该公司的服务器之前获得了搜查令。
 ---
 
 ## QUESTION V025
@@ -520,9 +520,9 @@ D. sizzling
 ### Answer
 D
 ### Explanation
-Sizzling can informally mean very exciting or impressive.
+Sizzling 可以非正式地表示非常令人兴奋或令人印象深刻。
 ### Chinese
-a sizzling campaign = 火热精彩的宣传活动
+英语句子意思：该机构发起了一场火热的夏季活动，产生了创纪录的在线参与度。
 ---
 
 ## QUESTION V026
@@ -541,9 +541,9 @@ D. terminology
 ### Answer
 B
 ### Explanation
-A benchmark is a standard used for comparison.
+基准是用于比较的标准。
 ### Chinese
-industry benchmark = 行业基准
+英语句子意思：行业平均值为评估交货时间提供了有用的基准。
 ---
 
 ## QUESTION V027
@@ -562,9 +562,9 @@ D. engrave
 ### Answer
 C
 ### Explanation
-To benchmark something is to compare it with a standard or peers.
+对某事物进行基准测试是将其与标准或同行进行比较。
 ### Chinese
-benchmark performance against = 对标绩效
+英语句子意思：我们将每个分支机构的能源使用情况与类似规模的建筑物进行比较。
 ---
 
 ## QUESTION V028
@@ -583,9 +583,9 @@ D. prototype
 ### Answer
 A
 ### Explanation
-A patent is a legal right protecting an invention.
+专利是保护发明的合法权利。
 ### Chinese
-obtain a patent = 获得专利
+英语句子意思：发明人获得了新阀门设计的专利保护二十年。
 ---
 
 ## QUESTION V029
@@ -604,9 +604,9 @@ D. fluctuate
 ### Answer
 A
 ### Explanation
-To patent an invention is to obtain legal protection for it.
+为一项发明申请专利就是为其获得法律保护。
 ### Chinese
-patent a process = 为工艺申请专利
+英语句子意思：工程师们计划在获得许可之前为其制造工艺申请专利。
 ---
 
 ## QUESTION V030
@@ -625,9 +625,9 @@ D. contagious
 ### Answer
 C
 ### Explanation
-As an adjective, patent means obvious or clearly apparent.
+作为形容词，专利的意思是显而易见的或明显的。
 ### Chinese
-patent disregard = 明显的漠视
+英语句子意思：审计发现该公司存在专利采购规则的行为。
 ---
 
 ## QUESTION V031
@@ -646,9 +646,9 @@ D. monopoly
 ### Answer
 B
 ### Explanation
-A prototype is an early model used to test a product concept.
+原型是用于测试产品概念的早期模型。
 ### Chinese
-working prototype = 可运行原型
+英语句子意思：设计团队在批准批量生产之前构建了一个工作原型。
 ---
 
 ## QUESTION V032
@@ -667,9 +667,9 @@ D. infringe
 ### Answer
 D
 ### Explanation
-To infringe a right is to violate or improperly limit it.
+侵犯一项权利就是侵犯或不当限制该权利。
 ### Chinese
-infringe trademark rights = 侵犯商标权
+英语句子意思：使用竞争对手的徽标可能会侵犯其商标权。
 ---
 
 ## QUESTION V033
@@ -688,9 +688,9 @@ D. hamper
 ### Answer
 C
 ### Explanation
-To facilitate something is to make it easier.
+促进某事就是让它变得更容易。
 ### Chinese
-facilitate communication = 促进沟通
+英语句子意思：共享仪表板将促进销售和生产团队之间的沟通。
 ---
 
 ## QUESTION V034
@@ -709,9 +709,9 @@ D. warrant
 ### Answer
 A
 ### Explanation
-A burst is a short, sudden period of intense activity.
+突发是短暂、突然的剧烈活动。
 ### Chinese
-a burst of orders = 订单激增
+英语句子意思：该产品出现在电视上后，订单突然激增。
 ---
 
 ## QUESTION V035
@@ -730,9 +730,9 @@ D. burst
 ### Answer
 D
 ### Explanation
-To burst is to break open suddenly because of pressure.
+爆裂是指因压力而突然破裂。
 ### Chinese
-a pipe burst = 管道爆裂
+英语句子意思：水管一夜之间爆裂，淹没了地下室储藏室。
 ---
 
 ## QUESTION V036
@@ -751,9 +751,9 @@ D. inoculated
 ### Answer
 B
 ### Explanation
-To engrave is to cut words or a design into a hard surface.
+雕刻是将文字或设计切割到坚硬的表面上。
 ### Chinese
-engrave initials = 镌刻姓名首字母
+英语句子意思：客户可以在金属铭牌上刻上姓名首字母，无需额外付费。
 ---
 
 ## QUESTION V037
@@ -772,9 +772,9 @@ D. pharmaceutical
 ### Answer
 B
 ### Explanation
-A semiconductor is a material or electronic component used in computer chips.
+半导体是计算机芯片中使用的材料或电子元件。
 ### Chinese
-semiconductor chip = 半导体芯片
+英语句子意思：该家电厂因无法获得足够的半导体芯片而推迟了生产。
 ---
 
 ## QUESTION V038
@@ -793,9 +793,9 @@ D. petroleum
 ### Answer
 D
 ### Explanation
-Petroleum is naturally occurring oil used to produce fuel and chemicals.
+石油是天然存在的油，用于生产燃料和化学品。
 ### Chinese
-petroleum products = 石油产品
+英语句子意思：炼油厂将原油加工成汽油和其他燃料。
 ---
 
 ## QUESTION V039
@@ -814,9 +814,9 @@ D. sizzling
 ### Answer
 A
 ### Explanation
-Pharmaceutical describes the development or sale of medicinal drugs.
+制药描述了药品的开发或销售。
 ### Chinese
-pharmaceutical company = 制药公司
+英语句子意思：该制药公司正在开发一种治疗罕见免疫疾病的方法。
 ---
 
 ## QUESTION V040
@@ -835,9 +835,9 @@ D. semiconductors
 ### Answer
 C
 ### Explanation
-As a noun, a pharmaceutical is a medicinal drug or preparation.
+作为名词，药物是一种药物或制剂。
 ### Chinese
-store pharmaceuticals = 储存药品
+英语句子意思：仓库将温度敏感的药品存放在受监控的冰箱中。
 ---
 
 ## QUESTION V041
@@ -856,9 +856,9 @@ D. inoculate
 ### Answer
 D
 ### Explanation
-To inoculate someone is to give a vaccine for protection from disease.
+给某人接种疫苗是为了预防疾病。
 ### Chinese
-inoculate against disease = 接种疫苗
+英语句子意思：该诊所将为前往黄热病地区的员工接种疫苗。
 ---
 
 ## QUESTION V042
@@ -877,9 +877,9 @@ D. manipulation
 ### Answer
 B
 ### Explanation
-Terminology is the specialized vocabulary of a field.
+术语是某个领域的专业词汇。
 ### Chinese
-technical terminology = 专业术语
+英语句子意思：该手册包括解释网络工程师使用的技术术语的术语表。
 ---
 
 ## QUESTION V043
@@ -898,9 +898,9 @@ D. tycoon
 ### Answer
 C
 ### Explanation
-Informally, a wizard is someone extremely skilled at an activity.
+通俗地说，巫师是指在某项活动上极其熟练的人。
 ### Chinese
-spreadsheet wizard = 电子表格高手
+英语句子意思：请我们的电子表格向导自动生成每月预测工作簿。
 ---
 
 ## QUESTION V044
@@ -919,9 +919,9 @@ D. benchmark
 ### Answer
 A
 ### Explanation
-A software wizard is a step-by-step interface for completing a task.
+软件向导是用于完成任务的分步界面。
 ### Chinese
-setup wizard = 安装向导
+英语句子意思：安装向导引导用户完成五个配置步骤。
 ---
 
 ## QUESTION V045
@@ -940,9 +940,9 @@ D. burst
 ### Answer
 A
 ### Explanation
-To nosedive is to fall very rapidly and steeply.
+急转直下就是快速而陡峭地下降。
 ### Chinese
-shares nosedive = 股价暴跌
+英语句子意思：该航空公司的股价在发布盈利预警后暴跌。
 ---
 
 ## QUESTION V046
@@ -961,9 +961,9 @@ D. benchmark
 ### Answer
 C
 ### Explanation
-A nosedive is a sharp and rapid decline.
+暴跌是指急剧而迅速的下降。
 ### Chinese
-a nosedive in bookings = 预订量暴跌
+英语句子意思：预订量的突然暴跌迫使酒店减少季节性员工。
 ---
 
 ## QUESTION V047
@@ -982,9 +982,9 @@ D. terminology
 ### Answer
 B
 ### Explanation
-Bacteria are microscopic organisms, some of which cause illness.
+细菌是微生物，其中一些会导致疾病。
 ### Chinese
-harmful bacteria = 有害细菌
+英语句子意思：厨房使用单独的切菜板，以防止有害细菌传播。
 ---
 
 ## QUESTION V048
@@ -1003,9 +1003,9 @@ D. contagious
 ### Answer
 D
 ### Explanation
-A contagious illness can spread from one person to another.
+一种传染病可以从一个人传播到另一个人。
 ### Chinese
-contagious illness = 传染性疾病
+英语句子意思：患有高度传染性疾病的员工应在家工作，直至获得医生许可。
 ---
 
 ## QUESTION V049
@@ -1024,9 +1024,9 @@ D. pharmaceutical
 ### Answer
 C
 ### Explanation
-A contagious emotion spreads quickly to other people.
+一种具有感染力的情绪会迅速传播给其他人。
 ### Chinese
-contagious enthusiasm = 有感染力的热情
+英语句子意思：项目负责人的热情很快就感染了整个团队。
 ---
 
 ## QUESTION V050
@@ -1045,9 +1045,9 @@ D. warrant
 ### Answer
 A
 ### Explanation
-A stroke is a medical emergency caused by interrupted blood flow to the brain.
+中风是由大脑血流中断引起的医疗紧急情况。
 ### Chinese
-recover from a stroke = 中风康复
+英语句子意思：该福利计划现在涵盖中风康复员工的康复。
 ---
 
 ## QUESTION V051
@@ -1066,9 +1066,9 @@ D. stroke
 ### Answer
 D
 ### Explanation
-A stroke is one movement of a brush, pen, or similar tool.
+笔画是画笔、钢笔或类似工具的一次移动。
 ### Chinese
-a brush stroke = 一笔；一道笔触
+英语句子意思：工匠手工涂抹每一笔颜料，打造出纹理效果。
 ---
 
 ## QUESTION V052
@@ -1087,7 +1087,7 @@ D. petroleum
 ### Answer
 B
 ### Explanation
-A stroke of luck is a sudden fortunate event.
+幸运是突然发生的幸运事件。
 ### Chinese
-a stroke of luck = 意外的好运
+英语句子意思：第一次投标就赢得市政合同，是一次非常幸运的巧合。
 ---

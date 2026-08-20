@@ -19,7 +19,10 @@ D. To renew a press membership
 ### Answer
 C
 ### Explanation
-She is asking another country for protection because returning home is unsafe.
+她正在请求另一个国家提供保护，因为回国并不安全。
+### Chinese
+听力原文翻译：说话人1：记者为什么要去使馆？
+说话人2：她计划申请庇护，因为回家会让她面临危险。
 ---
 
 ## QUESTION L002
@@ -40,7 +43,9 @@ D. Workers transferring between offices
 ### Answer
 A
 ### Explanation
-Asylum seekers are people requesting protection because they fear persecution in their home country.
+寻求庇护者是因为害怕在祖国受到迫害而请求保护的人。
+### Chinese
+听力原文翻译：法律诊所帮助寻求庇护者准备文件，证明他们无法安全返回祖国的原因。
 ---
 
 ## QUESTION L003
@@ -62,7 +67,10 @@ D. Children living at a residential care institution
 ### Answer
 D
 ### Explanation
-The supplies are being donated to children cared for at an orphanage.
+这些物资将捐赠给孤儿院照顾的儿童。
+### Chinese
+听力原文翻译：说话人1：捐赠的学习用品应该送到哪里？
+说话人2：带他们去日出孤儿院，那里照顾着六十个孩子。
 ---
 
 ## QUESTION L004
@@ -83,7 +91,9 @@ D. By listening for a safety alarm
 ### Answer
 B
 ### Explanation
-The guide is carrying a distinctive triangular pennant as a visual marker.
+导游携带一面独特的三角形三角旗作为视觉标记。
+### Chinese
+听力原文翻译：每个参观团都要手持蓝色三角锦旗跟随导游穿过拥挤的展厅。
 ---
 
 ## QUESTION L005
@@ -105,7 +115,10 @@ D. It signed a famous player
 ### Answer
 B
 ### Explanation
-Winning the league pennant means finishing as the league champion.
+赢得联赛锦旗意味着最终成为联赛冠军。
+### Chinese
+听力原文翻译：说话人1：为什么团队要订购纪念横幅？
+说话人2：他们十二年来第一次赢得了联赛锦旗。
 ---
 
 ## QUESTION L006
@@ -126,7 +139,9 @@ D. Get written permission
 ### Answer
 D
 ### Explanation
-The lease explicitly requires written approval before structural changes.
+租赁明确要求在结构变更之前获得书面批准。
+### Chinese
+听力原文翻译：租约规定，租户在进行结构变更之前必须获得书面批准。
 ---
 
 ## QUESTION L007
@@ -148,7 +163,10 @@ D. Request daily written instructions
 ### Answer
 A
 ### Explanation
-The manager stopped being overly protective so the trainee could develop independence.
+经理不再过度保护学员，这样学员就可以培养独立性。
+### Chinese
+听力原文翻译：说话人1：为什么经理不再为学员纠正每一个小错误？
+说话人2：她意识到，如果她不让他独自解决问题，她就会溺爱他。
 ---
 
 ## QUESTION L008
@@ -169,7 +187,9 @@ D. Her presentation was the shortest
 ### Answer
 C
 ### Explanation
-Her charisma—her attractive and influential personal presence—won over the audience.
+她的魅力——她有吸引力且有影响力的个人形象——赢得了观众的青睐。
+### Chinese
+听力原文翻译：尽管经验较少，但玛雅的自信和魅力使她成为观众最喜欢的主持人。
 ---
 
 ## QUESTION L009
@@ -191,7 +211,10 @@ D. A leisure pursuit outside his main job
 ### Answer
 D
 ### Explanation
-An avocation is an activity pursued outside one’s regular occupation, usually for enjoyment.
+副业是指在日常职业之外从事的活动，通常是为了享受。
+### Chinese
+听力原文翻译：说话人1：布鲁克斯先生以修理自行车为生吗？
+说话人2：不，银行业是他的职业。修自行车只是一种业余爱好。
 ---
 
 ## QUESTION L010
@@ -212,7 +235,9 @@ D. The current warehouse will close
 ### Answer
 B
 ### Explanation
-The premise underlying the plan is continued growth in online orders.
+该计划的前提是在线订单的持续增长。
+### Chinese
+听力原文翻译：该扩张计划的前提是明年线上订单将继续增长。
 ---
 
 ## QUESTION L011
@@ -234,7 +259,10 @@ D. The delivery must occur outdoors
 ### Answer
 C
 ### Explanation
-On the premises means within the company’s building and surrounding property.
+场所内是指在公司大楼及周边财产内。
+### Chinese
+听力原文翻译：说话人1：快递员可以单独进仓库吗？
+说话人2： 不可以。访客在场所内时必须始终有人陪同。
 ---
 
 ## QUESTION L012
@@ -255,7 +283,9 @@ D. To relocate the city office
 ### Answer
 A
 ### Explanation
-The buses were intended to lessen the harmful effects of transportation delays.
+这些公交车的目的是减少交通延误的有害影响。
+### Chinese
+听力原文翻译：为了减少铁路罢工期间的延误，该公司为通勤员工安排了巴士。
 ---
 
 ## QUESTION L013
@@ -277,7 +307,10 @@ D. Its employees requested transfers
 ### Answer
 A
 ### Explanation
-Dismal sales are extremely poor and disappointing.
+惨淡的销售情况极其糟糕且令人失望。
+### Chinese
+听力原文翻译：说话人1：我们会保持市中心的售货亭开放吗？
+说话人2： 可能不会。销售连续三个季度惨淡。
 ---
 
 ## QUESTION L014
@@ -298,7 +331,9 @@ D. The picnic will last all weekend
 ### Answer
 C
 ### Explanation
-Gloomy and unpleasant weather caused organizers to move the event indoors.
+阴沉且令人不快的天气导致组织者将活动转移到室内。
+### Chinese
+听力原文翻译：由于天气预报称整个周末天气都很阴沉，因此公司野餐将移至会议中心。
 ---
 
 ## QUESTION L015
@@ -320,7 +355,10 @@ D. Angry and confrontational
 ### Answer
 B
 ### Explanation
-Countenance refers to the face or facial expression; his remained calm.
+面容是指脸或面部表情；他仍然保持冷静。
+### Chinese
+听力原文翻译：说话人1：伊藤先生对客户的批评感到不安吗？
+说话人2：他平静的表情没有表现出他有任何烦恼。
 ---
 
 ## QUESTION L016
@@ -341,7 +379,9 @@ D. Gifts that create a conflict of interest
 ### Answer
 D
 ### Explanation
-Here, countenance means tolerate or approve of improper conduct.
+在这里，面容意味着容忍或认可不当行为。
+### Chinese
+听力原文翻译：道德委员会不会支持员工接受其评估投标的公司的礼物。
 ---
 
 ## QUESTION L017
@@ -363,7 +403,10 @@ D. They become eager to join the company
 ### Answer
 C
 ### Explanation
-They cringe because the outdated jokes cause embarrassment and discomfort.
+他们感到畏缩，因为过时的笑话会引起尴尬和不适。
+### Chinese
+听力原文翻译：说话人1：为什么在旧的迎新视频中每个人都感到畏缩？
+说话人2：里面有几个现在员工觉得尴尬的笑话。
 ---
 
 ## QUESTION L018
@@ -384,7 +427,9 @@ D. The candidate who withdrew last month
 ### Answer
 A
 ### Explanation
-The incumbent is the person who currently holds the elected position.
+现任者是目前担任当选职位的人。
+### Chinese
+听力原文翻译：现任协会主席将在下个月的选举中面临两名挑战者。
 ---
 
 ## QUESTION L019
@@ -406,7 +451,10 @@ D. The site manager
 ### Answer
 D
 ### Explanation
-The expression means the site manager is responsible for taking that action.
+该表达方式意味着站点经理负责采取该操作。
+### Chinese
+听力原文翻译：说话人1：谁应该报告丢失的安全证书？
+说话人2：现场经理有责任立即通知监管机构。
 ---
 
 ## QUESTION L020
@@ -427,7 +475,9 @@ D. The firm supplying office furniture
 ### Answer
 B
 ### Explanation
-Incumbent describes the established provider currently occupying the market position.
+现任者描述了目前占据市场地位的成熟提供商。
+### Chinese
+听力原文翻译：在两个新竞争对手进入市场后，现有的互联网提供商降低了价格。
 ---
 
 ## QUESTION L021
@@ -449,7 +499,10 @@ D. When the office reopened
 ### Answer
 B
 ### Explanation
-Since its inception means from the time the program began.
+自启动是指从计划开始之日起。
+### Chinese
+听力原文翻译：说话人1：辅导计划是否始终包括远程工作人员？
+说话人2：是的，自五年前成立以来，他们一直有资格。
 ---
 
 ## QUESTION L022
@@ -470,7 +523,9 @@ D. To control avoidable delivery expenses
 ### Answer
 D
 ### Explanation
-The limits are intended to restrain or reduce unnecessary spending.
+这些限制旨在限制或减少不必要的支出。
+### Chinese
+听力原文翻译：该公司实行了购买限制，以遏制紧急送货上不必要的支出。
 ---
 
 ## QUESTION L023
@@ -492,7 +547,10 @@ D. Beside the airline ticket counter
 ### Answer
 A
 ### Explanation
-The curb is the raised edge where the sidewalk meets the road.
+路缘石是人行道与道路交汇处的凸起边缘。
+### Chinese
+听力原文翻译：说话人1：机场班车在哪里接我们？
+说话人2：在二号航站楼外的路边蓝色标志旁边等候。
 ---
 
 ## QUESTION L024
@@ -513,7 +571,9 @@ D. Approved bonuses for consultants
 ### Answer
 C
 ### Explanation
-Illicit payments are unlawful or prohibited payments.
+非法付款是指非法或禁止的付款。
+### Chinese
+听力原文翻译：审计员报告了几笔被隐藏为咨询费用的非法付款。
 ---
 
 ## QUESTION L025
@@ -535,7 +595,10 @@ D. It could strongly influence sales
 ### Answer
 D
 ### Explanation
-Potent means powerful or highly effective, so the recommendation may strongly influence buyers.
+Potent意味着强大或高效，因此推荐可能会对买家产生强烈影响。
+### Chinese
+听力原文翻译：说话人1：一次正面评价真的会影响需求吗？
+说话人2：分析师的推荐可以成为有效的销售工具。
 ---
 
 ## QUESTION L026
@@ -556,7 +619,9 @@ D. Scan them for the public archive
 ### Answer
 B
 ### Explanation
-Shredding prevents confidential documents from being read or reconstructed easily.
+粉碎可以防止机密文件被轻易读取或重建。
+### Chinese
+听力原文翻译：请粉碎被拒绝的贷款申请，因为它们包含机密的财务信息。
 ---
 
 ## QUESTION L027
@@ -578,7 +643,10 @@ D. A small tear in the package
 ### Answer
 C
 ### Explanation
-Not a shred of evidence means there was no evidence at all.
+没有一丝证据就意味着根本没有证据。
+### Chinese
+听力原文翻译：说话人1：检查是否发现了篡改证据？
+说话人2：不，没有任何证据表明有人打开了包裹。
 ---
 
 ## QUESTION L028
@@ -599,7 +667,9 @@ D. To announce a software discount
 ### Answer
 A
 ### Explanation
-The technician wanted to establish with certainty which workstations were affected.
+技术人员希望确定哪些工作站受到影响。
+### Chinese
+听力原文翻译：技术人员致电分支机构，以确定网络问题是否影响到每个工作站。
 ---
 
 ## QUESTION L029
@@ -621,7 +691,10 @@ D. It will change the design
 ### Answer
 A
 ### Explanation
-To impede progress means to hinder or delay it.
+阻碍进步意味着阻碍或拖延进步。
+### Chinese
+听力原文翻译：说话人1：物资短缺的情况下还能继续施工吗？
+说话人2：可以，但是除非找到其他供应商，否则短缺将阻碍进展。
 ---
 
 ## QUESTION L030
@@ -642,7 +715,9 @@ D. It upgraded the seat
 ### Answer
 C
 ### Explanation
-The airline decided not to require payment of the rebooking fee.
+航空公司决定不要求支付重新预订费。
+### Chinese
+听力原文翻译：由于航班取消，航空公司同意免除乘客的改签费。
 ---
 
 ## QUESTION L031
@@ -664,7 +739,10 @@ D. The agenda will be expanded
 ### Answer
 B
 ### Explanation
-The chair will formally end the meeting.
+主席将正式结束会议。
+### Chinese
+听力原文翻译：说话人1：今天的议程还有其他项目吗？
+说话人2： 不。主席将在本次投票后休会。
 ---
 
 ## QUESTION L032
@@ -685,7 +763,9 @@ D. To develop business relationships
 ### Answer
 D
 ### Explanation
-The workshops help the team gradually develop and strengthen distributor relationships.
+研讨会帮助团队逐步发展和加强经销商关系。
+### Chinese
+听力原文翻译：销售团队每季度举办一次研讨会，以与区域经销商建立更牢固的关系。
 ---
 
 ## QUESTION L033
@@ -707,7 +787,10 @@ D. It reduces their working hours
 ### Answer
 C
 ### Explanation
-The varied assignments are designed to develop leadership ability over time.
+各种任务旨在随着时间的推移培养领导能力。
+### Chinese
+听力原文翻译：说话人1：管理层轮换的目标是什么？
+说话人2：它给初级员工分配不同的任务，以培养他们的领导能力。
 ---
 
 ## QUESTION L034
@@ -728,7 +811,9 @@ D. The organizer must change the date
 ### Answer
 A
 ### Explanation
-The booking depends on the renovation being completed by the stated time.
+预订取决于装修在规定时间内完成。
+### Chinese
+听力原文翻译：会议预订取决于酒店在 9 月份之前完成装修。
 ---
 
 ## QUESTION L035
@@ -750,7 +835,10 @@ D. A group representing the Seoul office
 ### Answer
 D
 ### Explanation
-A contingent is a group of people representing a larger organization.
+特遣队是代表较大组织的一群人。
+### Chinese
+听力原文翻译：说话人1：为什么首尔办事处来访者如此之多？
+说话人2：一大群人来参加区域规划会议。
 ---
 
 ## QUESTION L036
@@ -771,7 +859,9 @@ D. The call center extended its vacation period
 ### Answer
 B
 ### Explanation
-Unprecedented means never previously experienced; inquiry volume reached a new record.
+前所未有的意思是以前从未经历过的；询盘量再创新高。
+### Chinese
+听力原文翻译：呼叫中心在一周内收到空前数量的询问后聘请了额外的客服人员。
 ---
 
 ## QUESTION L037
@@ -793,7 +883,10 @@ D. It has already been approved
 ### Answer
 B
 ### Explanation
-The decoration issue is secondary to the main purpose of the meeting.
+相对于会议的主要目的而言，装饰问题是次要的。
+### Chinese
+听力原文翻译：说话人1：我们现在应该讨论一下大厅的装饰吗？
+说话人2：这与今天的安全审查无关，所以我们稍后再讨论。
 ---
 
 ## QUESTION L038
@@ -814,7 +907,9 @@ D. External devices attached to the computer
 ### Answer
 D
 ### Explanation
-Computer peripherals are connected external devices such as printers and keyboards.
+计算机外围设备是连接的外部设备，例如打印机和键盘。
+### Chinese
+听力原文翻译：移动台式计算机之前，请断开打印机和所有其他外围设备的连接。
 ---
 
 ## QUESTION L039
@@ -836,7 +931,10 @@ D. A longer inspection schedule
 ### Answer
 A
 ### Explanation
-Penal consequences involve punishment under criminal or related law.
+刑事后果涉及刑法或相关法律规定的处罚。
+### Chinese
+听力原文翻译：说话人1：检验证书造假只是合同问题吗？
+说话人2：不，律师警告说，这也可能带来刑事后果。
 ---
 
 ## QUESTION L040
@@ -857,7 +955,9 @@ D. The actor spoke too quietly to be recorded
 ### Answer
 C
 ### Explanation
-The line was extremely funny, which was inappropriate for the serious presentation.
+这句话非常有趣，不适合严肃的演讲。
+### Chinese
+听力原文翻译：每个人都认为演员的即兴台词很搞笑，但导演将其从严肃的安全视频中删除了。
 ---
 
 ## QUESTION L041
@@ -879,7 +979,10 @@ D. As varied expenses without a specific category
 ### Answer
 D
 ### Explanation
-Miscellaneous is used for varied items that do not fit a more specific category.
+杂项用于不适合更具体类别的各种项目。
+### Chinese
+听力原文翻译：说话人1：快递提示和更换名牌应该记录在哪里？
+说话人2：把那些小东西放在杂项开支下。
 ---
 
 ## QUESTION L042
@@ -900,7 +1003,9 @@ D. It offered a partial explanation
 ### Answer
 B
 ### Explanation
-Adamantly means firmly and without willingness to change one’s position.
+坚决是指立场坚定，不肯改变立场。
+### Chinese
+听力原文翻译：制造商坚决否认改变配方，并要求进行独立实验室测试。
 ---
 
 ## QUESTION L043
@@ -922,7 +1027,10 @@ D. She thought the design was too expensive
 ### Answer
 C
 ### Explanation
-Fabulous is informal praise meaning extremely good or impressive.
+精彩是非正式的赞美，意思是非常好或令人印象深刻。
+### Chinese
+听力原文翻译：说话人1：客户对重新设计的展厅有何看法？
+说话人2：她说它看起来棒极了，并且批准了所有功能。
 ---
 
 ## QUESTION L044
@@ -943,7 +1051,9 @@ D. Comparing two software versions
 ### Answer
 A
 ### Explanation
-To exaggerate capabilities is to represent them as greater than they really are.
+夸大能力就是将其表现得比实际情况更强大。
+### Chinese
+听力原文翻译：不要夸大软件的功能；仅描述已通过测试的功能。
 ---
 
 ## QUESTION L045
@@ -965,7 +1075,10 @@ D. It confirms the final decision
 ### Answer
 A
 ### Explanation
-Preliminary work is initial and completed before the final analysis.
+前期工作是在最终分析之前开始并完成的。
+### Chinese
+听力原文翻译：说话人1：这是最终的调查结果吗？
+说话人2：不，这只是根据前 100 个回复进行的初步分析。
 ---
 
 ## QUESTION L046
@@ -986,7 +1099,9 @@ D. All eight teams receive awards
 ### Answer
 C
 ### Explanation
-The preliminary round is an early selection stage before the final.
+预赛是决赛前的早期选拔阶段。
+### Chinese
+听力原文翻译：预赛将有八支队伍进行角逐，得分最高的两支队伍将进入决赛。
 ---
 
 ## QUESTION L047
@@ -1008,7 +1123,10 @@ D. To reduce manufacturing output
 ### Answer
 B
 ### Explanation
-The free samples are a specific marketing action intended to attract buyers.
+免费样品是一种旨在吸引买家的特定营销行为。
+### Chinese
+听力原文翻译：说话人1：为什么零售商开始提供免费样品？
+说话人2：这是旨在吸引首次购买者的几种营销策略之一。
 ---
 
 ## QUESTION L048
@@ -1029,7 +1147,9 @@ D. It will become a separate company
 ### Answer
 D
 ### Explanation
-A corporate spinoff separates part of a business into an independent company.
+公司分拆将部分业务分离为独立公司。
+### Chinese
+听力原文翻译：该电子集团成立了一家电池分拆公司，明年将作为一家独立公司运营。
 ---
 
 ## QUESTION L049
@@ -1051,5 +1171,8 @@ D. It competes for a different publisher
 ### Answer
 C
 ### Explanation
-The podcast is a derivative program based on the successful newsletter.
+该播客是基于成功的时事通讯的衍生节目。
+### Chinese
+听力原文翻译：说话人1：新播客与我们的管理通讯无关吗？
+说话人2：不，这是一个衍生节目，通过访谈探讨该管理通讯中最受欢迎的话题。
 ---

@@ -119,9 +119,9 @@ D. invoice
 ### Answer
 A
 ### Explanation
-“Waive a fee” means to decide that payment is not required.
+`waive a fee` 表示决定不再要求支付某项费用。
 ### Chinese
-waive a fee = 免除费用
+英语句子意思：银行同意免除年度账户费用。
 ---
 ````
 
@@ -147,7 +147,10 @@ D. Delay the meeting
 ### Answer
 B
 ### Explanation
-The manager removed the requirement to pay the fee.
+经理取消了支付该费用的要求；这里的 `waive` 表示“免除”。
+### Chinese
+听力原文翻译：说话人1：我们仍然需要支付取消费用吗？
+说话人2：不需要。经理同意免除这项费用。
 ---
 ````
 
@@ -174,7 +177,11 @@ D. It was moved online.
 ### Answer
 B
 ### Explanation
-The notice says the session was postponed, meaning moved to a later time.
+通知说明培训被推迟到星期五；`postponed` 表示活动被改到更晚的时间。
+### Chinese
+阅读短文翻译：通知
+
+由于天气恶劣，明天的员工培训已推迟到星期五。无法参加的员工应联系人力资源部。
 ---
 ````
 
@@ -184,12 +191,13 @@ Schema rules:
 2. `type` must be `vocabulary`, `listening`, or `reading` and must match the file.
 3. `target` is required and contains one target word or expression.
 4. Vocabulary and Reading may use `category`. Listening may use `format: sentence` or `format: dialogue`.
-5. `Question`, `Options`, `Answer`, and `Explanation` are required.
+5. `Question`, `Options`, `Answer`, `Explanation`, and `Chinese` are required.
 6. Listening requires `Audio`; Reading requires `Passage`.
 7. Options must be exactly `A.` through `D.`, once each. There must be one defensible answer.
 8. `Answer` must be one letter that identifies the stable option ID. Never renumber an answer after visual shuffling.
-9. `Chinese` is optional. It is displayed only with practice feedback.
-10. A line containing `---` separates questions.
+9. `Explanation` must be a concise Chinese explanation of the evidence, meaning, usage, or collocation.
+10. `Chinese` must translate the complete tested English content: the completed Vocabulary sentence or correct usage example, the complete Listening audio transcript, or the complete Reading passage.
+11. A line containing `---` separates questions.
 
 Invalid content produces messages such as:
 
@@ -321,9 +329,9 @@ D. [option]
 ### Answer
 [A, B, C, or D]
 ### Explanation
-[One or two concise English sentences explaining the answer and usage.]
+[用一至两句简洁中文说明正确答案、词义、搭配或用法。]
 ### Chinese
-[A concise Chinese meaning or useful collocation translation; no generic part-of-speech boilerplate.]
+[英语句子意思：完整翻译补入正确答案后的英语句子。非填空题还须翻译正确用法示例。]
 ---
 
 SCHEMA RULES
@@ -336,6 +344,8 @@ SCHEMA RULES
 - Options must use exactly A., B., C., and D. once each.
 - Answer contains one uppercase letter only.
 - Do not use additional H2 or H3 headings inside a question.
+- Explanation 必须使用中文讲解，不能只写“答案 A 正确”。
+- Chinese 必须是完整英语内容的汉语意思，不能只写单词释义或搭配。
 - End every question with ---.
 
 FINAL SELF-CHECK BEFORE OUTPUT
@@ -373,7 +383,7 @@ QUESTION QUALITY
 - Do not copy one full sentence from Audio as the correct option while all distractors use different wording. Paraphrase fairly.
 - Do not use absurd distractors, grammar clues, or a conspicuously long correct answer.
 - Distribute answers across A–D without a predictable sequence.
-- Explanation must state the evidence and clarify the target usage in one or two concise sentences.
+- Explanation must use one or two concise Chinese sentences to state the evidence and clarify the target usage.
 
 MARKDOWN SCHEMA — FOLLOW EXACTLY
 # TOEIC Listening Test — [brief set title]
@@ -397,7 +407,9 @@ D. [option]
 ### Answer
 [A, B, C, or D]
 ### Explanation
-[Evidence-based English explanation.]
+[用中文说明听力证据，并简要讲解目标词在原文中的意思或用法。]
+### Chinese
+[听力原文翻译：完整翻译 Audio；对话使用“说话人1：”和“说话人2：”。]
 ---
 
 For a single sentence, use `format: sentence` and write one natural sentence under Audio without speaker labels.
@@ -410,6 +422,8 @@ SCHEMA RULES
 - Use the section names and order exactly as shown.
 - Options must be exactly A.–D.; Answer contains one uppercase option letter only.
 - Do not add Transcript: the Audio section itself is the transcript stored by the application.
+- Explanation 必须使用中文讲解。
+- Chinese 必须完整翻译 Audio，不得只翻译包含目标词的一句。
 - Do not use Markdown emphasis around the target word.
 - End every question with ---.
 
@@ -449,7 +463,7 @@ QUESTION QUALITY
 - Do not make the correct answer a conspicuous verbatim copy when distractors are paraphrases.
 - Do not expose the answer through grammar, length, specificity, or obviously unrelated options.
 - Distribute correct answers across A–D without a predictable sequence.
-- Explanation should cite or paraphrase the decisive passage detail and clarify the target usage briefly.
+- Explanation should use concise Chinese to cite or paraphrase the decisive passage detail and clarify the target usage.
 
 MARKDOWN SCHEMA — FOLLOW EXACTLY
 # TOEIC Short Reading Test — [brief set title]
@@ -474,7 +488,9 @@ D. [option]
 ### Answer
 [A, B, C, or D]
 ### Explanation
-[One or two concise evidence-based English sentences.]
+[用一至两句简洁中文说明短文证据，并讲解目标词在短文中的意思或用法。]
+### Chinese
+[阅读短文翻译：完整翻译 Passage，包括自然的文档标题。]
 ---
 
 SCHEMA RULES
@@ -483,6 +499,8 @@ SCHEMA RULES
 - type is always reading.
 - category is a concise document type such as email, memo, notice, advertisement, message, announcement, schedule, office communication, customer message, or business passage.
 - target must exactly match the relevant input word, except normal capitalization or an inflected form in the Passage.
+- Explanation 必须使用中文讲解。
+- Chinese 必须完整翻译 Passage，不得只翻译目标词所在的一句。
 - Use section names and order exactly as shown.
 - Options must be exactly A.–D.; Answer contains one uppercase option letter only.
 - Do not add nested H2 or H3 headings in Passage.
@@ -546,7 +564,8 @@ GENERAL QUALITY RULES
 - Never make the correct answer uniquely long, detailed, grammatical, capitalized, or specific.
 - Never reveal the answer through articles, agreement, singular/plural form, punctuation, or an explanation copied into the stem.
 - Distribute answer positions across A, B, C, and D without a predictable repeating sequence. Check the actual mapping after writing.
-- Explanations are one or two concise English sentences and must explain evidence or usage, not merely say “B is correct.”
+- Every `### Explanation` uses one or two concise Chinese sentences and explains evidence, meaning, collocation, or usage; it must not merely say “B is correct.”
+- Every question includes a required `### Chinese` section containing a complete Chinese translation of the tested English content.
 - Structural correctness is not enough: silently read every sentence for grammar, collocation, semantic fit, and realistic business intent.
 
 VOCABULARY FILE RULES
@@ -554,7 +573,7 @@ VOCABULARY FILE RULES
 - Prefer fixed collocation, conventional usage, TOEIC business context, high-frequency alternate meaning, different part of speech, then contextual inference.
 - Do not create direct English-to-Chinese matching questions.
 - Use varied formats; a `_____` sentence blank is allowed but should not be the only format.
-- Include a concise `### Chinese` section with a useful meaning or collocation translation.
+- `### Chinese` begins with `英语句子意思：` and completely translates the English sentence after inserting the correct answer. For a non-blank usage question, also translate the correct example or expression.
 - Use IDs V001, V002, ... in source word order.
 
 Vocabulary question schema:
@@ -574,9 +593,9 @@ D. [option]
 ### Answer
 [A, B, C, or D]
 ### Explanation
-[concise English explanation]
+[简洁的中文答案与用法讲解]
 ### Chinese
-[concise Chinese meaning or collocation]
+[英语句子意思：补入正确答案后的完整英语句子翻译；非填空题还包括正确示例的翻译]
 ---
 
 LISTENING FILE RULES
@@ -586,6 +605,7 @@ LISTENING FILE RULES
 - Place the target naturally in Audio. Avoid placing it in Question.
 - Ask about event, intention, reason, action, condition, or next step; do not ask “What does X mean?”
 - Keep Audio speech-friendly: no URLs, Markdown emphasis, phonetic symbols, dense figures, or unexplained abbreviations.
+- `### Chinese` begins with `听力原文翻译：` and completely translates every line of Audio. Dialogue labels become `说话人1：` and `说话人2：`.
 - Use IDs L001, L002, ... in source word order.
 
 Listening dialogue schema:
@@ -608,7 +628,9 @@ D. [option]
 ### Answer
 [A, B, C, or D]
 ### Explanation
-[concise evidence-based explanation]
+[用中文说明听力证据以及目标词在原文中的意思或用法]
+### Chinese
+[听力原文翻译：完整的 Audio 汉语翻译]
 ---
 
 For one sentence, set `format: sentence` and omit speaker labels.
@@ -619,6 +641,7 @@ READING FILE RULES
 - Rotate email, memo, notice, advertisement, message, announcement, schedule, office communication, customer message, and short business passage.
 - Test contextual meaning, event, cause, required action, next step, purpose, or writer intent.
 - Do not simulate a long Part 7 article. Keep the document self-contained and concise.
+- `### Chinese` begins with `阅读短文翻译：` and completely translates the Passage, including its natural document label or header.
 - Use IDs R001, R002, ... in source word order.
 
 Reading question schema:
@@ -642,13 +665,15 @@ D. [option]
 ### Answer
 [A, B, C, or D]
 ### Explanation
-[concise evidence-based explanation]
+[用中文说明短文证据以及目标词在短文中的意思或用法]
+### Chinese
+[阅读短文翻译：完整的 Passage 汉语翻译]
 ---
 
 STRICT SCHEMA RULES FOR ALL FILES
 - The fenced YAML block immediately follows each `## QUESTION` heading.
 - `target` matches its input word except ordinary capitalization; the Audio or Passage may use a correct inflected form.
-- Use the exact H3 section names and order shown.
+- Use the exact H3 section names and order shown. `Chinese` is mandatory in Vocabulary, Listening, and Reading.
 - Options are exactly `A.` through `D.` once each. Answer is one uppercase letter only.
 - IDs are unique within and across their type prefixes.
 - Do not add nested H2/H3 headings inside content.
@@ -667,7 +692,9 @@ Before output, build a checklist with one row per input word and confirm three c
 9. every listening script is short, natural, and speech-friendly;
 10. every reading passage is 20–70 words;
 11. grammar, collocation, and business logic are natural;
-12. output contains all three full files and nothing else.
+12. every Explanation is written in Chinese and provides a useful explanation;
+13. every Chinese section completely translates the required sentence, Audio, or Passage;
+14. output contains all three full files and nothing else.
 
 INPUT WORDS (30–50; one per line):
 [PASTE WORDS HERE]

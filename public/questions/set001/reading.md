@@ -20,7 +20,11 @@ D. She wanted a faster employment review
 ### Answer
 C
 ### Explanation
-She sought asylum because authorities threatened her after she exposed unsafe conditions.
+她寻求庇护，因为当局在她暴露了不安全的条件后威胁她。
+### Chinese
+阅读短文翻译：内部新闻简报
+
+我们的法律团队将为一位工程师提供建议，该工程师在其祖国当局因揭露不安全的工厂条件而威胁她后请求庇护。她的就业申请将单独审查。
 ---
 
 ## QUESTION R002
@@ -43,7 +47,11 @@ D. Represent applicants in court
 ### Answer
 A
 ### Explanation
-The center needs interpreters to help asylum applicants communicate during appointments.
+该中心需要口译员来帮助庇护申请人在预约期间进行沟通。
+### Chinese
+阅读短文翻译：需要志愿者
+
+社区欢迎中心需要在工作日法律预约期间为庇护申请人提供口译员。志愿者翻译对话，但不提供法律建议。保密培训将于周一晚上举行。
 ---
 
 ## QUESTION R003
@@ -66,7 +74,11 @@ D. To improve living conditions for children without parents
 ### Answer
 D
 ### Explanation
-The funds bought mattresses for an orphanage that houses and educates children.
+这些资金为一家收容和教育儿童的孤儿院购买了床垫。
+### Chinese
+阅读短文翻译：慈善动态
+
+上个月员工拍卖的收益为湖滨孤儿院购买了二十张新床垫。剩余的资金将用于支付在那里生活和学习的孩子们使用的教科书。
 ---
 
 ## QUESTION R004
@@ -89,7 +101,11 @@ D. To identify seats needing repair
 ### Answer
 B
 ### Explanation
-The pennants serve as visible markers for each tour group.
+三角旗作为每个旅行团的可见标记。
+### Chinese
+阅读短文翻译：节日工作人员说明
+
+领队将携带带有公司标志的黄色三角旗。请客人从停车场到预留座位区遵循同一旗帜，以免有人加入错误的团体。
 ---
 
 ## QUESTION R005
@@ -112,7 +128,11 @@ D. The opening of a new stadium
 ### Answer
 B
 ### Explanation
-The team’s league pennant is its championship title.
+该队的联赛锦旗是其冠军头衔。
+### Chinese
+阅读短文翻译：客户答谢之夜
+
+庆祝海港老鹰队九个赛季以来首次获得联盟锦旗。周五比赛的前 200 名企业嘉宾将获得纪念帽，并在颁奖典礼后与两名球员见面。
 ---
 
 ## QUESTION R006
@@ -135,7 +155,11 @@ D. To state a precise delivery requirement
 ### Answer
 D
 ### Explanation
-The reviewer wants the contract to explicitly specify a five-day deadline.
+审查者希望合同明确规定五天的期限。
+### Chinese
+阅读短文翻译：合同审查
+
+请修改第 8 条，规定更换零件必须在五个工作日内送达。目前的措辞提到了及时交付，但没有设定可衡量的最后期限。
 ---
 
 ## QUESTION R007
@@ -158,7 +182,11 @@ D. Reviewing discrepancies in financial work
 ### Answer
 A
 ### Explanation
-Managers should not overprotect analysts by solving every problem for them.
+管理者不应该过度保护分析师，为他们解决每一个问题。
+### Chinese
+阅读短文翻译：经理辅导笔记
+
+给新分析师明确的指导，但不要通过自己纠正每一个小错误来溺爱他们。请他们首先检查自己的计算，并解释他们将如何解决任何差异。
 ---
 
 ## QUESTION R008
@@ -181,7 +209,11 @@ D. She failed to engage the interview panel
 ### Answer
 C
 ### Explanation
-Although her charisma impressed the panel, her technical ability still needs evaluation.
+尽管她的个人魅力给评审团留下了深刻的印象，但她的技术能力仍需评估。
+### Chinese
+阅读短文翻译：访谈小组笔记
+
+罗莎表现出了相当大的魅力，并很快与小组进行了互动。然而，该职位还需要高级数据库技能，因此在做出最终聘用决定之前必须考虑她的技术评估。
 ---
 
 ## QUESTION R009
@@ -204,7 +236,11 @@ D. It is Arun’s unpaid interest outside banking
 ### Answer
 D
 ### Explanation
-Photography is described as his avocation, an activity outside his regular career.
+摄影被描述为他的业余爱好，是他常规职业之外的一项活动。
+### Chinese
+阅读短文翻译：员工简介
+
+本周，阿伦负责管理商业贷款。他的爱好是风景摄影，他的几张照片现在挂在员工休息室里。他不接受付费摄影任务。
 ---
 
 ## QUESTION R010
@@ -227,7 +263,11 @@ D. Training will finish before March
 ### Answer
 B
 ### Explanation
-The projection is based on the premise of an April opening.
+该预测是以四月份开业为前提的。
+### Chinese
+阅读短文翻译：预测假设
+
+我们的人员配置预测始于河滨分行将于四月开业的前提。如果施工时间超过3月份，招聘计划和培训预算都必须修改。
 ---
 
 ## QUESTION R011
@@ -250,7 +290,11 @@ D. Using outdoor lockers after business hours
 ### Answer
 C
 ### Explanation
-Premises refers to the company’s property, where unattended deliveries are prohibited.
+场所是指公司的财产，禁止无人看管的交付。
+### Chinese
+阅读短文翻译：安全须知
+
+任何送货均不得在无人看管的情况下留在现场。接待处关闭后到达的快递员必须使用室外储物柜或在下一个工作日早上退回包裹。
 ---
 
 ## QUESTION R012
@@ -273,7 +317,11 @@ D. To reduce the number of installers
 ### Answer
 A
 ### Explanation
-The revised sequence is intended to reduce the disruption caused by the delay.
+修改后的顺序旨在减少延误造成的干扰。
+### Chinese
+阅读短文翻译：项目更新
+
+为了减轻两周设备延误的影响，安装团队将首先完成所有电气工作。修改后的顺序应使商店在原定日期的三天内开业。
 ---
 
 ## QUESTION R013
@@ -296,7 +344,11 @@ D. It sold all available inventory
 ### Answer
 A
 ### Explanation
-Dismal results means the district performed extremely poorly.
+惨淡的结果意味着该地区的表现极其糟糕。
+### Chinese
+阅读短文翻译：区域销售报告
+
+北区3月份的成绩惨淡，仅达到目标的42%。经理们将这种下降归因于库存反复短缺，而不是客户兴趣下降。
 ---
 
 ## QUESTION R014
@@ -319,7 +371,11 @@ D. Too few tickets had been purchased
 ### Answer
 C
 ### Explanation
-Dismal conditions refers to the gloomy and severe weather described.
+形容天气阴沉、恶劣。
+### Chinese
+阅读短文翻译：团队讯息
+
+今天的海港之旅因天气恶劣而取消：大雨、强风和能见度极低。您的门票适用于下月底之前的任何旅行。
 ---
 
 ## QUESTION R015
@@ -342,7 +398,11 @@ D. Agreement with every supplier objection
 ### Answer
 B
 ### Explanation
-Her confident countenance, or facial expression, concealed her surprise.
+她自信的面容，或者说面部表情，掩盖了她的惊讶。
+### Chinese
+阅读短文翻译：谈判概要
+
+当供应商对每一项成本估算提出质疑时，贝尔女士仍保持着自信的表情。会后，她承认一些反对意见让她感到惊讶，但她不想显得不确定。
 ---
 
 ## QUESTION R016
@@ -365,7 +425,11 @@ D. Failing to disclose vendor gifts
 ### Answer
 D
 ### Explanation
-Here, countenance means tolerate; undisclosed vendor gifts are unacceptable.
+这里，面容的意思是容忍；未公开的供应商礼物是不可接受的。
+### Chinese
+阅读短文翻译：礼品政策
+
+公司不会支持供应商未公开的礼物。收到任何价值超过 25 美元的物品的员工必须向合规部报告，即使他们立即退回该物品。
 ---
 
 ## QUESTION R017
@@ -388,7 +452,11 @@ D. It explained the warranty too briefly
 ### Answer
 C
 ### Explanation
-The viewers cringed because they found the joke embarrassing and offensive.
+观众们感到畏缩，因为他们觉得这个笑话令人尴尬且无礼。
+### Chinese
+阅读短文翻译：视频回顾
+
+测试观众称赞了产品演示，但对结尾的笑话感到畏缩，称其过时且麻木不仁。编辑将用保修权益的简明摘要替换该部分。
 ---
 
 ## QUESTION R018
@@ -411,7 +479,11 @@ D. The financial consultant’s manager
 ### Answer
 A
 ### Explanation
-Dana is the incumbent, meaning she currently holds the office.
+达纳是现任者，这意味着她目前担任该职位。
+### Chinese
+阅读短文翻译：协会选举
+
+会员可于 10 月 2 日至 5 日进行网上投票。现任财务主管达纳·鲁伊斯 (Dana Ruiz) 正在寻求第三个任期，而财务顾问彼得·朗 (Peter Long) 则首次竞选该职位。
 ---
 
 ## QUESTION R019
@@ -434,7 +506,11 @@ D. Report suspected leaks promptly
 ### Answer
 D
 ### Explanation
-The phrase states that promptly reporting a suspected leak is each supervisor’s duty.
+这句话指出，及时报告可疑泄漏是每个主管的职责。
+### Chinese
+阅读短文翻译：数据事件提醒
+
+每个主管都有责任在一小时内报告可疑的数据泄露情况。不要等待 IT 团队确认原因后再通知安全办公室。
 ---
 
 ## QUESTION R020
@@ -457,7 +533,11 @@ D. They acquired all new competitors
 ### Answer
 B
 ### Explanation
-The incumbent banks—existing market providers—lowered fees and expanded support.
+现有银行（现有的市场提供商）降低了费用并扩大了支持。
+### Chinese
+阅读短文翻译：市场分析
+
+今年，两家移动银行获得了 18% 的本地存款。现有银行的应对措施是取消转账费用并延长支持时间，但它们的综合市场份额继续下降。
 ---
 
 ## QUESTION R021
@@ -480,7 +560,11 @@ D. An environmental consulting firm
 ### Answer
 B
 ### Explanation
-At its inception, or beginning, GreenRoute had three bicycle couriers.
+在成立之初，GreenRoute 拥有三名自行车快递员。
+### Chinese
+阅读短文翻译：十周年纪念
+
+自成立以来，GreenRoute 已从三人自行车快递服务发展成为全国性的低排放递送网络。创始人埃琳娜·帕克（Elena Park）将在周五的庆祝活动中讨论这一增长。
 ---
 
 ## QUESTION R022
@@ -503,7 +587,11 @@ D. To limit avoidable travel spending
 ### Answer
 D
 ### Explanation
-The rule is designed to restrain costly last-minute bookings.
+该规则旨在限制昂贵的最后一刻预订。
+### Chinese
+阅读短文翻译：费用控制
+
+为了控制最后一刻的旅行成本，出发前 7 天以内预订的国内航班现在需要获得董事的批准。紧急客户拜访不受此规则的约束。
 ---
 
 ## QUESTION R023
@@ -526,7 +614,11 @@ D. At the nearest delivery office
 ### Answer
 A
 ### Explanation
-Curb service delivers the order to a vehicle parked at the road edge.
+路边服务将订单发送给停在路边的车辆。
+### Chinese
+阅读短文翻译：订单取货
+
+早上 10 点开始提供路边服务。至下午 6 点将车停在橙色标志旁边，拨打收据上的号码，工作人员会将订单送到您的车上。
 ---
 
 ## QUESTION R024
@@ -549,7 +641,11 @@ D. They had been inactive for too long
 ### Answer
 C
 ### Explanation
-The transfers were illicit, meaning unlawful or prohibited.
+这些转让是非法的，即非法或被禁止的。
+### Chinese
+阅读短文翻译：合规警报
+
+监控软件检测到通过非活跃客户账户进行非法转账的模式。在调查人员确定谁授权了这些交易期间，这些账户已被冻结。
 ---
 
 ## QUESTION R025
@@ -572,7 +668,11 @@ D. Customer interviews
 ### Answer
 D
 ### Explanation
-The testimonials were the more potent, or powerful and effective, marketing tool.
+推荐是更有效、或更强大、更有效的营销工具。
+### Chinese
+阅读短文翻译：活动回顾
+
+事实证明，客户评价比折扣码更有影响力：观看访谈的访问者申请试用的可能性是原来的两倍。因此，下一轮活动将增加三个客户故事。
 ---
 
 ## QUESTION R026
@@ -595,7 +695,11 @@ D. They should be sent to employees
 ### Answer
 B
 ### Explanation
-The reports must be shredded because they contain confidential information.
+这些报告必须被粉碎，因为它们包含机密信息。
+### Chinese
+阅读短文翻译：记录处置
+
+验证签名的原件位于安全存档中后，粉碎重复的工资单报告。普通回收箱绝不能用于存放含有员工识别号的纸张。
 ---
 
 ## QUESTION R027
@@ -618,7 +722,11 @@ D. Every bidder withdrew the complaint
 ### Answer
 C
 ### Explanation
-Not a shred of evidence means the investigators found no supporting evidence at all.
+没有一丝证据意味着调查人员根本没有找到任何支持证据。
+### Chinese
+阅读短文翻译：调查结果
+
+投诉称，投标书在提交后被更改。然而，系统日志、文件历史和采访都没有显示出任何支持这一说法的证据。此案现已结案。
 ---
 
 ## QUESTION R028
@@ -641,7 +749,11 @@ D. Why the serial number was changed
 ### Answer
 A
 ### Explanation
-The agent must establish with certainty whether the warranty is still active.
+代理商必须确定保修是否仍然有效。
+### Chinese
+阅读短文翻译：退货程序
+
+首先，通过检查设备的序列号来确定设备是否仍在保修期内。如果保修期已过期，请在安排取件前告知客户维修费用。
 ---
 
 ## QUESTION R029
@@ -664,7 +776,11 @@ D. Deliveries are not accepted this week
 ### Answer
 A
 ### Explanation
-A parked truck could impede, or block and hinder, emergency vehicles.
+停放的卡车可能会阻碍或阻碍紧急车辆。
+### Chinese
+阅读短文翻译：网站公告
+
+本周送货必须使用东入口。停在西门附近的卡车会妨碍紧急车辆，并且可能会在没有警告的情况下被拖走。请通知所有分包商。
 ---
 
 ## QUESTION R030
@@ -687,7 +803,11 @@ D. A permanent service upgrade
 ### Answer
 C
 ### Explanation
-The company will waive the August fee, meaning it will not require payment.
+该公司将免除八月份的费用，这意味着不需要付款。
+### Chinese
+阅读短文翻译：主题：服务信用
+
+我们确认昨天的停电持续了四个小时。我们将免除您 8 月份的订阅费，该金额将自动从您的下一份对账单中删除。
 ---
 
 ## QUESTION R031
@@ -710,7 +830,11 @@ D. The next meeting began
 ### Answer
 B
 ### Explanation
-The chair adjourned, or formally ended, the session at that time.
+主席当时宣布休会或正式结束会议。
+### Chinese
+阅读短文翻译：董事会会议记录
+
+批准仓库租赁后，董事们将下一次会议安排在 6 月 8 日举行。由于没有进一步的业务，主席于下午 5:15 宣布休会。
 ---
 
 ## QUESTION R032
@@ -733,7 +857,11 @@ D. To develop trusting supplier relationships
 ### Answer
 D
 ### Explanation
-The forum aims to cultivate, or gradually build, trust with suppliers.
+该论坛旨在培养或逐步建立与供应商的信任。
+### Chinese
+阅读短文翻译：合作伙伴计划
+
+我们的年度供应商论坛旨在通过透明的预测和小组问题解决会议来培养信任。与会者还将在午餐期间会见新任采购总监。
 ---
 
 ## QUESTION R033
@@ -756,7 +884,11 @@ D. Technical design experience
 ### Answer
 C
 ### Explanation
-Cultivate means develop; the activities are intended to build employee curiosity.
+培育意味着发展；这些活动旨在培养员工的好奇心。
+### Chinese
+阅读短文翻译：创意思维实验室
+
+该研讨会通过练习观察、质疑常规假设以及在选择解决方案之前探索多种解决方案来帮助员工培养好奇心。无需设计经验。
 ---
 
 ## QUESTION R034
@@ -779,7 +911,11 @@ D. Three references must attend an interview
 ### Answer
 A
 ### Explanation
-The offer depends on a successful background check.
+该优惠取决于成功的背景调查。
+### Chinese
+阅读短文翻译：就业机会
+
+此优惠取决于成功完成背景调查。请在周五之前授权支票。我们预计会在三个工作日内确认您的开始日期。
 ---
 
 ## QUESTION R035
@@ -802,7 +938,11 @@ D. A group of engineers representing Brazil
 ### Answer
 D
 ### Explanation
-The contingent is the group of visiting Brazilian engineers.
+这支队伍是来访的巴西工程师团。
+### Chinese
+阅读短文翻译：会议动态
+
+来自巴西的十二名工程师组成的团队将于周四参观该研究中心。阿尔维斯博士将解释安全简报，两名当地工程师将为参观者提供指导。
 ---
 
 ## QUESTION R036
@@ -825,7 +965,11 @@ D. Retailers ordered the wrong quantities
 ### Answer
 B
 ### Explanation
-Demand reached a level never previously experienced, rapidly exhausting inventory.
+需求达到了前所未有的水平，库存迅速耗尽。
+### Chinese
+阅读短文翻译：运营报告
+
+空前的需求在十一天内耗尽了整个三个月的库存。生产将在周末进行，直到库存恢复正常，同时零售商应该预计数量有限。
 ---
 
 ## QUESTION R037
@@ -848,7 +992,11 @@ D. They affect warehouse capacity directly
 ### Answer
 B
 ### Explanation
-Uniforms are peripheral, or not central, to the capacity decision.
+制服对于能力决定来说是次要的，或者不是核心。
+### Chinese
+阅读短文翻译：会议议程
+
+今天的决定涉及仓库容量。有关员工制服的问题与该问题无关，将分配给工作场所委员会，而不是今天讨论。
 ---
 
 ## QUESTION R038
@@ -871,7 +1019,11 @@ D. A keyboard
 ### Answer
 D
 ### Explanation
-A keyboard is a computer peripheral and must be recorded separately.
+键盘是计算机外围设备，必须单独记录。
+### Chinese
+阅读短文翻译：设备库存
+
+将每个计算机外围设备与其桌面设备分开列出。显示器、键盘、摄像头和扩展坞需要单独的资产标签，以便在员工调动时可以重新分配。
 ---
 
 ## QUESTION R039
@@ -894,7 +1046,11 @@ D. Delayed employee training
 ### Answer
 A
 ### Explanation
-Penal sanctions are punishments imposed under law.
+刑事制裁是依法实施的处罚。
+### Chinese
+阅读短文翻译：法律声明
+
+故意出口受限部件可能会导致刑事制裁以及供应协议的取消。在接受未经验证的海外买家的任何订单之前，请联系法务部。
 ---
 
 ## QUESTION R040
@@ -917,7 +1073,11 @@ D. It clearly explained every product feature
 ### Answer
 C
 ### Explanation
-Hilarious means extremely funny; the humor helped viewers remember the brand.
+hilarious 意思是非常好笑；幽默帮助观众记住了这个品牌。
+### Chinese
+阅读短文翻译：广告审查
+
+焦点小组发现会说话的狗广告很搞笑，随后就记住了这个品牌。然而，一些观众无法识别该产品，因此最终版本将提前显示包装。
 ---
 
 ## QUESTION R041
@@ -940,7 +1100,11 @@ D. For varied small items without another category
 ### Answer
 D
 ### Explanation
-The code is for miscellaneous items that do not fit a specific expense category.
+该代码适用于不符合特定费用类别的杂项。
+### Chinese
+阅读短文翻译：费用指南
+
+使用代码 890 购买不属于所列类别的各种低价值物品，例如行李标签或替换钥匙。计算机和家具必须始终使用其指定的设备代码。
 ---
 
 ## QUESTION R042
@@ -963,7 +1127,11 @@ D. The date of the next proposal
 ### Answer
 B
 ### Explanation
-She adamantly, or very firmly, refuses to change the five-year duration.
+她坚决或非常坚决地拒绝改变五年期限。
+### Chinese
+阅读短文翻译：谈判备忘录
+
+房东坚决拒绝缩短五年租约，尽管她可能会减少押金。因此，我们的下一个建议应该关注存款期限而不是期限。
 ---
 
 ## QUESTION R043
@@ -986,7 +1154,11 @@ D. The late-night menu variety
 ### Answer
 C
 ### Explanation
-Fabulous describes the view as extremely impressive.
+Fabulous 形容这个景色非常令人印象深刻。
+### Chinese
+阅读短文翻译：客户评价
+
+屋顶餐厅可以看到海港的美景，服务也很周到。不过，晚上 9 点后菜单数量有限，因此，如果您想获得全部选择，请提前预订餐桌。
 ---
 
 ## QUESTION R044
@@ -1009,7 +1181,11 @@ D. Separating temporary and permanent benefits
 ### Answer
 A
 ### Explanation
-The standard prohibits representing projected savings as greater than they really are.
+该标准禁止将预计节省金额表述得高于实际情况。
+### Chinese
+阅读短文翻译：报告标准
+
+不要将临时折扣算作永久性折扣，从而夸大预计节省的金额。预测必须区分一次性效益和经常性节省，并说明每一个主要假设。
 ---
 
 ## QUESTION R045
@@ -1032,7 +1208,11 @@ D. The product has already been launched
 ### Answer
 A
 ### Explanation
-The tests are preliminary—initial results that require confirmation.
+这些测试是初步的——需要确认的初步结果。
+### Chinese
+阅读短文翻译：研究更新
+
+初步测试表明，新包装可以将食物的冷藏时间延长六个小时。在发布最终建议之前，实验室将在更高的温度下重复试验。
 ---
 
 ## QUESTION R046
@@ -1055,7 +1235,11 @@ D. To approve every project budget
 ### Answer
 C
 ### Explanation
-This preliminary stage screens applicants before the final round.
+这个初步阶段在决赛之前筛选申请人。
+### Chinese
+阅读短文翻译：创新奖
+
+初步陈述将使 20 名申请者减少到 6 名决赛入围者。每位申请人有五分钟时间解释提案；详细的预算问题将保留到最后一轮。
 ---
 
 ## QUESTION R047
@@ -1078,7 +1262,11 @@ D. Stop measuring regional profit
 ### Answer
 B
 ### Explanation
-The team will test different tactics, or specific methods, in comparable markets.
+该团队将在可比较的市场中测试不同的策略或特定方法。
+### Chinese
+阅读短文翻译：销售回顾
+
+折扣增加了订单，但利润下降幅度超出预期。下个季度，该团队将在两个可比较的地区测试不同的策略，包括产品捆绑和免费安装。
 ---
 
 ## QUESTION R048
@@ -1101,7 +1289,11 @@ D. It will become an independent company
 ### Answer
 D
 ### Explanation
-The spinoff creates ClearSpring Drinks as a separate company.
+分拆后，ClearSpring Drinks 成为一家独立的公司。
+### Chinese
+阅读短文翻译：投资者公告
+
+Northstar Foods 将于七月完成饮料部门的分拆。股东将获得新独立公司 ClearSpring Drinks 的股票，而 Northstar 则保留其餐厅品牌。
 ---
 
 ## QUESTION R049
@@ -1124,5 +1316,9 @@ D. A request from a university
 ### Answer
 C
 ### Explanation
-The course is a spinoff derived from the existing podcast.
+该课程是现有播客的衍生课程。
+### Chinese
+阅读短文翻译：新课程
+
+“创始人财务”最初是我们热门创业播客的衍生课程。该课程把听众经常点播的五期节目扩展为视频课、练习和每月实时讨论。
 ---
