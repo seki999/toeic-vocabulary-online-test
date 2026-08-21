@@ -17,6 +17,12 @@ const average = computed(() => {
   return totalAnswers ? Math.round(correct / totalAnswers * 100) : 0
 })
 const questionSets = computed(() => [...(index.value?.sets ?? [])].sort((a, b) => a.id.localeCompare(b.id)))
+const questionSetRange = computed(() => {
+  if (questionSets.value.length === 0) return 'Select a question set'
+  const first = questionSets.value[0].id.replace(/^set/i, '')
+  const last = questionSets.value.at(-1)?.id.replace(/^set/i, '')
+  return first === last ? `Select Set ${first}` : `Select Set ${first}–${last}`
+})
 onMounted(async () => {
   try { index.value = await loadQuestionIndex() }
   catch (reason) { error.value = reason instanceof Error ? reason.message : 'Unable to load question sets.' }
@@ -45,7 +51,7 @@ onMounted(async () => {
       <StatCard label="Weak words" :value="weak.length" note="Below 70% accuracy" />
     </section>
 
-    <section id="question-sets" class="section-heading"><div><span class="kicker">Step 1 · Choose a question set</span><h2>Select Set 001–004</h2></div><span v-if="index">{{ index.sets.length }} question sets available</span></section>
+    <section id="question-sets" class="section-heading"><div><span class="kicker">Step 1 · Choose a question set</span><h2>{{ questionSetRange }}</h2></div><span v-if="index">{{ index.sets.length }} question sets available</span></section>
     <p v-if="error" class="notice error">{{ error }}</p>
     <div class="set-grid">
       <RouterLink v-for="set in questionSets" :key="set.id" class="set-card" :to="{ path: '/test/setup', query: { set: set.id } }">

@@ -65,36 +65,18 @@ npm run preview    # preview dist locally
 ```text
 public/
 └── questions/
-    ├── index.json
+    ├── index.json              # generated automatically; do not edit
     ├── set001/
-    ├── set002/
-    ├── set003/
-    └── set004/
+    ├── ...
+    └── setXXX/
         ├── vocabulary.md
         ├── listening.md
         └── reading.md
 ```
 
-`index.json` is the only registry:
+`scripts/generate-question-index.mjs` discovers every Markdown question-set folder and regenerates `index.json`. The generator runs automatically before `npm run dev`, `npm run test`, `npm run test:watch`, and `npm run build`, so a new set never requires a Vue, TypeScript, workflow, or manual index change.
 
-```json
-{
-  "schemaVersion": 1,
-  "sets": [
-    {
-      "id": "set002",
-      "name": "TOEIC Vocabulary Set 002",
-      "description": "Travel and customer service vocabulary",
-      "wordCount": 30,
-      "vocabulary": "set002/vocabulary.md",
-      "listening": "set002/listening.md",
-      "reading": "set002/reading.md"
-    }
-  ]
-}
-```
-
-IDs must be unique. Paths are relative to `public/questions/` and are case-sensitive after deployment.
+Folder IDs must be unique and use only letters, numbers, underscores, or hyphens. Each folder must contain all three exactly named files, and the three files must contain the same non-zero number of `## QUESTION` entries. A `set006` folder is automatically displayed as `TOEIC Vocabulary Set 006`.
 
 ## Markdown Schema
 
@@ -212,9 +194,9 @@ Expected: A | B | C | D
 
 1. Prepare 30–50 target words.
 2. Copy the complete-set prompt below and append the words where indicated.
-3. Save the three returned Markdown documents as `public/questions/setXXX/vocabulary.md`, `listening.md`, and `reading.md`.
-4. Add one entry to `public/questions/index.json`; set `wordCount` to the number of distinct source words.
-5. Run `npm run test` and `npm run build`. Fix every parser error before publishing.
+3. Create one new folder such as `public/questions/set006/`.
+4. Save the three returned Markdown documents in that folder as `vocabulary.md`, `listening.md`, and `reading.md`. Do not edit `index.json` or application code.
+5. Run `npm run test` and `npm run build`. The index is generated automatically; fix every reported content error before publishing.
 6. Inspect at least several questions from each file for natural English, balanced distractors, and answer correctness. Structural validation cannot guarantee linguistic quality.
 7. Publish:
 

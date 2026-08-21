@@ -6,13 +6,13 @@ function assetUrl(path: string): string {
 }
 
 async function fetchText(path: string): Promise<string> {
-  const response = await fetch(path)
+  const response = await fetch(path, { cache: 'no-store' })
   if (!response.ok) throw new Error(`Unable to load ${path}: HTTP ${response.status}`)
   return response.text()
 }
 
 export async function loadQuestionIndex(): Promise<QuestionIndex> {
-  const response = await fetch(assetUrl('index.json'))
+  const response = await fetch(assetUrl('index.json'), { cache: 'no-store' })
   if (!response.ok) throw new Error(`Unable to load question index: HTTP ${response.status}`)
   const data = await response.json() as Partial<QuestionIndex>
   if (data.schemaVersion !== 1 || !Array.isArray(data.sets)) throw new Error('Invalid question index: expected schemaVersion 1 and sets[]')

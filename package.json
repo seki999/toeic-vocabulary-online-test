@@ -4,10 +4,15 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "questions:index": "node scripts/generate-question-index.mjs",
+    "predev": "npm run questions:index",
     "dev": "vite",
+    "prebuild": "npm run questions:index",
     "build": "vue-tsc -b && vite build",
     "preview": "vite preview",
+    "pretest": "npm run questions:index",
     "test": "vitest run",
+    "pretest:watch": "npm run questions:index",
     "test:watch": "vitest"
   },
   "dependencies": {

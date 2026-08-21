@@ -1,16 +1,21 @@
 // Node reads every indexed Markdown file so the deployed question bank is validated during CI.
 // @vitest-environment node
-import { readFileSync } from 'node:fs'
+import { readFileSync, readdirSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { parseQuestions } from '../src/services/markdownParser'
 import type { QuestionIndex, QuestionType } from '../src/models'
 
 describe('every indexed question set', () => {
-  const indexPath = resolve(process.cwd(), 'public/questions/index.json')
+  const questionsPath = resolve(process.cwd(), 'public/questions')
+  const indexPath = resolve(questionsPath, 'index.json')
   const index = JSON.parse(readFileSync(indexPath, 'utf8')) as QuestionIndex
-  it('contains only the four full question sets', () => {
-    expect(index.sets.map((set) => set.id)).toEqual(['set005','set004', 'set003', 'set002', 'set001'])
+  it('contains every Markdown question-set directory', () => {
+    const directoryIds = readdirSync(questionsPath, { withFileTypes: true })
+      .filter((entry) => entry.isDirectory())
+      .map((entry) => entry.name)
+      .filter((id) => readdirSync(resolve(questionsPath, id)).some((file) => file.endsWith('.md')))
+    expect(index.sets.map((set) => set.id).sort()).toEqual(directoryIds.sort())
   })
   for (const set of index.sets) {
     for (const type of ['vocabulary', 'listening', 'reading'] as QuestionType[]) {

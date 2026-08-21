@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "sets": [
-  	{
-	  "id": "set005",
-	  "name": "TOEIC Vocabulary Set 005",
-	  "description": "Business, office, and workplace vocabulary",
-	  "wordCount": 49,
-	  "vocabulary": "set005/vocabulary.md",
-	  "listening": "set005/listening.md",
-	  "reading": "set005/reading.md"
-	},
+    {
+      "id": "set005",
+      "name": "TOEIC Vocabulary Set 005",
+      "description": "Business, office, and workplace vocabulary",
+      "wordCount": 49,
+      "vocabulary": "set005/vocabulary.md",
+      "listening": "set005/listening.md",
+      "reading": "set005/reading.md"
+    },
     {
       "id": "set004",
       "name": "TOEIC Vocabulary Set 004",
