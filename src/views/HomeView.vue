@@ -51,7 +51,7 @@ onMounted(async () => {
       <StatCard label="Weak words" :value="weak.length" note="Below 70% accuracy" />
     </section>
 
-    <section id="question-sets" class="section-heading"><div><span class="kicker">Step 1 · Choose a question set</span><h2>{{ questionSetRange }}</h2></div><span v-if="index">{{ index.sets.length }} question sets available</span></section>
+    <section id="question-sets" class="section-heading"><div><span class="kicker">Step 1 · Choose a question set</span><h2>{{ questionSetRange }}</h2></div><span v-if="index">{{ index.sets.length }} question set{{ index.sets.length === 1 ? '' : 's' }} available</span></section>
     <p v-if="error" class="notice error">{{ error }}</p>
     <div class="set-grid">
       <RouterLink v-for="set in questionSets" :key="set.id" class="set-card" :to="{ path: '/test/setup', query: { set: set.id } }">
