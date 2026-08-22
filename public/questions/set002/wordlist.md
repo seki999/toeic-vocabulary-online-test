@@ -1,4 +1,4 @@
-# TOEIC Vocabulary Set 006 — Word List
+# TOEIC Vocabulary Set 002 — Word List
 
 | No. | Word | British IPA | American IPA | Part of speech | 汉语意思 | 惯用型・固定搭配 |
 |---:|---|---|---|---|---|---|

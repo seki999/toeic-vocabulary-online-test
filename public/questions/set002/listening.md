@@ -1,4 +1,4 @@
-# TOEIC Listening Test — Set 006
+# TOEIC Listening Test — Set 002
 
 ## QUESTION L001
 ```yaml
@@ -36,14 +36,14 @@ He admitted that signing the contract without reading it fully was an impulsive 
 ### Question
 What does the speaker say about the decision to sign the contract?
 ### Options
-A. It followed careful review by lawyers.
-B. It was made impulsively and later regretted.
+A. It was made impulsively and later regretted.
+B. It followed careful review by lawyers.
 C. It was approved by the entire board.
 D. It was postponed for another week.
 ### Answer
-B
+A
 ### Explanation
-录音明确说这是一个 impulsive decision，事后感到后悔，对应选项 B。
+录音明确说这是一个 impulsive decision，事后感到后悔，对应选项 A。
 ### Chinese
 听力原文翻译：他承认，没有完全读完就签了合同是一个冲动的决定，他后来对此感到后悔。
 ---
@@ -84,14 +84,14 @@ Since the promotion started, sales at the downtown branch have been brisk, with 
 ### Question
 What is happening at the downtown branch?
 ### Options
-A. Sales are very slow this month.
-B. Sales are strong and staff are busy.
+A. Sales are strong and staff are busy.
+B. Sales are very slow this month.
 C. The branch is temporarily closed.
 D. Staff are on strike over wages.
 ### Answer
-B
+A
 ### Explanation
-brisk sales 表示销售旺盛，员工几乎忙不过来，对应选项 B。
+brisk sales 表示销售旺盛，员工几乎忙不过来，对应选项 A。
 ### Chinese
 听力原文翻译：自从促销活动开始以来，市中心分店的销售一直很旺，员工几乎忙不过来处理订单。
 ---
@@ -132,14 +132,14 @@ Store managers reported sluggish foot traffic on weekdays, though weekends remai
 ### Question
 What did store managers report about weekday traffic?
 ### Options
-A. It increased sharply.
-B. It was unusually slow.
+A. It was unusually slow.
+B. It increased sharply.
 C. It matched last year's figures.
 D. It was not measured yet.
 ### Answer
-B
+A
 ### Explanation
-sluggish foot traffic 表示进店客流缓慢、稀少，对应选项 B。
+sluggish foot traffic 表示进店客流缓慢、稀少，对应选项 A。
 ### Chinese
 听力原文翻译：门店经理报告称，工作日的进店客流很缓慢，不过周末仍然保持稳定。
 ---
@@ -156,14 +156,14 @@ Speaker 2: Yes, especially since salaries here have been stagnant for three year
 ### Question
 Why are applicants asking for higher starting pay?
 ### Options
-A. The company just moved offices.
-B. Salaries have not increased for years.
+A. Salaries have not increased for years.
+B. The company just moved offices.
 C. Competitors closed down recently.
 D. Applicants misread the job posting.
 ### Answer
-B
+A
 ### Explanation
-Speaker 2 提到工资 stagnant for three years，即三年未涨，对应选项 B。
+Speaker 2 提到工资 stagnant for three years，即三年未涨，对应选项 A。
 ### Chinese
 听力原文翻译：说话人1：新应聘者是不是在要求更高的起薪？
 说话人2：是的，尤其是因为这里的薪资已经停滞三年了。
@@ -180,14 +180,14 @@ The research team broke down the survey results by demographics, including age g
 ### Question
 How did the research team analyze the survey results?
 ### Options
-A. By product category only
-B. By age group and region
+A. By age group and region
+B. By product category only
 C. By calendar month
 D. By employee department
 ### Answer
-B
+A
 ### Explanation
-录音说明按 demographics（包括年龄段和地区）来划分调查结果，对应选项 B。
+录音说明按 demographics（包括年龄段和地区）来划分调查结果，对应选项 A。
 ### Chinese
 听力原文翻译：研究团队按照人口统计数据，包括年龄段和地区，对调查结果进行了细分。
 ---
@@ -229,13 +229,13 @@ Colleagues thought the manager's habit of mocking people's accents was rather ju
 What did colleagues think about the manager's habit?
 ### Options
 A. It was appropriate for his role.
-B. It was immature behavior.
-C. It was a legal requirement.
+B. It was a legal requirement.
+C. It was immature behavior.
 D. It was recently praised by HR.
 ### Answer
-B
+C
 ### Explanation
-此处 juvenile 表示“幼稚的”，同事认为这种行为不成熟，对应选项 B。
+此处 juvenile 表示“幼稚的”，同事认为这种行为不成熟，对应选项 C。
 ### Chinese
 听力原文翻译：同事们认为，对于他这样职位的人来说，嘲笑别人口音的习惯相当幼稚。
 ---
@@ -253,13 +253,13 @@ Speaker 2: A mentoring program aimed at reducing juvenile delinquency in the nei
 What is the community grant paying for?
 ### Options
 A. A new sports stadium
-B. A mentoring program for teens
-C. A road repair project
+B. A road repair project
+C. A mentoring program for teens
 D. A senior housing complex
 ### Answer
-B
+C
 ### Explanation
-Speaker 2 提到资助项目是旨在减少青少年违法犯罪的辅导计划，对应选项 B。
+Speaker 2 提到资助项目是旨在减少青少年违法犯罪的辅导计划，对应选项 C。
 ### Chinese
 听力原文翻译：说话人1：今年社区拨款用于资助什么？
 说话人2：一个旨在减少本社区青少年违法犯罪的辅导项目。
@@ -301,13 +301,13 @@ Speaker 2: The old one's late deliveries had become problematic for our biggest 
 Why did they switch shipping companies?
 ### Options
 A. The old company raised its prices.
-B. Late deliveries were causing trouble for clients.
-C. The old company went out of business.
+B. The old company went out of business.
+C. Late deliveries were causing trouble for clients.
 D. Clients requested a specific new carrier.
 ### Answer
-B
+C
 ### Explanation
-Speaker 2 说明旧供应商的迟交货成了问题，对应选项 B。
+Speaker 2 说明旧供应商的迟交货成了问题，对应选项 C。
 ### Chinese
 听力原文翻译：说话人1：我们为什么换了货运公司？
 说话人2：原来那家的延迟交货已经给我们最大的客户带来了麻烦。
@@ -325,13 +325,13 @@ Passengers were informed of a brief suspension of subway service due to signal r
 What were passengers informed about?
 ### Options
 A. A fare increase starting next month
-B. A temporary halt in subway service
-C. A new express route opening
+B. A new express route opening
+C. A temporary halt in subway service
 D. Free rides for the holiday
 ### Answer
-B
+C
 ### Explanation
-suspension of service 表示服务暂停，对应选项 B。
+suspension of service 表示服务暂停，对应选项 C。
 ### Chinese
 听力原文翻译：由于中央车站附近的信号维修，乘客被告知地铁服务将短暂中断。
 ---
@@ -373,13 +373,13 @@ Before the meeting, the accountant finished the tabulation of last month's expen
 What did the accountant finish before the meeting?
 ### Options
 A. Booking travel for the team
-B. Organizing the expense data into a table
-C. Filing a tax exemption request
+B. Filing a tax exemption request
+C. Organizing the expense data into a table
 D. Interviewing job candidates
 ### Answer
-B
+C
 ### Explanation
-tabulation of receipts 指将收据数据整理成表格，对应选项 B。
+tabulation of receipts 指将收据数据整理成表格，对应选项 C。
 ### Chinese
 听力原文翻译：会计在会议前完成了上个月费用收据的制表工作。
 ---
@@ -397,13 +397,13 @@ Speaker 2: A little. I haggled with the supplier and they knocked off ten percen
 What did Speaker 2 do to get a lower price?
 ### Options
 A. Ordered a smaller quantity
-B. Negotiated directly with the supplier
+B. Switched to a different brand
 C. Waited for a seasonal sale
-D. Switched to a different brand
+D. Negotiated directly with the supplier
 ### Answer
-B
+D
 ### Explanation
-haggle with the supplier 表示与供应商讨价还价，对应选项 B。
+haggle with the supplier 表示与供应商讨价还价，对应选项 D。
 ### Chinese
 听力原文翻译：说话人1：办公椅的价格谈得更便宜了吗？
 说话人2：稍微便宜了一点。我跟供应商讨价还价，他们打了九折。
@@ -469,13 +469,13 @@ The company issued a statement to disavow the misleading claims made in an unaut
 What did the company's statement do?
 ### Options
 A. Confirmed the advertisement's claims
-B. Rejected responsibility for the claims
+B. Announced a new advertising campaign
 C. Apologized for a shipping delay
-D. Announced a new advertising campaign
+D. Rejected responsibility for the claims
 ### Answer
-B
+D
 ### Explanation
-disavow claims 表示公开否认、拒绝承认该说法，对应选项 B。
+disavow claims 表示公开否认、拒绝承认该说法，对应选项 D。
 ### Chinese
 听力原文翻译：该公司发表声明，否认一则未经授权的广告中所做的误导性宣称。
 ---
@@ -493,13 +493,13 @@ Speaker 2: No, let's leave it open so guests can mingle and meet new people.
 Why does Speaker 2 want open seating?
 ### Options
 A. To reduce the number of tables needed
-B. So guests can move around and socialize
+B. To finish the event more quickly
 C. Because assigned seats were forgotten
-D. To finish the event more quickly
+D. So guests can move around and socialize
 ### Answer
-B
+D
 ### Explanation
-mingle 表示自由社交、来回交往，Speaker 2 希望客人能够自由走动交流，对应选项 B。
+mingle 表示自由社交、来回交往，Speaker 2 希望客人能够自由走动交流，对应选项 D。
 ### Chinese
 听力原文翻译：说话人1：招待会我们要不要安排座位？
 说话人2：不用，就让它开放式吧，这样客人可以自由交流、结识新朋友。
@@ -517,13 +517,13 @@ Security guards confiscated an unmarked package left near the loading dock and r
 What did the security guards do?
 ### Options
 A. Delivered the package to its owner
-B. Took possession of the unmarked package
+B. Opened the loading dock early
 C. Ignored the package entirely
-D. Opened the loading dock early
+D. Took possession of the unmarked package
 ### Answer
-B
+D
 ### Explanation
-confiscate 表示没收、取走某物，对应选项 B。
+confiscate 表示没收、取走某物，对应选项 D。
 ### Chinese
 听力原文翻译：保安没收了在装货区附近发现的一件无标记包裹，并向经理报告了此事。
 ---
@@ -541,13 +541,13 @@ Speaker 2: Submit the receipt and accounting will reimburse you within a week.
 What will happen after Speaker 1 submits the receipt?
 ### Options
 A. The dinner cost will not be covered.
-B. Accounting will pay the money back.
+B. The receipt will be filed and ignored.
 C. The client will pay Speaker 1 directly.
-D. The receipt will be filed and ignored.
+D. Accounting will pay the money back.
 ### Answer
-B
+D
 ### Explanation
-reimburse 表示报销、偿还费用，对应选项 B。
+reimburse 表示报销、偿还费用，对应选项 D。
 ### Chinese
 听力原文翻译：说话人1：我昨晚自己垫付了和客户吃饭的钱。
 说话人2：把收据交上去，财务会在一周内把钱报销给你。
@@ -565,13 +565,13 @@ Attendees said the seminar on new export regulations was one of the most informa
 What did attendees say about the seminar?
 ### Options
 A. It was too long and boring.
-B. It provided very useful information.
+B. It focused only on domestic sales.
 C. It was canceled at the last minute.
-D. It focused only on domestic sales.
+D. It provided very useful information.
 ### Answer
-B
+D
 ### Explanation
-informative session 表示内容丰富、有用的讲座，对应选项 B。
+informative session 表示内容丰富、有用的讲座，对应选项 D。
 ### Chinese
 听力原文翻译：与会者表示，这场关于新出口法规的研讨会是今年最有用的会议之一。
 ---
@@ -589,13 +589,13 @@ Speaker 2: Let's move to automated invoicing so the numbers match up every time.
 What solution does Speaker 2 propose?
 ### Options
 A. Hiring more sales staff
-B. Switching to automated billing
+B. Closing the billing department
 C. Offering clients a discount
-D. Closing the billing department
+D. Switching to automated billing
 ### Answer
-B
+D
 ### Explanation
-automated invoicing 表示自动化开票系统，对应选项 B。
+automated invoicing 表示自动化开票系统，对应选项 D。
 ### Chinese
 听力原文翻译：说话人1：客户一直在抱怨账单出错。
 说话人2：我们改用自动开票系统吧，这样每次数字都能对得上。
@@ -613,13 +613,13 @@ Facing two years of losses, the airline announced it would retrench several regi
 What did the airline announce?
 ### Options
 A. It would launch new international routes.
-B. It would cut back several regional routes.
+B. It would lower all ticket prices.
 C. It would merge with a competitor.
-D. It would lower all ticket prices.
+D. It would cut back several regional routes.
 ### Answer
-B
+D
 ### Explanation
-retrench routes 表示削减、缩减航线，对应选项 B。
+retrench routes 表示削减、缩减航线，对应选项 D。
 ### Chinese
 听力原文翻译：面对连续两年的亏损，该航空公司宣布将削减几条区域航线。
 ---
@@ -637,13 +637,13 @@ Speaker 2: Head office ordered a cutback on overtime spending across all branche
 Why is overtime being limited this month?
 ### Options
 A. Employees requested fewer hours.
-B. Head office ordered spending cuts.
+B. A new policy bans overtime entirely.
 C. The office is closing for renovation.
-D. A new policy bans overtime entirely.
+D. Head office ordered spending cuts.
 ### Answer
-B
+D
 ### Explanation
-a cutback on overtime spending 表示总部下令削减加班开支，对应选项 B。
+a cutback on overtime spending 表示总部下令削减加班开支，对应选项 D。
 ### Chinese
 听力原文翻译：说话人1：这个月为什么要限制加班？
 说话人2：总部下令在所有分店削减加班支出。
@@ -706,7 +706,7 @@ format: sentence
 ### Audio
 Thoughts about the upcoming audit seemed to preoccupy the finance director all week.
 ### Question
-What seemed to preoccupy the finance director this week?
+What occupied the finance director's thoughts this week?
 ### Options
 A. A planned vacation
 B. The upcoming audit
@@ -776,7 +776,7 @@ format: dialogue
 ```
 ### Audio
 Speaker 1: The magazine article was pretty harsh on our former CEO.
-Speaker 2: Yes, it practically vilified him over the layoffs last year.
+Speaker 2: Yes, it tried to vilify him over last year's layoffs.
 ### Question
 How did the magazine article treat the former CEO?
 ### Options
@@ -898,7 +898,7 @@ format: sentence
 ### Audio
 The project lead faced a dilemma: keep the original deadline or add more staff at extra cost.
 ### Question
-What dilemma did the project lead face?
+What difficult choice did the project lead face?
 ### Options
 A. Choosing between two suppliers
 B. Keeping the deadline or spending more on staff

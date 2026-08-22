@@ -1,4 +1,4 @@
-# TOEIC Short Reading Test — Set 006
+# TOEIC Short Reading Test — Set 002
 
 ## QUESTION R001
 ```yaml
@@ -13,14 +13,14 @@ All performance reviews this quarter will be conducted by an impartial panel fro
 ### Question
 Why is the review panel from outside the department?
 ### Options
-A. To ensure objectivity and fairness
-B. To reduce printing costs
+A. To reduce printing costs
+B. To ensure objectivity and fairness
 C. To speed up scheduling
 D. To replace annual bonuses
 ### Answer
-A
+B
 ### Explanation
-通知说明外部评审小组的目的是确保公正客观，对应选项 A。
+通知说明外部评审小组的目的是确保公正客观，对应选项 B。
 ### Chinese
 阅读短文翻译：员工通知
 
