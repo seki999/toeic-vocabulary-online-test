@@ -206,6 +206,8 @@ git commit -m "Add TOEIC vocabulary set XXX"
 git push
 ```
 
+To remove a question set, delete its complete `public/questions/setXXX/` folder and publish normally. The generated index, homepage count, and displayed set range update automatically. Do not delete only one of the three Markdown files; an incomplete folder intentionally fails validation so broken question sets cannot be deployed.
+
 ## Listening and speech synthesis
 
 `speechService.ts` uses the browser’s Web Speech API. It obtains voices dynamically with `speechSynthesis.getVoices()`, filters English voices, prefers the saved voice, then an `en-US` voice, then the first available English voice. No voice name is hard-coded.

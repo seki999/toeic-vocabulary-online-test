@@ -56,4 +56,18 @@ describe('question index generator', () => {
     expect(() => execFileSync(process.execPath, [generatorPath, '--questions-dir', questionsPath], { stdio: 'pipe' }))
       .toThrow(/set999 is incomplete\. Missing: reading\.md/)
   })
+
+  it('removes a deleted question-set folder from the generated index', () => {
+    const { questionsPath, setPath } = createTemporaryQuestionsDirectory()
+    for (const file of ['vocabulary.md', 'listening.md', 'reading.md']) {
+      createQuestionFile(resolve(setPath, file), 1)
+    }
+    execFileSync(process.execPath, [generatorPath, '--questions-dir', questionsPath])
+
+    rmSync(setPath, { recursive: true })
+    execFileSync(process.execPath, [generatorPath, '--questions-dir', questionsPath])
+
+    const index = JSON.parse(readFileSync(resolve(questionsPath, 'index.json'), 'utf8')) as QuestionIndex
+    expect(index.sets).toEqual([])
+  })
 })

@@ -1,5 +1,5 @@
 // @vitest-environment node
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import type { QuestionType } from '../src/models'
@@ -7,9 +7,10 @@ import { parseQuestions } from '../src/services/markdownParser'
 
 const targets=['handicap','handicap','subsequent','consolation','vicious','vicious','ultraviolet','germ','germ','spectacle','spectacle','kickback','tentative','balk','explicit','explicit','remiss','intangible','intangible','plausible','auspicious','dissuade','petition','petition','franchiser','incorporate','incorporate','traverse','traverse','jolt','jolt','unleaded','bumper','bumper','hood','hood','rear','rear','rear','windshield','acrophobia','ferry','ferry','jeopardy','jetliner','derail','derail','trespass','trespass','trek','trek','casualty','casualty']
 const types:QuestionType[]=['vocabulary','listening','reading']
-function load(type:QuestionType){const path=resolve(process.cwd(),`public/questions/set003/${type}.md`);return parseQuestions(readFileSync(path,'utf8'),`questions/set003/${type}.md`,'set003')}
+const setPath=resolve(process.cwd(),'public/questions/set003')
+function load(type:QuestionType){const path=resolve(setPath,`${type}.md`);return parseQuestions(readFileSync(path,'utf8'),`questions/set003/${type}.md`,'set003')}
 
-describe('Set 003 editorial invariants',()=>{
+(existsSync(setPath)?describe:describe.skip)('Set 003 editorial invariants',()=>{
   for(const type of types){
     it(`${type} preserves all source entries`,()=>expect(load(type).map(q=>q.target)).toEqual(targets))
     it(`${type} distributes answers`,()=>{const counts=load(type).reduce<Record<string,number>>((a,q)=>{a[q.answer]=(a[q.answer]??0)+1;return a},{});for(const id of ['A','B','C','D'])expect(counts[id]).toBeGreaterThanOrEqual(12)})
