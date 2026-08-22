@@ -87,9 +87,10 @@ onBeforeUnmount(stop)
           </label>
           <label>
             <span>Speaker 2 speed <strong>{{ speaker2Rate.toFixed(1) }}×</strong></span>
-            <input v-model.number="speaker2Rate" aria-label="Speaker 2 speed" type="range" min="0.5" max="1.5" step="0.1">
+            <input v-model.number="speaker2Rate" aria-label="Speaker 2 speed" type="range" min="0.5" max="2.5" step="0.1">
           </label>
         </div>
+        <small class="dialogue-speed-note">Some Chinese system voices change only slightly at 1.5×. Use 2.0×–2.5× for a clearly faster pace.</small>
         <div class="dialogue-controls">
           <button v-if="state === 'idle'" class="button primary" type="button" @click="playAll">▶ Play all dialogues</button>
           <button v-else-if="state === 'playing'" class="button secondary" type="button" @click="pause">Ⅱ Pause</button>
