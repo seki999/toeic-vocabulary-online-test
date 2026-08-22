@@ -10,6 +10,8 @@ const activeDialogue = ref(-1)
 const activeLine = ref(-1)
 const lineElements = new Map<string, HTMLElement>()
 const settings = storageService.load().speech
+const speaker1Rate = ref(settings.rate)
+const speaker2Rate = ref(1)
 
 function lineKey(dialogueIndex: number, lineIndex: number): string {
   return `${dialogueIndex}:${lineIndex}`
@@ -40,7 +42,7 @@ function speakNext(dialogueIndex: number, lineIndex: number): void {
   speechService.speakLanguage(
     line.text,
     line.language,
-    settings,
+    { ...settings, rate: line.speaker === 1 ? speaker1Rate.value : speaker2Rate.value },
     () => focusLine(dialogueIndex, nextIndex),
     () => speakNext(dialogueIndex, nextIndex + 1),
   )
@@ -78,6 +80,16 @@ onBeforeUnmount(stop)
       <div><span class="kicker">Listen with focus</span><h2>Word Dialogue Practice</h2></div>
       <div class="dialogue-master-controls">
         <span>{{ dialogues.length }} meaning modules</span>
+        <div class="dialogue-speed-controls">
+          <label>
+            <span>Speaker 1 speed <strong>{{ speaker1Rate.toFixed(1) }}×</strong></span>
+            <input v-model.number="speaker1Rate" aria-label="Speaker 1 speed" type="range" min="0.5" max="1.5" step="0.1">
+          </label>
+          <label>
+            <span>Speaker 2 speed <strong>{{ speaker2Rate.toFixed(1) }}×</strong></span>
+            <input v-model.number="speaker2Rate" aria-label="Speaker 2 speed" type="range" min="0.5" max="1.5" step="0.1">
+          </label>
+        </div>
         <div class="dialogue-controls">
           <button v-if="state === 'idle'" class="button primary" type="button" @click="playAll">▶ Play all dialogues</button>
           <button v-else-if="state === 'playing'" class="button secondary" type="button" @click="pause">Ⅱ Pause</button>

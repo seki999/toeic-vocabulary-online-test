@@ -42,16 +42,20 @@ describe('DialoguePractice', () => {
     vi.spyOn(speechService, 'stop').mockImplementation(() => undefined)
     const wrapper = mount(DialoguePractice, { props: { dialogues: [dialogue, secondDialogue] } })
 
+    await wrapper.get('[aria-label="Speaker 1 speed"]').setValue('1.3')
+    await wrapper.get('[aria-label="Speaker 2 speed"]').setValue('0.8')
     await wrapper.get('button').trigger('click')
     await nextTick()
     expect(wrapper.findAll('button')).toHaveLength(2)
     expect(speak.mock.calls[0][0]).toBe('account, account, account')
     expect(speak.mock.calls[0][1]).toBe('en-US')
+    expect(speak.mock.calls[0][2].rate).toBe(1.3)
     expect(wrapper.get('.dialogue-line.active span').text()).toBe('account, account, account')
 
     endings[0]?.()
     await nextTick()
     expect(speak.mock.calls[1][1]).toBe('zh-CN')
+    expect(speak.mock.calls[1][2].rate).toBe(0.8)
     expect(wrapper.get('.dialogue-line.active span').text()).toBe('名词, 账户')
 
     for (let index = 1; index < 7; index += 1) {
