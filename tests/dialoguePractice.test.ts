@@ -22,21 +22,29 @@ const dialogue: WordDialogue = {
     { speaker: 1, language: 'en-US', text: 'Charge it to my account.' },
   ],
 }
+const secondDialogue: WordDialogue = {
+  ...dialogue,
+  id: 'D002',
+  target: 'balance',
+  meaning: '余额',
+  lines: dialogue.lines.map((line) => ({ ...line, text: line.text.replaceAll('account', 'balance') })),
+}
 
 afterEach(() => vi.restoreAllMocks())
 
 describe('DialoguePractice', () => {
-  it('highlights each spoken line and switches speech language', async () => {
+  it('plays every dialogue from one button while highlighting and switching languages', async () => {
     const endings: Array<(() => void) | undefined> = []
     const speak = vi.spyOn(speechService, 'speakLanguage').mockImplementation((_text, _language, _settings, onStart, onEnd) => {
       onStart?.()
       endings.push(onEnd)
     })
     vi.spyOn(speechService, 'stop').mockImplementation(() => undefined)
-    const wrapper = mount(DialoguePractice, { props: { dialogues: [dialogue] } })
+    const wrapper = mount(DialoguePractice, { props: { dialogues: [dialogue, secondDialogue] } })
 
     await wrapper.get('button').trigger('click')
     await nextTick()
+    expect(wrapper.findAll('button')).toHaveLength(2)
     expect(speak.mock.calls[0][0]).toBe('account, account, account')
     expect(speak.mock.calls[0][1]).toBe('en-US')
     expect(wrapper.get('.dialogue-line.active span').text()).toBe('account, account, account')
@@ -45,5 +53,12 @@ describe('DialoguePractice', () => {
     await nextTick()
     expect(speak.mock.calls[1][1]).toBe('zh-CN')
     expect(wrapper.get('.dialogue-line.active span').text()).toBe('名词, 账户')
+
+    for (let index = 1; index < 7; index += 1) {
+      endings[index]?.()
+      await nextTick()
+    }
+    expect(speak.mock.calls[7][0]).toBe('balance, balance, balance')
+    expect(wrapper.get('.dialogue-line.active span').text()).toBe('balance, balance, balance')
   })
 })

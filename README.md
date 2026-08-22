@@ -219,7 +219,7 @@ Speaker 1: How can I pay for this?
 Speaker 1: Please charge it to my account.
 ```
 
-Speaker 1 contains English only; Speaker 2 contains Chinese only. The final English answer must contain the target word, match the selected meaning, and contain no more than seven English words. The page skips the IPA line during speech playback, uses `en-US` for Speaker 1 and `zh-CN` for Speaker 2, and highlights the line currently being spoken.
+Speaker 1 contains English only; Speaker 2 contains Chinese only. The final English answer must contain the target word, match the selected meaning, and contain no more than seven English words. One `Play all dialogues` button reads every module continuously from top to bottom. The page skips each IPA line during speech playback, uses `en-US` for Speaker 1 and `zh-CN` for Speaker 2, highlights the line currently being spoken, and automatically scrolls that line into view. Global controls pause, resume, or stop the complete sequence.
 
 ## Add a new Question Set
 

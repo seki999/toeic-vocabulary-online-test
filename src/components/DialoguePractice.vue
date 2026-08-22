@@ -36,7 +36,7 @@ function speakNext(dialogueIndex: number, lineIndex: number): void {
   if (!dialogue) return finish()
   const nextIndex = lineIndex === 0 ? 1 : lineIndex
   const line = dialogue.lines[nextIndex]
-  if (!line) return finish()
+  if (!line) return speakNext(dialogueIndex + 1, 0)
   speechService.speakLanguage(
     line.text,
     line.language,
@@ -46,12 +46,12 @@ function speakNext(dialogueIndex: number, lineIndex: number): void {
   )
 }
 
-function play(dialogueIndex: number): void {
+function playAll(): void {
   speechService.stop()
   state.value = 'playing'
-  activeDialogue.value = dialogueIndex
+  activeDialogue.value = 0
   activeLine.value = -1
-  speakNext(dialogueIndex, 0)
+  speakNext(0, 0)
 }
 
 function pause(): void {
@@ -76,18 +76,20 @@ onBeforeUnmount(stop)
   <section class="dialogue-practice">
     <div class="section-heading">
       <div><span class="kicker">Listen with focus</span><h2>Word Dialogue Practice</h2></div>
-      <span>{{ dialogues.length }} meaning modules</span>
+      <div class="dialogue-master-controls">
+        <span>{{ dialogues.length }} meaning modules</span>
+        <div class="dialogue-controls">
+          <button v-if="state === 'idle'" class="button primary" type="button" @click="playAll">▶ Play all dialogues</button>
+          <button v-else-if="state === 'playing'" class="button secondary" type="button" @click="pause">Ⅱ Pause</button>
+          <button v-else class="button primary" type="button" @click="resume">▶ Resume</button>
+          <button v-if="state !== 'idle'" class="button ghost" type="button" @click="stop">■ Stop</button>
+        </div>
+      </div>
     </div>
     <div class="dialogue-list">
       <article v-for="(dialogue, dialogueIndex) in dialogues" :key="dialogue.id" class="dialogue-card">
         <header>
           <div><span>{{ dialogue.id }}</span><h3>{{ dialogue.target }}</h3><p>{{ dialogue.partOfSpeech }} · {{ dialogue.meaning }}</p></div>
-          <div class="dialogue-controls">
-            <button v-if="activeDialogue !== dialogueIndex || state === 'idle'" class="button primary" type="button" @click="play(dialogueIndex)">▶ Play dialogue</button>
-            <button v-else-if="state === 'playing'" class="button secondary" type="button" @click="pause">Ⅱ Pause</button>
-            <button v-else class="button primary" type="button" @click="resume">▶ Resume</button>
-            <button v-if="activeDialogue === dialogueIndex && state !== 'idle'" class="button ghost" type="button" @click="stop">■ Stop</button>
-          </div>
         </header>
         <div class="dialogue-lines">
           <div

@@ -120,6 +120,8 @@ p { line-height: 1.65; }
 .dialogue-card > header span { color: var(--teal); font-size: 11px; font-weight: 800; letter-spacing: .12em; }
 .dialogue-card h3 { margin: 0; }
 .dialogue-card > header p { grid-column: 2; margin: 0; color: var(--muted); font-size: 13px; }
+.dialogue-master-controls { display: grid; justify-items: end; gap: 10px; }
+.dialogue-master-controls > span { color: var(--muted); font-size: 13px; }
 .dialogue-controls { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
 .dialogue-lines { display: grid; gap: 7px; }
 .dialogue-line { display: grid; grid-template-columns: 92px 1fr; gap: 14px; padding: 11px 14px; border-left: 4px solid transparent; border-radius: 3px; transition: background .2s, border-color .2s, transform .2s; }
@@ -320,7 +322,7 @@ fieldset > small { display: block; color: var(--muted); margin-top: 8px; }
   .page { width: min(100% - 28px, 1200px); padding-top: 35px; }.site-header { display: block; }.site-header nav { max-width: 100%; margin-top: 12px; }.site-header nav a { padding: 8px; font-size: 11px; }
   .hero { padding: 34px 25px; min-height: 420px; }.stats-grid { margin: 0 0 45px; }.module-grid, .set-grid, .stats-grid { grid-template-columns: 1fr; }.stat-card { border-right: 0; border-bottom: 1px solid var(--line); }
   .set-card { min-height: 230px; padding: 24px; }.selected-set { align-items: flex-start; flex-direction: column; }
-  .dialogue-card { padding: 22px 16px; }.dialogue-card > header { align-items: flex-start; flex-direction: column; }.dialogue-controls { justify-content: flex-start; }.dialogue-line { grid-template-columns: 76px 1fr; gap: 8px; padding: 10px; }
+  .dialogue-card { padding: 22px 16px; }.dialogue-card > header { align-items: flex-start; flex-direction: column; }.dialogue-master-controls { justify-items: start; }.dialogue-controls { justify-content: flex-start; }.dialogue-line { grid-template-columns: 76px 1fr; gap: 8px; padding: 10px; }
   .progress-wrap { padding: 15px 16px 0; }.progress-wrap .progress-track { margin: 11px -16px 0; }.progress-count { gap: 7px; }.progress-count strong { font-size: 27px; }.progress-percent { font-size: 11px; }
   .segmented.four { grid-template-columns: repeat(2, 1fr); }.segmented.four span { border-bottom: 1px solid #bdcbcf; }.form-grid, .mode-grid { grid-template-columns: 1fr; }.setup-card, .surface { padding: 22px; }
   .page-title.split, .section-heading { align-items: flex-start; flex-direction: column; }.test-actions { flex-wrap: wrap; }.keyboard-hint { width: 100%; order: 3; }.question-card { padding: 23px 18px; }
