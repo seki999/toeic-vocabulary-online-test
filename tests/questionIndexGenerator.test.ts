@@ -14,6 +14,19 @@ function createQuestionFile(path: string, count: number) {
   writeFileSync(path, questions, 'utf8')
 }
 
+function createDialogueFile(path: string) {
+  writeFileSync(path, [
+    'Speaker 1: [test]',
+    'Speaker 1: target, target, target',
+    'Speaker 2: 名词, 测试',
+    'Speaker 2: 测试搭配一；测试搭配二',
+    'Speaker 1: test one; test two',
+    'Speaker 2: 问题？/ 回答。',
+    'Speaker 1: What is the target?',
+    'Speaker 1: This answer contains target.',
+  ].join('\n'), 'utf8')
+}
+
 function createTemporaryQuestionsDirectory() {
   const root = mkdtempSync(resolve(tmpdir(), 'toeic-question-index-'))
   temporaryRoots.push(root)
@@ -28,12 +41,13 @@ afterEach(() => {
 })
 
 describe('question index generator', () => {
-  it('discovers a new folder from its four Markdown files', () => {
+  it('discovers a new folder from its five Markdown files', () => {
     const { questionsPath, setPath } = createTemporaryQuestionsDirectory()
     for (const file of ['vocabulary.md', 'listening.md', 'reading.md']) {
       createQuestionFile(resolve(setPath, file), 2)
     }
     writeFileSync(resolve(setPath, 'wordlist.md'), '| No. | Word | British IPA | American IPA | Part of speech | 汉语意思 | 惯用型・固定搭配 |\n', 'utf8')
+    createDialogueFile(resolve(setPath, 'dialogues.md'))
 
     execFileSync(process.execPath, [generatorPath, '--questions-dir', questionsPath])
 
@@ -47,6 +61,7 @@ describe('question index generator', () => {
       listening: 'set999/listening.md',
       reading: 'set999/reading.md',
       wordList: 'set999/wordlist.md',
+      dialogues: 'set999/dialogues.md',
     }])
   })
 
@@ -66,6 +81,7 @@ describe('question index generator', () => {
       createQuestionFile(resolve(setPath, file), 1)
     }
     writeFileSync(resolve(setPath, 'wordlist.md'), '# Word List\n', 'utf8')
+    createDialogueFile(resolve(setPath, 'dialogues.md'))
     execFileSync(process.execPath, [generatorPath, '--questions-dir', questionsPath])
 
     rmSync(setPath, { recursive: true })

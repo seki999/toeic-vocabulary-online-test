@@ -47,6 +47,22 @@ export interface QuestionSetIndex {
   listening: string
   reading: string
   wordList: string
+  dialogues: string
+}
+
+export interface DialogueLine {
+  speaker: 1 | 2
+  text: string
+  language: 'en-US' | 'zh-CN'
+}
+
+export interface WordDialogue {
+  id: string
+  target: string
+  ipa: string
+  partOfSpeech: string
+  meaning: string
+  lines: DialogueLine[]
 }
 
 export interface QuestionIndex {

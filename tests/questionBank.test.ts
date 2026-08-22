@@ -4,6 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { parseQuestions } from '../src/services/markdownParser'
+import { parseDialogues } from '../src/services/dialogueParser'
 import type { QuestionIndex, QuestionType } from '../src/models'
 
 describe('every indexed question set', () => {
@@ -27,6 +28,12 @@ describe('every indexed question set', () => {
       expect(rows.every((row) => (row.match(/\|/g) ?? []).length === 8)).toBe(true)
       expect(rows.every((row) => /\/[^/]+\/\s*\|\s*\/[^/]+\//.test(row))).toBe(true)
       expect(rows.every((row) => /[\u3400-\u9fff]/.test(row))).toBe(true)
+      const targets = rows.map((row) => row.split('|')[2].trim())
+      const dialoguePath = resolve(questionsPath, set.dialogues)
+      const dialogues = parseDialogues(readFileSync(dialoguePath, 'utf8'), `questions/${set.dialogues}`)
+      expect(dialogues.map((dialogue) => dialogue.target)).toEqual(targets)
+      expect(dialogues.every((dialogue) => dialogue.lines.filter((line) => line.speaker === 1).every((line) => !/[\u3400-\u9fff]/.test(line.text)))).toBe(true)
+      expect(dialogues.every((dialogue) => dialogue.lines.filter((line) => line.speaker === 2).every((line) => /[\u3400-\u9fff]/.test(line.text)))).toBe(true)
     })
     for (const type of ['vocabulary', 'listening', 'reading'] as QuestionType[]) {
       it(`${set.id}/${type} matches its index entry`, () => {

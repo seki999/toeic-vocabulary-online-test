@@ -1,5 +1,7 @@
 import type { Question, QuestionIndex, QuestionSetIndex, TestType } from '@/models'
 import { parseQuestions } from './markdownParser'
+import { parseDialogues } from './dialogueParser'
+import type { WordDialogue } from '@/models'
 
 function assetUrl(path: string): string {
   return `${import.meta.env.BASE_URL}questions/${path}`
@@ -21,6 +23,11 @@ export async function loadQuestionIndex(): Promise<QuestionIndex> {
 
 export async function loadWordList(set: QuestionSetIndex): Promise<string> {
   return fetchText(assetUrl(set.wordList))
+}
+
+export async function loadDialogues(set: QuestionSetIndex): Promise<WordDialogue[]> {
+  const source = `questions/${set.dialogues}`
+  return parseDialogues(await fetchText(assetUrl(set.dialogues)), source)
 }
 
 export async function loadQuestions(set: QuestionSetIndex, testType: TestType): Promise<Question[]> {

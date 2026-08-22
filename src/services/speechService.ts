@@ -12,21 +12,28 @@ export function sanitizeSpeechText(text: string): string {
 }
 
 class SpeechService {
-  getVoices(): SpeechSynthesisVoice[] {
-    return window.speechSynthesis?.getVoices().filter((voice) => voice.lang.toLowerCase().startsWith('en')) ?? []
+  getVoices(language = 'en'): SpeechSynthesisVoice[] {
+    return window.speechSynthesis?.getVoices().filter((voice) => voice.lang.toLowerCase().startsWith(language.toLowerCase())) ?? []
   }
 
   speak(text: string, settings: SpeechSettings, onEnd?: () => void): void {
+    this.speakLanguage(text, 'en-US', settings, undefined, onEnd)
+  }
+
+  speakLanguage(text: string, language: 'en-US' | 'zh-CN', settings: SpeechSettings, onStart?: () => void, onEnd?: () => void): void {
     this.stop()
     const utterance = new SpeechSynthesisUtterance(sanitizeSpeechText(text))
-    utterance.lang = 'en-US'
+    utterance.lang = language
     utterance.rate = settings.rate
     utterance.volume = settings.volume
-    const voices = this.getVoices()
-    utterance.voice = voices.find((voice) => voice.voiceURI === settings.voiceURI)
-      ?? voices.find((voice) => voice.lang.toLowerCase() === 'en-us')
+    const languagePrefix = language.split('-')[0]
+    const voices = this.getVoices(languagePrefix)
+    utterance.voice = language === 'en-US' ? voices.find((voice) => voice.voiceURI === settings.voiceURI)
+      ?? voices.find((voice) => voice.lang.toLowerCase() === language.toLowerCase())
       ?? voices[0]
       ?? null
+      : voices.find((voice) => voice.lang.toLowerCase() === language.toLowerCase()) ?? voices[0] ?? null
+    if (onStart) utterance.onstart = onStart
     if (onEnd) utterance.onend = onEnd
     window.speechSynthesis.speak(utterance)
   }

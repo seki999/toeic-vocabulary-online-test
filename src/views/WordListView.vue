@@ -2,13 +2,15 @@
 import MarkdownIt from 'markdown-it'
 import { computed, onMounted, ref } from 'vue'
 import { RouterLink, useRoute, useRouter } from 'vue-router'
-import type { QuestionSetIndex } from '@/models'
-import { loadQuestionIndex, loadWordList } from '@/services/questionLoader'
+import type { QuestionSetIndex, WordDialogue } from '@/models'
+import { loadDialogues, loadQuestionIndex, loadWordList } from '@/services/questionLoader'
+import DialoguePractice from '@/components/DialoguePractice.vue'
 
 const route = useRoute()
 const router = useRouter()
 const selectedSet = ref<QuestionSetIndex>()
 const content = ref('')
+const dialogues = ref<WordDialogue[]>([])
 const error = ref('')
 const markdown = new MarkdownIt({ html: false, linkify: false, typographer: false })
 const renderedContent = computed(() => markdown.render(content.value))
@@ -22,7 +24,7 @@ onMounted(async () => {
       await router.replace({ path: '/', hash: '#question-sets' })
       return
     }
-    content.value = await loadWordList(selectedSet.value)
+    ;[content.value, dialogues.value] = await Promise.all([loadWordList(selectedSet.value), loadDialogues(selectedSet.value)])
   } catch (reason) {
     error.value = reason instanceof Error ? reason.message : 'Unable to load the word list.'
   }
@@ -46,5 +48,6 @@ onMounted(async () => {
     <section v-else-if="content" class="surface word-list-surface">
       <div class="word-list-content" v-html="renderedContent"></div>
     </section>
+    <DialoguePractice v-if="dialogues.length" :dialogues="dialogues" />
   </div>
 </template>

@@ -72,12 +72,13 @@ public/
         ├── vocabulary.md
         ├── listening.md
         ├── reading.md
-        └── wordlist.md
+        ├── wordlist.md
+        └── dialogues.md
 ```
 
 `scripts/generate-question-index.mjs` discovers every Markdown question-set folder and regenerates `index.json`. The generator runs automatically before `npm run dev`, `npm run test`, `npm run test:watch`, and `npm run build`, so a new set never requires a Vue, TypeScript, workflow, or manual index change.
 
-Folder IDs must be unique and use only letters, numbers, underscores, or hyphens. Each folder must contain all four exactly named files. The three test files must contain the same non-zero number of `## QUESTION` entries; `wordlist.md` may contain additional repeated senses or reference-only words. A `set006` folder is automatically displayed as `TOEIC Vocabulary Set 006`.
+Folder IDs must be unique and use only letters, numbers, underscores, or hyphens. Each folder must contain all five exactly named files. The three test files must contain the same non-zero number of `## QUESTION` entries. `wordlist.md` and `dialogues.md` must contain matching entries in the same order and may include additional repeated senses or reference-only words. A `set006` folder is automatically displayed as `TOEIC Vocabulary Set 006`.
 
 ## Markdown Schema
 
@@ -203,12 +204,29 @@ Expected: A | B | C | D
 
 Preserve the source order and repeated input lines. For a repeated word, use a different common part of speech, meaning, or usage when justified. Put both IPA forms between slashes, use concise standard part-of-speech labels, write the definition in Chinese, and give two natural high-frequency collocations or fixed patterns. Do not invent a pronunciation difference when British and American IPA are the same.
 
+### Dialogue-practice schema
+
+`dialogues.md` contains one eight-line module for each `wordlist.md` row, in the same order. Blank lines may separate modules, but headings, bullets, commentary, and separators are not allowed.
+
+```text
+Speaker 1: [əˈkaʊnt]
+Speaker 1: account, account, account
+Speaker 2: 名词, 账户；账目
+Speaker 2: 开设账户；银行账户；记在某人的账上
+Speaker 1: open an account; bank account; charge something to someone's account
+Speaker 2: 我该如何付款？/ 请记在我的账上。
+Speaker 1: How can I pay for this?
+Speaker 1: Please charge it to my account.
+```
+
+Speaker 1 contains English only; Speaker 2 contains Chinese only. The final English answer must contain the target word, match the selected meaning, and contain no more than seven English words. The page skips the IPA line during speech playback, uses `en-US` for Speaker 1 and `zh-CN` for Speaker 2, and highlights the line currently being spoken.
+
 ## Add a new Question Set
 
 1. Prepare 30–60 target words.
 2. Copy the complete-set prompt below and append the words where indicated.
 3. Create one new folder such as `public/questions/set006/`.
-4. Save the four returned Markdown documents in that folder as `vocabulary.md`, `listening.md`, `reading.md`, and `wordlist.md`. Do not edit `index.json` or application code.
+4. Save the five returned Markdown documents in that folder as `vocabulary.md`, `listening.md`, `reading.md`, `wordlist.md`, and `dialogues.md`. Do not edit `index.json` or application code.
 5. Run `npm run test` and `npm run build`. The index is generated automatically; fix every reported content error before publishing.
 6. Inspect at least several questions from each file for natural English, balanced distractors, and answer correctness. Structural validation cannot guarantee linguistic quality.
 7. Publish:
@@ -219,7 +237,7 @@ git commit -m "Add TOEIC vocabulary set XXX"
 git push
 ```
 
-To remove a question set, delete its complete `public/questions/setXXX/` folder and publish normally. The generated index, homepage count, and displayed set range update automatically. Do not delete only one of the four Markdown files; an incomplete folder intentionally fails validation so broken question sets cannot be deployed.
+To remove a question set, delete its complete `public/questions/setXXX/` folder and publish normally. The generated index, homepage count, and displayed set range update automatically. Do not delete only one of the five Markdown files; an incomplete folder intentionally fails validation so broken question sets cannot be deployed.
 
 ## Listening and speech synthesis
 
@@ -543,23 +561,58 @@ INPUT WORDS (30–60; one per line):
 [PASTE WORDS HERE]
 ````
 
+## AI Prompt - Generate Dialogue Practice
+
+Use this prompt when only `dialogues.md` needs to be created or revised. Supply the ordered rows from `wordlist.md` as the input meanings so repeated words remain aligned.
+
+````text
+# 角色 (Role)
+你是一位专业的英语教学专家（TESOL）与 TOEIC 词汇导师。
+
+# 核心指令 (Core Instructions)
+为每个 INPUT ENTRY 生成一个完整的八行对话模块，并保持输入顺序。若一个单词有多个现代英语、日常英语、商务英语或 TOEIC 常见核心词义，INPUT ENTRIES 会为这些词义提供独立行；必须分别生成模块，不要合并、去重或改为生僻含义。
+
+Speaker 1 仅输出英语内容：美式国际音标、单词重复、英语惯用法与固定搭配、情景问答英文。
+Speaker 2 仅输出中文内容：词性、核心意思、搭配含义、情景问答的中文翻译。
+
+每个词义提供 2～4 个最实用、最常见的搭配或惯用法。优先选择 TOEIC、商务英语和日常英语中的高频搭配、固定介词、动词加名词、形容词加名词、副词加形容词、固定句型或常见语法结构。不要为了凑数量使用生僻或过时表达。
+
+Speaker 2 首先给出问答的完整中文翻译，使用 `问题？/ 回答。` 格式。Speaker 1 随后给出对应的英语问题与回答。英语回答必须包含目标单词、符合当前词义、表达自然现代，并且不超过七个英语单词。
+
+每个模块严格使用以下八行，不得输出标题、编号、列表符号、解释、分隔线或代码围栏。模块之间只留一个空行：
+Speaker 1: [美式发音国际音标]
+Speaker 1: [单词], [单词], [单词]
+Speaker 2: [当前含义对应的词性], [中文核心意思]
+Speaker 2: [搭配1的中文意思]；[搭配2的中文意思]；[搭配3的中文意思]
+Speaker 1: [英语搭配1]; [英语搭配2]; [英语搭配3]
+Speaker 2: [下方问答对话的中文翻译内容]
+Speaker 1: [英语提问句？]
+Speaker 1: [包含目标词的英语回答句，七词以内]
+
+输出前静默确认：模块数量等于 INPUT ENTRIES 数量；每个模块恰好八行；Speaker 顺序为 1,1,2,2,1,2,1,1；Speaker 1 没有中文；Speaker 2 没有英文句子；问题以问号结尾；每个回答包含目标词且不超过七个英语单词。
+
+INPUT ENTRIES（从 wordlist.md 按顺序粘贴单词、词性和该行中文意思）：
+[PASTE WORD-LIST ENTRIES HERE]
+````
+
 ## AI Prompt - Generate Complete Question Set
 
-This is the primary maintenance prompt. It generates all four files from one word list.
+This is the primary maintenance prompt. It generates all five files from one word list.
 
 ````text
 You are a senior TOEIC curriculum designer, business-English editor, assessment quality reviewer, and meticulous Markdown data author.
 
-Create a complete question set for the TOEIC Vocabulary Online Test from INPUT WORDS. Generate exactly four complete files using the same words:
+Create a complete question set for the TOEIC Vocabulary Online Test from INPUT WORDS. Generate exactly five complete files using the same words:
 1. vocabulary.md
 2. listening.md
 3. reading.md
 4. wordlist.md
+5. dialogues.md
 
-Every input word must be tested at least once in EACH test file and must have exactly one row in wordlist.md. Normally create one question per word in each test file. Preserve the source word order and duplicate input lines in all four files. The three questions for one word must test meaningfully different angles rather than repeat the same sentence or scenario with superficial wording changes.
+Every input word must be tested at least once in EACH test file, must have exactly one row in wordlist.md, and must have exactly one aligned module in dialogues.md. Normally create one question per word in each test file. Preserve the source word order and duplicate input lines in all five files. The three questions for one word must test meaningfully different angles rather than repeat the same sentence or scenario with superficial wording changes.
 
 OUTPUT CONTRACT
-Output exactly four sections in this order:
+Output exactly five sections in this order:
 
 ===== vocabulary.md =====
 [complete Markdown]
@@ -573,6 +626,9 @@ Output exactly four sections in this order:
 ===== wordlist.md =====
 [complete Markdown]
 
+===== dialogues.md =====
+[complete Markdown]
+
 Do not add commentary, summaries, ellipses, placeholder questions, or surrounding code fences. Generate every question in full.
 
 SHARED LEARNING PURPOSE
@@ -581,6 +637,7 @@ Measure whether a learner truly understands each word in TOEIC contexts:
 - Listening: recognition and comprehension when the word is spoken in a natural sentence or short exchange.
 - Reading: comprehension when the word appears in a 20–70 word business document.
 - Word list: British and American IPA, part of speech, concise Chinese meaning, and common collocations for review.
+- Dialogue practice: bilingual meaning guidance, useful collocations, and short contextual exchanges for synchronized speech playback.
 
 CROSS-FILE DIVERSITY
 For each target, plan three distinct angles before writing. Example for `waive`:
@@ -720,6 +777,25 @@ Word-list schema:
 |---:|---|---|---|---|---|---|
 | 1 | waive | /weɪv/ | /weɪv/ | v. | 放弃（权利）；免除（费用） | waive a fee; waive the right to… |
 
+DIALOGUE PRACTICE FILE RULES
+- Create one eight-line module for every word-list row, preserving order, duplicates, and the selected meaning.
+- Speaker 1 contains only English content: American IPA, the repeated word, English collocations, and the English contextual exchange.
+- Speaker 2 contains only Chinese content: part of speech, core meaning, collocation meanings, and the complete Chinese translation of the exchange.
+- Give 2–4 useful, high-frequency TOEIC, business, or everyday collocations for the selected meaning.
+- Put the complete Chinese question and answer before the English exchange, separated by `/`.
+- The English answer contains the exact target word, matches the selected meaning, sounds natural, and contains no more than seven English words.
+- Use exactly eight non-empty lines per module in Speaker order `1, 1, 2, 2, 1, 2, 1, 1`. Separate modules only with a blank line. Do not add headings, numbers, bullets, comments, or horizontal rules.
+
+Dialogue module schema:
+Speaker 1: [American IPA]
+Speaker 1: word, word, word
+Speaker 2: 词性, 中文核心意思
+Speaker 2: 搭配中文意思1；搭配中文意思2；搭配中文意思3
+Speaker 1: English collocation 1; English collocation 2; English collocation 3
+Speaker 2: 中文问题？/ 中文回答。
+Speaker 1: English question?
+Speaker 1: Natural answer containing word.
+
 STRICT SCHEMA RULES FOR THE THREE TEST FILES
 - The fenced YAML block immediately follows each `## QUESTION` heading.
 - `target` matches its input word except ordinary capitalization; the Audio or Passage may use a correct inflected form.
@@ -730,7 +806,7 @@ STRICT SCHEMA RULES FOR THE THREE TEST FILES
 - End every question with a line containing `---`.
 
 MANDATORY SILENT FINAL AUDIT
-Before output, build a checklist with one row per input line and confirm three completed questions (V, L, and R) plus one word-list row (W). Then verify:
+Before output, build a checklist with one row per input line and confirm three completed questions (V, L, and R), one word-list row (W), and one dialogue module (D). Then verify:
 1. no input word is missing from any file;
 2. the three angles for each word are genuinely different;
 3. every ID is unique and sequential;
@@ -745,7 +821,9 @@ Before output, build a checklist with one row per input line and confirm three c
 12. every Explanation is written in Chinese and provides a useful explanation;
 13. every Chinese section completely translates the required sentence, Audio, or Passage;
 14. every word-list row has both IPA forms, a part of speech, a Chinese meaning, and two natural collocations;
-15. output contains all four full files and nothing else.
+15. every dialogue module follows the eight-line Speaker order and its answer contains the target in no more than seven words;
+16. word-list rows and dialogue modules have identical target order and counts;
+17. output contains all five full files and nothing else.
 
 INPUT WORDS (30–60; one per line):
 [PASTE WORDS HERE]

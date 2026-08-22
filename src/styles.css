@@ -112,6 +112,22 @@ p { line-height: 1.65; }
 .word-list-content tbody td:first-child { color: var(--muted); font-weight: 700; text-align: center; }
 .word-list-content tbody td:nth-child(2) { color: var(--ink); font-size: 16px; font-weight: 800; }
 .word-list-content tbody td:nth-child(3), .word-list-content tbody td:nth-child(4) { white-space: nowrap; font-family: 'DM Sans', sans-serif; }
+.dialogue-practice { margin-top: 70px; }
+.dialogue-list { display: grid; gap: 22px; }
+.dialogue-card { padding: 30px; background: var(--paper); border: 1px solid var(--line); box-shadow: 0 8px 30px rgba(23,50,77,.04); }
+.dialogue-card > header { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 20px; }
+.dialogue-card > header > div:first-child { display: grid; grid-template-columns: auto 1fr; align-items: baseline; gap: 4px 14px; }
+.dialogue-card > header span { color: var(--teal); font-size: 11px; font-weight: 800; letter-spacing: .12em; }
+.dialogue-card h3 { margin: 0; }
+.dialogue-card > header p { grid-column: 2; margin: 0; color: var(--muted); font-size: 13px; }
+.dialogue-controls { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
+.dialogue-lines { display: grid; gap: 7px; }
+.dialogue-line { display: grid; grid-template-columns: 92px 1fr; gap: 14px; padding: 11px 14px; border-left: 4px solid transparent; border-radius: 3px; transition: background .2s, border-color .2s, transform .2s; }
+.dialogue-line strong { color: var(--teal); font-size: 12px; }
+.dialogue-line span { font-size: 15px; line-height: 1.55; }
+.dialogue-line.chinese { background: #f5f9f8; }
+.dialogue-line.ipa span { color: var(--muted); font-family: 'DM Sans', sans-serif; }
+.dialogue-line.active { border-left-color: var(--teal); background: #dff5f1; box-shadow: 0 5px 18px rgba(20,144,136,.14); transform: translateX(4px); }
 .recent-section { margin-top: 65px; }
 
 .page-title { margin-bottom: 34px; }
@@ -237,6 +253,13 @@ fieldset > small { display: block; color: var(--muted); margin-top: 8px; }
   .word-list-content table { font-size: 18px; }
   .word-list-content thead th, .word-list-content tbody td { padding: 19px 17px; }
   .word-list-content tbody td:nth-child(2) { font-size: 21px; }
+  .dialogue-practice { margin-top: 100px; }
+  .dialogue-card { padding: 44px; }
+  .dialogue-card > header span { font-size: 15px; }
+  .dialogue-card > header p { font-size: 17px; }
+  .dialogue-line { grid-template-columns: 135px 1fr; padding: 16px 20px; }
+  .dialogue-line strong { font-size: 16px; }
+  .dialogue-line span { font-size: 20px; }
 
   .page-title { margin-bottom: 44px; }
   .page-title h1 { font-size: 72px; margin: 19px 0 16px; }
@@ -297,6 +320,7 @@ fieldset > small { display: block; color: var(--muted); margin-top: 8px; }
   .page { width: min(100% - 28px, 1200px); padding-top: 35px; }.site-header { display: block; }.site-header nav { max-width: 100%; margin-top: 12px; }.site-header nav a { padding: 8px; font-size: 11px; }
   .hero { padding: 34px 25px; min-height: 420px; }.stats-grid { margin: 0 0 45px; }.module-grid, .set-grid, .stats-grid { grid-template-columns: 1fr; }.stat-card { border-right: 0; border-bottom: 1px solid var(--line); }
   .set-card { min-height: 230px; padding: 24px; }.selected-set { align-items: flex-start; flex-direction: column; }
+  .dialogue-card { padding: 22px 16px; }.dialogue-card > header { align-items: flex-start; flex-direction: column; }.dialogue-controls { justify-content: flex-start; }.dialogue-line { grid-template-columns: 76px 1fr; gap: 8px; padding: 10px; }
   .progress-wrap { padding: 15px 16px 0; }.progress-wrap .progress-track { margin: 11px -16px 0; }.progress-count { gap: 7px; }.progress-count strong { font-size: 27px; }.progress-percent { font-size: 11px; }
   .segmented.four { grid-template-columns: repeat(2, 1fr); }.segmented.four span { border-bottom: 1px solid #bdcbcf; }.form-grid, .mode-grid { grid-template-columns: 1fr; }.setup-card, .surface { padding: 22px; }
   .page-title.split, .section-heading { align-items: flex-start; flex-direction: column; }.test-actions { flex-wrap: wrap; }.keyboard-hint { width: 100%; order: 3; }.question-card { padding: 23px 18px; }

@@ -2,7 +2,7 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 
 const questionFiles = ['vocabulary.md', 'listening.md', 'reading.md']
-const requiredFiles = [...questionFiles, 'wordlist.md']
+const requiredFiles = [...questionFiles, 'wordlist.md', 'dialogues.md']
 const questionsDir = resolve(readArgument('--questions-dir') ?? 'public/questions')
 const indexPath = resolve(questionsDir, 'index.json')
 
@@ -66,6 +66,7 @@ function generateIndex() {
       listening: `${id}/listening.md`,
       reading: `${id}/reading.md`,
       wordList: `${id}/wordlist.md`,
+      dialogues: `${id}/dialogues.md`,
     }
   })
 
