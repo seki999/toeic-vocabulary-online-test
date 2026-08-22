@@ -97,7 +97,21 @@ p { line-height: 1.65; }
 .set-count small { display: block; color: var(--muted); font: 600 11px 'DM Sans'; letter-spacing: .08em; text-transform: uppercase; }
 .set-card h3 { margin: 25px 0 8px; }
 .set-card p { grid-column: 1 / -1; color: var(--muted); font-size: 14px; margin: 0 0 28px; }
-.set-card > strong { grid-column: 1 / -1; align-self: end; color: var(--teal); font-size: 13px; margin-top: auto; }
+.set-actions { grid-column: 1 / -1; align-self: end; display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: auto; }
+.set-actions a { color: var(--teal); font-size: 13px; font-weight: 800; }
+.set-actions a:last-child { color: var(--navy); }
+.word-list-nav { display: flex; flex-wrap: wrap; gap: 12px; }
+.word-list-surface { padding: 0; overflow: hidden; }
+.word-list-content { overflow-x: auto; }
+.word-list-content > h1 { display: none; }
+.word-list-content > p { margin: 28px 34px; }
+.word-list-content table { width: 100%; min-width: 1080px; border-collapse: collapse; font-size: 14px; line-height: 1.55; }
+.word-list-content thead th { position: sticky; top: 0; z-index: 1; padding: 15px 13px; color: #fff; background: var(--navy); text-align: left; white-space: nowrap; }
+.word-list-content tbody td { padding: 14px 13px; border-top: 1px solid var(--line); vertical-align: top; }
+.word-list-content tbody tr:nth-child(even) { background: #f5f9f8; }
+.word-list-content tbody td:first-child { color: var(--muted); font-weight: 700; text-align: center; }
+.word-list-content tbody td:nth-child(2) { color: var(--ink); font-size: 16px; font-weight: 800; }
+.word-list-content tbody td:nth-child(3), .word-list-content tbody td:nth-child(4) { white-space: nowrap; font-family: 'DM Sans', sans-serif; }
 .recent-section { margin-top: 65px; }
 
 .page-title { margin-bottom: 34px; }
@@ -218,7 +232,11 @@ fieldset > small { display: block; color: var(--muted); margin-top: 8px; }
   .set-count small { font-size: 14px; }
   .set-card h3 { margin-top: 34px; }
   .set-card p { font-size: 19px; }
-  .set-card > strong { font-size: 17px; }
+  .set-actions a { font-size: 17px; }
+  .word-list-content > p { margin: 38px 60px; }
+  .word-list-content table { font-size: 18px; }
+  .word-list-content thead th, .word-list-content tbody td { padding: 19px 17px; }
+  .word-list-content tbody td:nth-child(2) { font-size: 21px; }
 
   .page-title { margin-bottom: 44px; }
   .page-title h1 { font-size: 72px; margin: 19px 0 16px; }

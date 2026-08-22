@@ -18,6 +18,16 @@ describe('every indexed question set', () => {
     expect(index.sets.map((set) => set.id).sort()).toEqual(directoryIds.sort())
   })
   for (const set of index.sets) {
+    it(`${set.id}/wordlist contains the required learning columns`, () => {
+      const path = resolve(questionsPath, set.wordList)
+      const markdown = readFileSync(path, 'utf8')
+      expect(markdown).toContain('| No. | Word | British IPA | American IPA | Part of speech | 汉语意思 | 惯用型・固定搭配 |')
+      const rows = markdown.split(/\r?\n/).filter((line) => /^\|\s*\d+\s*\|/.test(line))
+      expect(rows.length).toBeGreaterThan(0)
+      expect(rows.every((row) => (row.match(/\|/g) ?? []).length === 8)).toBe(true)
+      expect(rows.every((row) => /\/[^/]+\/\s*\|\s*\/[^/]+\//.test(row))).toBe(true)
+      expect(rows.every((row) => /[\u3400-\u9fff]/.test(row))).toBe(true)
+    })
     for (const type of ['vocabulary', 'listening', 'reading'] as QuestionType[]) {
       it(`${set.id}/${type} matches its index entry`, () => {
         const relativePath = set[type]

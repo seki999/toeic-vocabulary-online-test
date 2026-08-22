@@ -1,7 +1,8 @@
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 
-const requiredFiles = ['vocabulary.md', 'listening.md', 'reading.md']
+const questionFiles = ['vocabulary.md', 'listening.md', 'reading.md']
+const requiredFiles = [...questionFiles, 'wordlist.md']
 const questionsDir = resolve(readArgument('--questions-dir') ?? 'public/questions')
 const indexPath = resolve(questionsDir, 'index.json')
 
@@ -48,10 +49,10 @@ function generateIndex() {
       throw new Error(`${id} is incomplete. Missing: ${missingFiles.join(', ')}`)
     }
 
-    const counts = Object.fromEntries(requiredFiles.map((file) => [file, countQuestions(resolve(questionsDir, id, file))]))
+    const counts = Object.fromEntries(questionFiles.map((file) => [file, countQuestions(resolve(questionsDir, id, file))]))
     const distinctCounts = new Set(Object.values(counts))
     if (distinctCounts.has(0) || distinctCounts.size !== 1) {
-      throw new Error(`${id} must contain the same non-zero number of questions in all three files. Found: ${requiredFiles.map((file) => `${file}=${counts[file]}`).join(', ')}`)
+      throw new Error(`${id} must contain the same non-zero number of questions in all three test files. Found: ${questionFiles.map((file) => `${file}=${counts[file]}`).join(', ')}`)
     }
 
     const wordCount = counts['vocabulary.md']
@@ -64,6 +65,7 @@ function generateIndex() {
       vocabulary: `${id}/vocabulary.md`,
       listening: `${id}/listening.md`,
       reading: `${id}/reading.md`,
+      wordList: `${id}/wordlist.md`,
     }
   })
 

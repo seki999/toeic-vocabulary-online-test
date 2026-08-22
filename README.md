@@ -71,12 +71,13 @@ public/
     └── setXXX/
         ├── vocabulary.md
         ├── listening.md
-        └── reading.md
+        ├── reading.md
+        └── wordlist.md
 ```
 
 `scripts/generate-question-index.mjs` discovers every Markdown question-set folder and regenerates `index.json`. The generator runs automatically before `npm run dev`, `npm run test`, `npm run test:watch`, and `npm run build`, so a new set never requires a Vue, TypeScript, workflow, or manual index change.
 
-Folder IDs must be unique and use only letters, numbers, underscores, or hyphens. Each folder must contain all three exactly named files, and the three files must contain the same non-zero number of `## QUESTION` entries. A `set006` folder is automatically displayed as `TOEIC Vocabulary Set 006`.
+Folder IDs must be unique and use only letters, numbers, underscores, or hyphens. Each folder must contain all four exactly named files. The three test files must contain the same non-zero number of `## QUESTION` entries; `wordlist.md` may contain additional repeated senses or reference-only words. A `set006` folder is automatically displayed as `TOEIC Vocabulary Set 006`.
 
 ## Markdown Schema
 
@@ -190,12 +191,24 @@ Invalid answer: E
 Expected: A | B | C | D
 ```
 
+### Word-list schema
+
+`wordlist.md` is a reference page rather than a test file. It begins with one H1 title and uses one Markdown table with these exact columns:
+
+```markdown
+| No. | Word | British IPA | American IPA | Part of speech | 汉语意思 | 惯用型・固定搭配 |
+|---:|---|---|---|---|---|---|
+| 1 | waive | /weɪv/ | /weɪv/ | v. | 放弃（权利）；免除（费用） | waive a fee; waive the right to… |
+```
+
+Preserve the source order and repeated input lines. For a repeated word, use a different common part of speech, meaning, or usage when justified. Put both IPA forms between slashes, use concise standard part-of-speech labels, write the definition in Chinese, and give two natural high-frequency collocations or fixed patterns. Do not invent a pronunciation difference when British and American IPA are the same.
+
 ## Add a new Question Set
 
-1. Prepare 30–50 target words.
+1. Prepare 30–60 target words.
 2. Copy the complete-set prompt below and append the words where indicated.
 3. Create one new folder such as `public/questions/set006/`.
-4. Save the three returned Markdown documents in that folder as `vocabulary.md`, `listening.md`, and `reading.md`. Do not edit `index.json` or application code.
+4. Save the four returned Markdown documents in that folder as `vocabulary.md`, `listening.md`, `reading.md`, and `wordlist.md`. Do not edit `index.json` or application code.
 5. Run `npm run test` and `npm run build`. The index is generated automatically; fix every reported content error before publishing.
 6. Inspect at least several questions from each file for natural English, balanced distractors, and answer correctness. Structural validation cannot guarantee linguistic quality.
 7. Publish:
@@ -206,7 +219,7 @@ git commit -m "Add TOEIC vocabulary set XXX"
 git push
 ```
 
-To remove a question set, delete its complete `public/questions/setXXX/` folder and publish normally. The generated index, homepage count, and displayed set range update automatically. Do not delete only one of the three Markdown files; an incomplete folder intentionally fails validation so broken question sets cannot be deployed.
+To remove a question set, delete its complete `public/questions/setXXX/` folder and publish normally. The generated index, homepage count, and displayed set range update automatically. Do not delete only one of the four Markdown files; an incomplete folder intentionally fails validation so broken question sets cannot be deployed.
 
 ## Listening and speech synthesis
 
@@ -335,7 +348,7 @@ SCHEMA RULES
 FINAL SELF-CHECK BEFORE OUTPUT
 Confirm silently that every input word appears as target at least once; all IDs are unique; all questions have four options; every Answer belongs to A–D and points to the intended option; distractors share plausible grammar and context; no correct answer is exposed by length or grammar; no question is merely a translation test; English is natural; and the output contains only valid Markdown.
 
-INPUT WORDS (30–50; one per line):
+INPUT WORDS (30–60; one per line):
 [PASTE WORDS HERE]
 ````
 
@@ -414,7 +427,7 @@ SCHEMA RULES
 FINAL SELF-CHECK BEFORE OUTPUT
 Confirm silently that every input word is targeted; all IDs are unique; every Audio contains the target naturally; dialogue turns are coherent; Audio is short and speech-friendly; each Question tests contextual listening without naming the target directly; every question has four balanced options; every Answer is valid and correct; answer positions vary; and output contains only valid Markdown.
 
-INPUT WORDS (30–50; one per line):
+INPUT WORDS (30–60; one per line):
 [PASTE WORDS HERE]
 ````
 
@@ -493,26 +506,60 @@ SCHEMA RULES
 FINAL SELF-CHECK BEFORE OUTPUT
 Confirm silently that every input word is targeted; IDs are unique; every passage is 20–70 words, natural, self-contained, and contains its target; document types vary; questions test real comprehension; all distractors are plausible and balanced; every answer letter is valid and maps to the intended option; answer positions vary; and output contains only valid Markdown.
 
-INPUT WORDS (30–50; one per line):
+INPUT WORDS (30–60; one per line):
+[PASTE WORDS HERE]
+````
+
+## AI Prompt - Generate Word List
+
+Use this prompt when only `wordlist.md` needs to be created or revised.
+
+````text
+You are a senior English lexicographer, TOEIC vocabulary editor, Chinese-language learning-content writer, and meticulous Markdown data author.
+
+Create one complete file named wordlist.md for the TOEIC Vocabulary Online Test project. Preserve every INPUT WORD line in its original order, including duplicates. Output only the complete Markdown file—no commentary and no surrounding code fence.
+
+Begin with:
+# TOEIC Vocabulary Set [number] — Word List
+
+Then create exactly this Markdown table:
+| No. | Word | British IPA | American IPA | Part of speech | 汉语意思 | 惯用型・固定搭配 |
+|---:|---|---|---|---|---|---|
+
+CONTENT RULES
+- Create exactly one numbered row for every input line. Never deduplicate, reorder, or omit a word.
+- For repeated words, select a different common TOEIC-relevant meaning, part of speech, or conventional usage when justified. Do not force an obscure sense merely to make rows different.
+- British IPA and American IPA must both be complete, standard modern pronunciations enclosed in `/.../`. Show genuine regional differences where they exist; otherwise repeat the same IPA. Never guess or invent a difference.
+- Part of speech uses a concise label such as `n.`, `v.`, `adj.`, or `adv.`. Add a brief usage qualifier only when it materially helps.
+- 汉语意思 is concise, accurate, and specific to that row's selected sense.
+- 惯用型・固定搭配 contains two natural, high-frequency collocations or fixed patterns separated by a semicolon. Prefer workplace, business, travel, customer-service, and general TOEIC usage.
+- Keep each row on one physical Markdown line. Do not place a pipe character inside a cell.
+- Do not add empty cells, invented expressions, rare specialist senses, example paragraphs, quizzes, or extra tables.
+
+FINAL SILENT AUDIT
+Verify that the row count equals the number of input lines; numbering is sequential; repeated words remain present; every row has exactly seven data cells; both IPA fields are enclosed in slashes; every Chinese meaning matches the selected sense; and every collocation is natural contemporary English.
+
+INPUT WORDS (30–60; one per line):
 [PASTE WORDS HERE]
 ````
 
 ## AI Prompt - Generate Complete Question Set
 
-This is the primary maintenance prompt. It generates all three files from one word list.
+This is the primary maintenance prompt. It generates all four files from one word list.
 
 ````text
 You are a senior TOEIC curriculum designer, business-English editor, assessment quality reviewer, and meticulous Markdown data author.
 
-Create a complete question set for the TOEIC Vocabulary Online Test from INPUT WORDS. Generate exactly three complete files using the same words:
+Create a complete question set for the TOEIC Vocabulary Online Test from INPUT WORDS. Generate exactly four complete files using the same words:
 1. vocabulary.md
 2. listening.md
 3. reading.md
+4. wordlist.md
 
-Every input word must be tested at least once in EACH file. Normally create one question per word in each file. Preserve the source word order within each file. The three questions for one word must test meaningfully different angles rather than repeat the same sentence or scenario with superficial wording changes.
+Every input word must be tested at least once in EACH test file and must have exactly one row in wordlist.md. Normally create one question per word in each test file. Preserve the source word order and duplicate input lines in all four files. The three questions for one word must test meaningfully different angles rather than repeat the same sentence or scenario with superficial wording changes.
 
 OUTPUT CONTRACT
-Output exactly three sections in this order:
+Output exactly four sections in this order:
 
 ===== vocabulary.md =====
 [complete Markdown]
@@ -523,6 +570,9 @@ Output exactly three sections in this order:
 ===== reading.md =====
 [complete Markdown]
 
+===== wordlist.md =====
+[complete Markdown]
+
 Do not add commentary, summaries, ellipses, placeholder questions, or surrounding code fences. Generate every question in full.
 
 SHARED LEARNING PURPOSE
@@ -530,13 +580,14 @@ Measure whether a learner truly understands each word in TOEIC contexts:
 - Vocabulary: collocation, conventional usage, alternate meaning, part of speech, or contextual choice.
 - Listening: recognition and comprehension when the word is spoken in a natural sentence or short exchange.
 - Reading: comprehension when the word appears in a 20–70 word business document.
+- Word list: British and American IPA, part of speech, concise Chinese meaning, and common collocations for review.
 
 CROSS-FILE DIVERSITY
 For each target, plan three distinct angles before writing. Example for `waive`:
 - Vocabulary: choose the natural collocation `waive a fee`.
 - Listening: understand that a hotel manager removed a cancellation charge.
 - Reading: interpret an invoice notice where a shipping fee will not appear.
-Do not test the identical fact, collocation, setting, and inference in all three files. Reusing the target word is required; reusing an entire stem, passage, dialogue, answer set, or explanation is prohibited.
+Do not test the identical fact, collocation, setting, and inference in all three test files. Reusing the target word is required; reusing an entire stem, passage, dialogue, answer set, or explanation is prohibited.
 
 GENERAL QUALITY RULES
 - Use natural contemporary English in office, meeting, HR, recruitment, travel, hotel, airport, shipping, sales, bank, customer service, invoice, contract, schedule, conference, manufacturing, purchasing, or retail settings.
@@ -654,7 +705,22 @@ D. [option]
 [阅读短文翻译：完整的 Passage 汉语翻译]
 ---
 
-STRICT SCHEMA RULES FOR ALL FILES
+WORD LIST FILE RULES
+- Begin with `# TOEIC Vocabulary Set [number] — Word List`.
+- Follow it with one Markdown table using exactly these columns: `No.`, `Word`, `British IPA`, `American IPA`, `Part of speech`, `汉语意思`, and `惯用型・固定搭配`.
+- Create exactly one sequentially numbered row for every input line. Preserve order and duplicates.
+- For a repeated word, use a different common meaning, part of speech, or conventional usage when justified; never force an obscure sense.
+- Put both standard modern IPA forms between slashes. Show real British/American differences, but repeat the IPA when pronunciation is the same.
+- Use concise part-of-speech labels and an accurate Chinese meaning specific to the row.
+- Give two natural high-frequency collocations or fixed patterns separated by a semicolon.
+- Keep every row on one physical Markdown line and do not put a pipe character inside a cell.
+
+Word-list schema:
+| No. | Word | British IPA | American IPA | Part of speech | 汉语意思 | 惯用型・固定搭配 |
+|---:|---|---|---|---|---|---|
+| 1 | waive | /weɪv/ | /weɪv/ | v. | 放弃（权利）；免除（费用） | waive a fee; waive the right to… |
+
+STRICT SCHEMA RULES FOR THE THREE TEST FILES
 - The fenced YAML block immediately follows each `## QUESTION` heading.
 - `target` matches its input word except ordinary capitalization; the Audio or Passage may use a correct inflected form.
 - Use the exact H3 section names and order shown. `Chinese` is mandatory in Vocabulary, Listening, and Reading.
@@ -664,7 +730,7 @@ STRICT SCHEMA RULES FOR ALL FILES
 - End every question with a line containing `---`.
 
 MANDATORY SILENT FINAL AUDIT
-Before output, build a checklist with one row per input word and confirm three completed questions: V, L, and R. Then verify:
+Before output, build a checklist with one row per input line and confirm three completed questions (V, L, and R) plus one word-list row (W). Then verify:
 1. no input word is missing from any file;
 2. the three angles for each word are genuinely different;
 3. every ID is unique and sequential;
@@ -678,9 +744,10 @@ Before output, build a checklist with one row per input word and confirm three c
 11. grammar, collocation, and business logic are natural;
 12. every Explanation is written in Chinese and provides a useful explanation;
 13. every Chinese section completely translates the required sentence, Audio, or Passage;
-14. output contains all three full files and nothing else.
+14. every word-list row has both IPA forms, a part of speech, a Chinese meaning, and two natural collocations;
+15. output contains all four full files and nothing else.
 
-INPUT WORDS (30–50; one per line):
+INPUT WORDS (30–60; one per line):
 [PASTE WORDS HERE]
 ````
 

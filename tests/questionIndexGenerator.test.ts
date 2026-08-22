@@ -28,11 +28,12 @@ afterEach(() => {
 })
 
 describe('question index generator', () => {
-  it('discovers a new folder from its three Markdown files', () => {
+  it('discovers a new folder from its four Markdown files', () => {
     const { questionsPath, setPath } = createTemporaryQuestionsDirectory()
     for (const file of ['vocabulary.md', 'listening.md', 'reading.md']) {
       createQuestionFile(resolve(setPath, file), 2)
     }
+    writeFileSync(resolve(setPath, 'wordlist.md'), '| No. | Word | British IPA | American IPA | Part of speech | 汉语意思 | 惯用型・固定搭配 |\n', 'utf8')
 
     execFileSync(process.execPath, [generatorPath, '--questions-dir', questionsPath])
 
@@ -45,6 +46,7 @@ describe('question index generator', () => {
       vocabulary: 'set999/vocabulary.md',
       listening: 'set999/listening.md',
       reading: 'set999/reading.md',
+      wordList: 'set999/wordlist.md',
     }])
   })
 
@@ -52,9 +54,10 @@ describe('question index generator', () => {
     const { questionsPath, setPath } = createTemporaryQuestionsDirectory()
     createQuestionFile(resolve(setPath, 'vocabulary.md'), 1)
     createQuestionFile(resolve(setPath, 'listening.md'), 1)
+    createQuestionFile(resolve(setPath, 'reading.md'), 1)
 
     expect(() => execFileSync(process.execPath, [generatorPath, '--questions-dir', questionsPath], { stdio: 'pipe' }))
-      .toThrow(/set999 is incomplete\. Missing: reading\.md/)
+      .toThrow(/set999 is incomplete\. Missing: wordlist\.md/)
   })
 
   it('removes a deleted question-set folder from the generated index', () => {
@@ -62,6 +65,7 @@ describe('question index generator', () => {
     for (const file of ['vocabulary.md', 'listening.md', 'reading.md']) {
       createQuestionFile(resolve(setPath, file), 1)
     }
+    writeFileSync(resolve(setPath, 'wordlist.md'), '# Word List\n', 'utf8')
     execFileSync(process.execPath, [generatorPath, '--questions-dir', questionsPath])
 
     rmSync(setPath, { recursive: true })

@@ -19,6 +19,10 @@ export async function loadQuestionIndex(): Promise<QuestionIndex> {
   return data as QuestionIndex
 }
 
+export async function loadWordList(set: QuestionSetIndex): Promise<string> {
+  return fetchText(assetUrl(set.wordList))
+}
+
 export async function loadQuestions(set: QuestionSetIndex, testType: TestType): Promise<Question[]> {
   const entries = testType === 'mixed'
     ? (['vocabulary', 'listening', 'reading'] as const)

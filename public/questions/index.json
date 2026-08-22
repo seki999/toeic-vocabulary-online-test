@@ -2,49 +2,14 @@
   "schemaVersion": 1,
   "sets": [
     {
-      "id": "set005",
-      "name": "TOEIC Vocabulary Set 005",
-      "description": "Business, office, and workplace vocabulary",
-      "wordCount": 49,
-      "vocabulary": "set005/vocabulary.md",
-      "listening": "set005/listening.md",
-      "reading": "set005/reading.md"
-    },
-    {
-      "id": "set004",
-      "name": "TOEIC Vocabulary Set 004",
-      "description": "45 source entries covering transport, weather, emergencies, communication, hospitality, and workplace operations.",
-      "wordCount": 45,
-      "vocabulary": "set004/vocabulary.md",
-      "listening": "set004/listening.md",
-      "reading": "set004/reading.md"
-    },
-    {
-      "id": "set003",
-      "name": "TOEIC Vocabulary Set 003",
-      "description": "53 source entries covering workplace policy, transportation, vehicles, safety, and business operations.",
-      "wordCount": 53,
-      "vocabulary": "set003/vocabulary.md",
-      "listening": "set003/listening.md",
-      "reading": "set003/reading.md"
-    },
-    {
-      "id": "set002",
-      "name": "TOEIC Vocabulary Set 002",
-      "description": "52 source entries covering business, technology, markets, manufacturing, and health contexts.",
-      "wordCount": 52,
-      "vocabulary": "set002/vocabulary.md",
-      "listening": "set002/listening.md",
-      "reading": "set002/reading.md"
-    },
-    {
       "id": "set001",
       "name": "TOEIC Vocabulary Set 001",
       "description": "49 source entries with repeated words tested through distinct meanings, usages, and business contexts.",
       "wordCount": 49,
       "vocabulary": "set001/vocabulary.md",
       "listening": "set001/listening.md",
-      "reading": "set001/reading.md"
+      "reading": "set001/reading.md",
+      "wordList": "set001/wordlist.md"
     }
   ]
 }

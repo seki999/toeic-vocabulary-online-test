@@ -54,13 +54,16 @@ onMounted(async () => {
     <section id="question-sets" class="section-heading"><div><span class="kicker">Step 1 · Choose a question set</span><h2>{{ questionSetRange }}</h2></div><span v-if="index">{{ index.sets.length }} question set{{ index.sets.length === 1 ? '' : 's' }} available</span></section>
     <p v-if="error" class="notice error">{{ error }}</p>
     <div class="set-grid">
-      <RouterLink v-for="set in questionSets" :key="set.id" class="set-card" :to="{ path: '/test/setup', query: { set: set.id } }">
+      <article v-for="set in questionSets" :key="set.id" class="set-card">
         <span class="set-number">SET {{ set.id.slice(-3) }}</span>
         <span class="set-count">{{ set.wordCount }}<small>words</small></span>
         <h3>{{ set.name }}</h3>
         <p>{{ set.description }}</p>
-        <strong>Choose this set <span>→</span></strong>
-      </RouterLink>
+        <div class="set-actions">
+          <RouterLink :to="{ path: '/test/setup', query: { set: set.id } }">Choose this set <span>→</span></RouterLink>
+          <RouterLink :to="{ path: '/word-list', query: { set: set.id } }">Word list <span>→</span></RouterLink>
+        </div>
+      </article>
     </div>
 
     <section v-if="state.history.length" class="recent-section">

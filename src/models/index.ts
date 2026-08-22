@@ -46,6 +46,7 @@ export interface QuestionSetIndex {
   vocabulary: string
   listening: string
   reading: string
+  wordList: string
 }
 
 export interface QuestionIndex {

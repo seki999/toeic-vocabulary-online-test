@@ -7,6 +7,7 @@ import HistoryView from '@/views/HistoryView.vue'
 import WrongAnswersView from '@/views/WrongAnswersView.vue'
 import WeakWordsView from '@/views/WeakWordsView.vue'
 import SettingsView from '@/views/SettingsView.vue'
+import WordListView from '@/views/WordListView.vue'
 
 export default createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -19,6 +20,7 @@ export default createRouter({
     { path: '/wrong-answers', component: WrongAnswersView },
     { path: '/weak-words', component: WeakWordsView },
     { path: '/settings', component: SettingsView },
+    { path: '/word-list', component: WordListView },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],
   scrollBehavior: (to) => to.hash ? ({ el: to.hash, top: 110 }) : ({ top: 0 }),
