@@ -135,6 +135,8 @@ B
 ### Chinese
 听力原文翻译：说话人1：我们仍然需要支付取消费用吗？
 说话人2：不需要。经理同意免除这项费用。
+听力问句翻译：经理同意做什么？
+正确答案翻译：B. 免除取消费用
 ---
 ````
 
@@ -425,6 +427,8 @@ D. [option]
 [用中文说明听力证据，并简要讲解目标词在原文中的意思或用法。]
 ### Chinese
 [听力原文翻译：完整翻译 Audio；对话使用“说话人1：”和“说话人2：”。]
+[听力问句翻译：完整翻译 Question。]
+[正确答案翻译：先写 Answer 字母和英文句点，再完整翻译该字母对应的正确选项。]
 ---
 
 For a single sentence, use `format: sentence` and write one natural sentence under Audio without speaker labels.
@@ -438,7 +442,7 @@ SCHEMA RULES
 - Options must be exactly A.–D.; Answer contains one uppercase option letter only.
 - Do not add Transcript: the Audio section itself is the transcript stored by the application.
 - Explanation 必须使用中文讲解。
-- Chinese 必须完整翻译 Audio，不得只翻译包含目标词的一句。
+- Chinese 必须依次包含 `听力原文翻译：`、`听力问句翻译：`、`正确答案翻译：`。第一项完整翻译 Audio，第二项完整翻译 Question，第三项使用 `A. 中文` 格式翻译 Answer 指向的正确选项；不得翻译错误选项。
 - Do not use Markdown emphasis around the target word.
 - End every question with ---.
 
@@ -697,7 +701,7 @@ LISTENING FILE RULES
 - Place the target naturally in Audio. Avoid placing it in Question.
 - Ask about event, intention, reason, action, condition, or next step; do not ask “What does X mean?”
 - Keep Audio speech-friendly: no URLs, Markdown emphasis, phonetic symbols, dense figures, or unexplained abbreviations.
-- `### Chinese` begins with `听力原文翻译：` and completely translates every line of Audio. Dialogue labels become `说话人1：` and `说话人2：`.
+- `### Chinese` contains exactly three labeled parts in order: `听力原文翻译：` completely translates every line of Audio (dialogue labels become `说话人1：` and `说话人2：`); `听力问句翻译：` completely translates Question; `正确答案翻译：` begins with the Answer letter plus an English period and translates only the correct option.
 - Use IDs L001, L002, ... in source word order.
 
 Listening dialogue schema:
@@ -723,6 +727,8 @@ D. [option]
 [用中文说明听力证据以及目标词在原文中的意思或用法]
 ### Chinese
 [听力原文翻译：完整的 Audio 汉语翻译]
+[听力问句翻译：完整的 Question 汉语翻译]
+[正确答案翻译：Answer 字母. 该正确选项的完整汉语翻译]
 ---
 
 For one sentence, set `format: sentence` and omit speaker labels.
@@ -819,7 +825,7 @@ Before output, build a checklist with one row per input line and confirm three c
 10. every reading passage is 20–70 words;
 11. grammar, collocation, and business logic are natural;
 12. every Explanation is written in Chinese and provides a useful explanation;
-13. every Chinese section completely translates the required sentence, Audio, or Passage;
+13. every Chinese section completely translates the required sentence, Audio, or Passage; every listening Chinese section also translates Question and the correct option with its actual Answer letter;
 14. every word-list row has both IPA forms, a part of speech, a Chinese meaning, and two natural collocations;
 15. every dialogue module follows the eight-line Speaker order and its answer contains the target in no more than seven words;
 16. word-list rows and dialogue modules have identical target order and counts;

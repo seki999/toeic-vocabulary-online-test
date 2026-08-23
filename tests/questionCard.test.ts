@@ -9,7 +9,7 @@ const question: ListeningQuestion = {
   question: 'What will the manager do?',
   options: [{ id: 'A', text: 'Remove the fee' }, { id: 'B', text: 'Add a fee' }, { id: 'C', text: 'Delay payment' }, { id: 'D', text: 'Close the account' }],
   answer: 'A', explanation: '经理取消了付款要求；waive 在这里表示“免除”。',
-  chinese: '听力原文翻译：说话人1：需要付费吗？\n说话人2：不需要，经理会免除这项费用。',
+  chinese: '听力原文翻译：说话人1：需要付费吗？\n说话人2：不需要，经理会免除这项费用。\n听力问句翻译：经理会怎么做？\n正确答案翻译：A. 免除这项费用',
 }
 
 describe('QuestionCard Chinese learning content', () => {
@@ -19,13 +19,16 @@ describe('QuestionCard Chinese learning content', () => {
     expect(wrapper.text()).toContain('Speaker 1: Is there a fee?')
     expect(wrapper.text()).toContain('中文翻译')
     expect(wrapper.text()).toContain('说话人1：需要付费吗？')
+    expect(wrapper.text()).not.toContain('正确答案翻译')
   })
 
   it('labels the Chinese explanation and full translation after answering', () => {
     const wrapper = shallowMount(QuestionCard, { props: { question, selected: 'A', reveal: true, locked: true } })
     expect(wrapper.text()).toContain('中文讲解')
     expect(wrapper.text()).toContain('经理取消了付款要求')
-    expect(wrapper.text()).toContain('听力原文翻译')
+    expect(wrapper.text()).toContain('听力内容翻译')
     expect(wrapper.text()).toContain('说话人2：不需要')
+    expect(wrapper.text()).toContain('听力问句翻译：经理会怎么做？')
+    expect(wrapper.text()).toContain('正确答案翻译：A. 免除这项费用')
   })
 })

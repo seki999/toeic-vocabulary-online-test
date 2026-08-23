@@ -22,9 +22,15 @@ watch(() => props.question.id, () => {
 const selectedText = computed(() => props.question.options.find((option) => option.id === props.selected)?.text)
 const answerText = computed(() => props.question.options.find((option) => option.id === props.question.answer)?.text)
 const chineseText = computed(() => props.question.chinese?.replace(/^(英语句子意思|听力原文翻译|阅读短文翻译)：\s*/, '') ?? '')
+const transcriptChineseText = computed(() => {
+  const chinese = props.question.chinese ?? ''
+  const questionTranslation = chinese.indexOf('\n听力问句翻译：')
+  const transcript = questionTranslation === -1 ? chinese : chinese.slice(0, questionTranslation)
+  return transcript.replace(/^听力原文翻译：\s*/, '')
+})
 const translationLabel = computed(() => ({
   vocabulary: '英语句子意思',
-  listening: '听力原文翻译',
+  listening: '听力内容翻译',
   reading: '阅读短文翻译',
 })[props.question.type])
 
@@ -48,7 +54,7 @@ function showTranscript(): void {
         <button v-if="!transcriptVisible" type="button" class="text-button" @click="showTranscript">Show Transcript</button>
         <div v-else class="source-text">
           <span>Transcript</span><p>{{ question.audioText }}</p>
-          <div class="source-translation"><span>中文翻译</span><p>{{ chineseText }}</p></div>
+          <div class="source-translation"><span>中文翻译</span><p>{{ transcriptChineseText }}</p></div>
         </div>
       </div>
     </template>

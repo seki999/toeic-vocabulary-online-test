@@ -11,6 +11,7 @@ describe('every indexed question set', () => {
   const questionsPath = resolve(process.cwd(), 'public/questions')
   const indexPath = resolve(questionsPath, 'index.json')
   const index = JSON.parse(readFileSync(indexPath, 'utf8')) as QuestionIndex
+  const enhancedListeningTranslationSets = new Set(['set001', 'set002'])
   it('contains every Markdown question-set directory', () => {
     const directoryIds = readdirSync(questionsPath, { withFileTypes: true })
       .filter((entry) => entry.isDirectory())
@@ -47,6 +48,12 @@ describe('every indexed question set', () => {
         expect(questions.every((question) => /[\u3400-\u9fff]/.test(question.chinese ?? ''))).toBe(true)
         const prefix = type === 'vocabulary' ? '英语句子意思：' : type === 'listening' ? '听力原文翻译：' : '阅读短文翻译：'
         expect(questions.every((question) => question.chinese?.startsWith(prefix))).toBe(true)
+        if (type === 'listening' && enhancedListeningTranslationSets.has(set.id)) {
+          for (const question of questions) {
+            expect(question.chinese, `${set.id}:${question.sourceId}:question translation`).toMatch(/\n听力问句翻译：[^\n]*[\u3400-\u9fff]/)
+            expect(question.chinese, `${set.id}:${question.sourceId}:answer translation`).toMatch(new RegExp(`\\n正确答案翻译：${question.answer}\\. [^\\n]*[\\u3400-\\u9fff]`))
+          }
+        }
       })
     }
   }
