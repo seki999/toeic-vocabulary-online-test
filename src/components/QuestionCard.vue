@@ -31,7 +31,7 @@ const transcriptChineseText = computed(() => {
 const translationLabel = computed(() => ({
   vocabulary: '英语句子意思',
   listening: '听力内容翻译',
-  reading: '阅读短文翻译',
+  reading: '阅读内容翻译',
 })[props.question.type])
 
 function showTranscript(): void {

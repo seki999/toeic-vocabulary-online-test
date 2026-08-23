@@ -168,6 +168,12 @@ B
 阅读短文翻译：通知
 
 由于天气恶劣，明天的员工培训已推迟到星期五。无法参加的员工应联系人力资源部。
+阅读问句翻译：培训将在什么时候举行？
+选项翻译：
+A. 星期一
+B. 星期三
+C. 星期五
+D. 下周
 ---
 ````
 
@@ -510,6 +516,12 @@ D. [option]
 [用一至两句简洁中文说明短文证据，并讲解目标词在短文中的意思或用法。]
 ### Chinese
 [阅读短文翻译：完整翻译 Passage，包括自然的文档标题。]
+[阅读问句翻译：完整翻译 Question。]
+选项翻译：
+A. [选项 A 的完整汉语翻译]
+B. [选项 B 的完整汉语翻译]
+C. [选项 C 的完整汉语翻译]
+D. [选项 D 的完整汉语翻译]
 ---
 
 SCHEMA RULES
@@ -519,7 +531,7 @@ SCHEMA RULES
 - category is a concise document type such as email, memo, notice, advertisement, message, announcement, schedule, office communication, customer message, or business passage.
 - target must exactly match the relevant input word, except normal capitalization or an inflected form in the Passage.
 - Explanation 必须使用中文讲解。
-- Chinese 必须完整翻译 Passage，不得只翻译目标词所在的一句。
+- Chinese 必须依次包含 `阅读短文翻译：`、`阅读问句翻译：`和`选项翻译：`。短文与问句必须完整翻译，选项区必须按照 A、B、C、D 原顺序完整翻译全部四个选项。
 - Use section names and order exactly as shown.
 - Options must be exactly A.–D.; Answer contains one uppercase option letter only.
 - Do not add nested H2 or H3 headings in Passage.
@@ -739,7 +751,7 @@ READING FILE RULES
 - Rotate email, memo, notice, advertisement, message, announcement, schedule, office communication, customer message, and short business passage.
 - Test contextual meaning, event, cause, required action, next step, purpose, or writer intent.
 - Do not simulate a long Part 7 article. Keep the document self-contained and concise.
-- `### Chinese` begins with `阅读短文翻译：` and completely translates the Passage, including its natural document label or header.
+- `### Chinese` contains three parts in order: `阅读短文翻译：` completely translates the Passage and its document label; `阅读问句翻译：` completely translates Question; `选项翻译：` is followed by complete A–D Chinese translations in the original option order.
 - Use IDs R001, R002, ... in source word order.
 
 Reading question schema:
@@ -766,6 +778,12 @@ D. [option]
 [用中文说明短文证据以及目标词在短文中的意思或用法]
 ### Chinese
 [阅读短文翻译：完整的 Passage 汉语翻译]
+[阅读问句翻译：完整的 Question 汉语翻译]
+选项翻译：
+A. [选项 A 的完整汉语翻译]
+B. [选项 B 的完整汉语翻译]
+C. [选项 C 的完整汉语翻译]
+D. [选项 D 的完整汉语翻译]
 ---
 
 WORD LIST FILE RULES
@@ -825,7 +843,7 @@ Before output, build a checklist with one row per input line and confirm three c
 10. every reading passage is 20–70 words;
 11. grammar, collocation, and business logic are natural;
 12. every Explanation is written in Chinese and provides a useful explanation;
-13. every Chinese section completely translates the required sentence, Audio, or Passage; every listening Chinese section also translates Question and the correct option with its actual Answer letter;
+13. every Chinese section completely translates the required sentence, Audio, or Passage; every listening Chinese section also translates Question and the correct option with its actual Answer letter; every reading Chinese section also translates Question and all four options in A–D order;
 14. every word-list row has both IPA forms, a part of speech, a Chinese meaning, and two natural collocations;
 15. every dialogue module follows the eight-line Speaker order and its answer contains the target in no more than seven words;
 16. word-list rows and dialogue modules have identical target order and counts;

@@ -12,6 +12,7 @@ describe('every indexed question set', () => {
   const indexPath = resolve(questionsPath, 'index.json')
   const index = JSON.parse(readFileSync(indexPath, 'utf8')) as QuestionIndex
   const enhancedListeningTranslationSets = new Set(['set001', 'set002'])
+  const enhancedReadingTranslationSets = new Set(['set001', 'set002'])
   it('contains every Markdown question-set directory', () => {
     const directoryIds = readdirSync(questionsPath, { withFileTypes: true })
       .filter((entry) => entry.isDirectory())
@@ -52,6 +53,12 @@ describe('every indexed question set', () => {
           for (const question of questions) {
             expect(question.chinese, `${set.id}:${question.sourceId}:question translation`).toMatch(/\n听力问句翻译：[^\n]*[\u3400-\u9fff]/)
             expect(question.chinese, `${set.id}:${question.sourceId}:answer translation`).toMatch(new RegExp(`\\n正确答案翻译：${question.answer}\\. [^\\n]*[\\u3400-\\u9fff]`))
+          }
+        }
+        if (type === 'reading' && enhancedReadingTranslationSets.has(set.id)) {
+          for (const question of questions) {
+            expect(question.chinese, `${set.id}:${question.sourceId}:question translation`).toMatch(/\n阅读问句翻译：[^\n]*[\u3400-\u9fff]/)
+            expect(question.chinese, `${set.id}:${question.sourceId}:option translations`).toMatch(/\n选项翻译：\nA\. [^\n]+\nB\. [^\n]+\nC\. [^\n]+\nD\. [^\n]+$/)
           }
         }
       })
